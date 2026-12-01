@@ -1,0 +1,35 @@
+# Routing model surgery
+
+Can a targeted change inside a small language model improve the decision to answer locally or escalate? This research pairs a controlled neural intervention with exact routing and linear algebra proofs.
+
+## Results
+
+| Claim | Evidence |
+| --- | --- |
+| A model preference can't override scope, provider eligibility, or reserved budget | Lean proves this in the abstract routing policy for every learned preference. A counterexample shows what happens when the scope gate is removed. |
+| Cascades count each accepted error once | Lean proves that a two-tier cascade counts errors at the first accepting tier. |
+| A local-first policy's success change is measurable against always-cloud | On a complete paired trace, Lean proves that the difference equals local-only wins minus local-only losses among requests kept local. |
+| A rank-one projection removes a unit direction in exact arithmetic | Lean checks the scalar readout identities. An independent rational-vector test checks removal, orthogonal readout preservation, and idempotence. |
+| The checkpoint changes its routing decision under the proposed intervention | GPU measurement pending. The notebook and fixed synthetic cases are available to reproduce the experiment. |
+
+For a unit column vector `u`, the proposed weight edit is `W′ = W − u(uᵀW)`. With activation `s = uᵀWx`, any linear readout `v` changes by `−s(vᵀu)` at that layer. When `v` is orthogonal to `u`, its exact linear readout is preserved. This doesn't establish behavior in later nonlinear layers or prove that the chosen direction improves routing. The model and the evaluation have to answer that.
+
+## Run the checks
+
+With Python 3.10+ and Lean 4.36.0:
+
+```sh
+python3 -m unittest -v
+lean formal/RoutePolicy.lean
+lean formal/Projection.lean
+```
+
+## Run the causal experiment
+
+[Open the experiment in Colab](https://colab.research.google.com/github/stevenammer/routing-model-surgery/blob/main/routing_causal_patch.ipynb)
+
+The notebook uses a pinned public Qwen3.5-0.8B checkpoint and 96 invented capability pairs across 24 template families. Within each pair, one capability bit changes the correct route. The two possible answers trade places across pairs. Eight families are for probe fitting and layer selection. Sixteen are held out. The output identifies the selected layer and reports decision margins, flips, errors, and controls. The pinned tokenizer was checked offline against all 96 pivotal and 192 irrelevant-bit pairs.
+
+The first experiment replaces one intermediate state during inference. The base weights stay intact. It compares the true patch with a no-op, a norm-matched random direction, and a matched same-decision donor. A later experiment can test a persistent weight projection on a copy of the model if the causal result survives. [Activation-patching methodology](https://arxiv.org/abs/2309.16042)
+
+A passing result on these fixtures would be evidence about the stated synthetic policy. Production relevance needs paired local and cloud outcomes judged by the same rule on held-out requests. The package contains generated fixtures, source code, and proofs. The notebook makes no live routing calls and reads no personal data. [Checkpoint and model license](https://huggingface.co/Qwen/Qwen3.5-0.8B)

@@ -1,0 +1,14 @@
+{
+  "heldout": {
+    "paired_cases": 64,
+    "sha256": "cba55dfb82fefce71c2bb344d667d3f37ed577500dc3b5b0de3b38ec6e4088e7"
+  },
+  "layer_select": {
+    "paired_cases": 16,
+    "sha256": "5062d7f38ef3c7c4381da5f099f97917ccbf58e252a78ec2a75a0ce91fca1217"
+  },
+  "probe_fit": {
+    "paired_cases": 16,
+    "sha256": "4fc2f45e1796c1c0cc178ce2dbbe28cd5c2fbbc8f54bd1899207cfb992abd48f"
+  }
+}
