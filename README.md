@@ -10,7 +10,7 @@ Can a targeted change inside a small language model improve the decision to answ
 | Cascades count each accepted error once | Lean proves that a two-tier cascade counts errors at the first accepting tier. |
 | A local-first policy's success change is measurable against always-cloud | On a complete paired trace, Lean proves that the difference equals local-only wins minus local-only losses among requests kept local. |
 | A rank-one projection removes a unit direction in exact arithmetic | Lean checks removal, orthogonal readout preservation, and idempotence for rational vectors in every finite dimension. It proves every column of the weight delta is a scalar multiple of the same direction, so its rank is at most one. An independent rational-vector test checks the identities over 324 cases. |
-| The checkpoint changes its routing decision under the proposed intervention | GPU measurement pending. The notebook and fixed synthetic cases are available to reproduce the experiment. |
+| The checkpoint changes its routing decision under the proposed intervention | V1 failed the preregistered gate. The patch changed 0/128 held-out decisions and beat the strongest controls in 0/16 families. [V1 result and receipt](results/v1/README.md) |
 
 For a unit column vector `u`, the proposed weight edit is `W′ = W − u(uᵀW)`. With activation `s = uᵀWx`, any linear readout `v` changes by `−s(vᵀu)` at that layer. When `v` is orthogonal to `u`, its exact linear readout is preserved. This doesn't establish behavior in later nonlinear layers or prove that the chosen direction improves routing. The model and the evaluation have to answer that.
 
