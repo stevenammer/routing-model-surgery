@@ -5,8 +5,9 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from fixtures import save
-from intervention import family_receipt, load_frozen
+from fixtures import fixtures, save
+from intervention import MODEL, REVISION, family_receipt, load_frozen
+from verify_receipt import DIRECTIONS, verify
 
 
 def dot(a, b):
@@ -50,3 +51,19 @@ class ResearchChecks(unittest.TestCase):
             with self.subTest(control=key):
                 changed = [dict(row, **{key: bad}) for row in rows]
                 self.assertFalse(family_receipt(changed)['research_gate_met'])
+
+    def test_receipt_rejects_incomplete_or_altered_measurements(self):
+        manifest = json.loads(Path(__file__).with_name('fixtures-receipt.json').read_text())
+        rows = [{'family': item['family'], 'pair': item['pair'], 'direction': direction,
+                 'clean_correct': True, 'base': -1, 'patch': 1, 'sham': -1, 'random': -1,
+                 'no_op': -1, 'irrelevant': -1}
+                for item in fixtures() if item['split'] == 'heldout' for direction in DIRECTIONS]
+        receipt = {'model': MODEL, 'revision': REVISION, 'site': 5, 'dtype': 'float32',
+                   'fixtures': manifest, 'pair_measurements': rows, 'result': family_receipt(rows)}
+        self.assertEqual(verify(receipt, manifest)['decision_flips_toward_donor'], 128)
+        with self.assertRaisesRegex(ValueError, 'incomplete'):
+            verify(dict(receipt, pair_measurements=rows[1:]), manifest)
+        with self.assertRaisesRegex(ValueError, 'duplicate'):
+            verify(dict(receipt, pair_measurements=rows + rows[:1]), manifest)
+        with self.assertRaisesRegex(ValueError, 'disagrees'):
+            verify(dict(receipt, result=dict(receipt['result'], positive_families=1)), manifest)
