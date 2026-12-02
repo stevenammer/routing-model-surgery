@@ -38,3 +38,5 @@ The sole qualification retry uses the FP32 runner already committed in the Decem
 ## Causal execution lock
 
 The FP32 adapter cleared qualification. The [execution lock](CAUSAL_LOCK.md) identifies the frozen checkpoint, the V1 site-selection rule, and the control measurements for the separate causal holdout.
+
+The [verified causal run](../results/v2/README.md#causal-intervention-gate-missed) completed on the frozen adapter and missed the original causal gate.

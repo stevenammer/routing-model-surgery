@@ -2,7 +2,7 @@
 
 ## A field guide to a brain operation that changed nothing, and why that's the useful part
 
-*AI-assisted editorial draft. Reporting cutoff is December 2, 2026, through V2 qualification. The pinned historical sources below cover V1 and the original V2 protocol. The V2 results page carries the later receipts. Everything in the experiment is synthetic. [Current V2 status](results/v2/README.md).*
+*AI-assisted editorial draft. Reporting cutoff is December 2, 2026, through the verified V2 causal experiment. The pinned historical sources below cover V1 and the original V2 protocol. The V2 results page carries the later receipts. Everything in the experiment is synthetic. [Current V2 status](results/v2/README.md).*
 
 ## 1. The question behind the knife
 
@@ -60,7 +60,7 @@ The repository carries four small Lean files. They're checked mathematics, not m
 
 ## 6. V2: qualify the model before operating on it
 
-V2 is the response to V1's lesson. The first run wrote an adapter, but all twelve of its B matrices were zero. The saved adapter makes zero change to the base weights. That makes the run an invalid test of a trained adapter. The [V2 audit](results/v2/README.md) records what we checked and why the causal experiment is still sealed.
+V2 is the response to V1's lesson. The first run wrote an adapter, but all twelve of its B matrices were zero. The saved adapter makes zero change to the base weights. That makes the run an invalid test of a trained adapter. The [V2 audit](results/v2/README.md) records the failed training run that held up the causal experiment.
 
 The plan, from the [V2 protocol](https://github.com/stevenammer/routing-model-surgery/blob/3ab2bcfd88e72393a7de2c21e305401e05927453/v2/README.md):
 
@@ -74,8 +74,9 @@ The [amended protocol](v2/README.md#december-2-amendment-verify-the-optimizer-en
 
 A separate replay reproduced the failure on the original batches. All 478 FP16 backward passes produced nonfinite gradients, so GradScaler skipped every AdamW step. The first batch still produced nonfinite gradients when run without loss scaling. [Precision replay](results/v2/README.md#precision-replay)
 
-
 The repaired run completed 478 optimizer steps. Mean training loss fell from 0.074214 to 0.00000119, and all 12 saved B matrices were nonzero. The adapter got 64 of 64 in every competence cell and 128 of 128 complete pairs. Flipping an irrelevant bit changed zero of 256 decisions. The adapter cleared the preregistered gate for the separate intervention. [Qualification result](results/v2/README.md#attempt-2-qualification-passed)
+
+The development probe picked block 17 before the causal set was opened. On 16 fresh families, the adapter made all 512 clean decisions correctly. Swapping the single vector flipped zero decisions. None of the 16 families had a positive mean edge over the strongest control, and the mean edge was −0.008815 logits. The no-op matched the original exactly, and substituting the full block output matched the donor exactly. One irrelevant-bit toggle changed a decision. The single-vector transplant missed the causal gate with a fully competent starting model on this panel. [Causal result](results/v2/README.md#causal-intervention-gate-missed)
 
 ## 7. Everything here is made up on purpose
 
@@ -85,7 +86,7 @@ The fixtures are invented capability flags and templates. The notebook makes no 
 
 Find where a decision lives before editing it. Write the pass line before you run. Test the starting model before you test the surgery. Publish the zero.
 
-The honest summary at this cutoff: the proofs hold in the abstract, the first transplant didn't move a single held-out decision, and the repaired V2 adapter qualified for the locked intervention.
+The repaired adapter learned the synthetic task. Both experiments recorded zero held-out decision flips from the single-vector transplant.
 
 ### Receipts
 

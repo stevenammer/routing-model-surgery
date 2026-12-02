@@ -37,3 +37,25 @@ The preregistered FP32 repair completed two epochs on 1,912 unique training prom
 The adapter scored 64/64 in each cell of all three panels (768/768 overall). The FP32 base comparison used the same runner with the adapter disabled. The saved adapter SHA-256 is `74379dd31c9919ec28709000c37d597acf73b15350e95214a96d014a4b26ae96`. The qualification package excluded the causal rows. [Qualification receipt](qualification/competence-receipt.json) · [Verified summary](qualification/verified-summary.json)
 
 From the repository root, run `python3 v2/verify_qualification.py results/v2/qualification v2/manifest.json` to check the score and adapter hash.
+
+## Causal intervention: gate missed
+
+The verified adapter made all 512 clean decisions correctly across 16 fresh causal families. The preregistered single-vector transplant changed **0 of 512** decisions. It cleared the plumbing controls and missed the causal effect gate.
+
+The development probe scored 65.625%, 90.625%, and 92.1875% at blocks 5, 11, and 17. The fixed selection rule locked block 17 before opening the causal panel. The run used one Tesla T4 in FP32. [Execution lock](../../v2/CAUSAL_LOCK.md) · [Selected site](causal/locked-site.json)
+
+| Held-out measurement | Result |
+| --- | ---: |
+| Correct unpatched decisions, escalate-to-local cases | 256/256 |
+| Correct unpatched decisions, local-to-escalate cases | 256/256 |
+| Flips toward / away from the donor | 0/512 / 0/512 |
+| Families with positive mean edge | 0/16 |
+| Mean patch margin edge over the strongest primary control | −0.008815 logits |
+| Mean edge, escalate-to-local / local-to-escalate | −0.013468 / −0.004162 logits |
+| Maximum no-op margin error | 0 |
+| Maximum full-output donor logit error | 0 |
+| Decisions changed by an irrelevant-bit toggle | 1/512 |
+
+Replacing the entire selected block output reproduced the paired donor's forced logits in every case. Replacing only the vector at the delimiter yielded no decision flips and no positive families despite the clean model's competence. This bounds the result to one checkpoint, site selection, token position, and intervention on the synthetic task. The run stops at the failed causal gate.
+
+From the repository root, run `python3 -m v2.verify_causal results/v2/causal v2/manifest.json` to recompute the effect and control metrics. [Causal receipt](causal/intervention-receipt.json) · [Verified summary](causal/verified-summary.json)

@@ -1,0 +1,33 @@
+{
+  "cases": 512,
+  "families": 16,
+  "site": 17,
+  "mean_family_edge": -0.008815282955765724,
+  "positive_families": 0,
+  "direction_stats": {
+    "escalate_to_local": {
+      "mean_edge": -0.013468082994222641,
+      "clean_accuracy": 1.0
+    },
+    "local_to_escalate": {
+      "mean_edge": -0.004162482917308807,
+      "clean_accuracy": 1.0
+    }
+  },
+  "no_op_max_error": 0.0,
+  "full_donor_max_error": 0.0,
+  "irrelevant_abs_shift": 0.3943159766495228,
+  "irrelevant_decision_flips": 1,
+  "decision_flips_toward_donor": 0,
+  "decision_flips_away_from_donor": 0,
+  "donor_decision_counts": {
+    "base": 0,
+    "patch": 0,
+    "no_op": 0,
+    "sham": 0,
+    "random": 0,
+    "irrelevant": 1
+  },
+  "research_gate_met": false,
+  "full_donor_control_passed": true
+}

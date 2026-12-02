@@ -1,0 +1,22 @@
+{
+  "site": 17,
+  "dev_probe_accuracy": {
+    "5": 0.65625,
+    "11": 0.90625,
+    "17": 0.921875
+  },
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "adapter_sha256": "74379dd31c9919ec28709000c37d597acf73b15350e95214a96d014a4b26ae96",
+  "fit_families": [
+    24,
+    25,
+    26,
+    27
+  ],
+  "select_families": [
+    28,
+    29,
+    30,
+    31
+  ]
+}
