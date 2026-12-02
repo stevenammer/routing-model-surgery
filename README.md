@@ -34,3 +34,5 @@ The notebook uses a pinned public Qwen3.5-0.8B checkpoint and 96 invented capabi
 The first experiment replaces one intermediate state during inference. The base weights stay intact. It compares the true patch with a no-op, a norm-matched random direction, and a matched same-decision donor. A later experiment can test a persistent weight projection on a copy of the model if the causal result survives. [Activation-patching methodology](https://arxiv.org/abs/2309.16042)
 
 A passing result on these fixtures would be evidence about the stated synthetic policy. Production relevance needs paired local and cloud outcomes judged by the same rule on held-out requests. The package contains generated fixtures, source code, and proofs. The notebook makes no live routing calls and reads no personal data. [Checkpoint and model license](https://huggingface.co/Qwen/Qwen3.5-0.8B)
+
+The [V2 protocol](v2/README.md) first qualifies a task-trained decision model against a fixed competence gate.

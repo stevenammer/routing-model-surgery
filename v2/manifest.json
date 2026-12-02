@@ -1,0 +1,22 @@
+{
+  "causal": {
+    "families": 16,
+    "rows": 1536,
+    "sha256": "0f1b6d07c9e7a021a482648fdf52030db56340da77a645edc0fe2516da76328e"
+  },
+  "competence": {
+    "families": 8,
+    "rows": 768,
+    "sha256": "777576c3430cdaf88b0606ecd5f96c3d094af1a18b87e5fc12fec5c3c7324c4a"
+  },
+  "dev": {
+    "families": 8,
+    "rows": 768,
+    "sha256": "b563541bafcedeb55405ed64152ed82a8ea5cd9425fc914e76b2bbefc4d3e88d"
+  },
+  "train": {
+    "families": 24,
+    "rows": 2304,
+    "sha256": "901edca0351cd52b27994f834c8272710dcbae8073b7e31eba0b2d5c254d8c1f"
+  }
+}
