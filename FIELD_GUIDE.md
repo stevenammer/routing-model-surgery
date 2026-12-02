@@ -60,7 +60,7 @@ The repository carries four small Lean files. They're checked mathematics, not m
 
 ## 6. V2: qualify the model before operating on it
 
-V2 is the response to V1's lesson. The first run wrote an adapter, but all twelve of its B matrices were zero. The model never got a weight update. That makes the run an invalid training attempt. The [V2 audit](results/v2/README.md) records what we checked and why the causal experiment is still sealed.
+V2 is the response to V1's lesson. The first run wrote an adapter, but all twelve of its B matrices were zero. The saved adapter makes zero change to the base weights. That makes the run an invalid test of a trained adapter. The [V2 audit](results/v2/README.md) records what we checked and why the causal experiment is still sealed.
 
 The plan, from the [V2 protocol](https://github.com/stevenammer/routing-model-surgery/blob/3ab2bcfd88e72393a7de2c21e305401e05927453/v2/README.md):
 
