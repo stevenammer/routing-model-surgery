@@ -2,6 +2,14 @@
 
 Can a targeted change inside a small language model improve the decision to answer locally or escalate? This research pairs a controlled neural intervention with exact routing and linear algebra proofs.
 
+## The answer, at a glance
+
+![Results: V1 flipped 0 of 128 decisions on an untrained model; V2 trained the model to 512 of 512 correct, and the surgery still flipped 0 of 512](docs/results-at-a-glance.png)
+
+- **The model really makes the decision.** After training (V2), it routed 512 of 512 held-out cases correctly.
+- **One edit doesn't move it.** Swapping the single internal vector the rules picked in advance flipped 0 of 512 decisions, and 0 of 16 test families beat the controls.
+- **So the decision isn't stored in one swappable spot.** Every run was preregistered and independently verified, and the broken first V2 run is published as broken. Synthetic data only; nothing here is about production routers.
+
 ## Results
 
 | Claim | Evidence |
