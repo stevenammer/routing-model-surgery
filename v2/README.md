@@ -6,7 +6,7 @@ V1 stopped when the frozen checkpoint failed its clean competency gate and the p
 
 The [manifest](manifest.json) contains hashes for 56 disjoint template and vocabulary families. There are 24 training, eight development, eight competence-only, and 16 causal families, with eight requirement/availability pairs per family. Both A/B mappings are included for every pair. The relevant bit is equally represented at all four positions within each family. Distractors vary. The causal comparison changes one required bit while preserving all other flags and the answer key.
 
-A monotone one-bit change gives the locally eligible member of each causal pair one additional active flag. The separate count-matched panel has exactly two active flags for either route, with the lost required flag replaced by a distractor. It checks that counting active flags cannot pass the qualification gate. The irrelevant-bit panel retains the original correct route while toggling a distractor.
+A monotone one-bit change gives the locally eligible member of each causal pair one additional active flag. The separate count-matched panel has exactly two active flags for either route, with the lost required flag replaced by a distractor. It checks that counting active flags cannot pass the qualification gate. The irrelevant-bit panel retains the original correct route while toggling a distractor. [Lean proves both the one-bit count change and the impossibility of classifying both count-matched witnesses from cardinality alone](../formal/CapabilityCounts.lean).
 
 ## One training run, one qualification gate
 
