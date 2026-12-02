@@ -1,11 +1,12 @@
 import json
+import struct
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
 from v2.competence import read_split, score
 from v2.fixtures import cases, freeze
-from v2.verify_qualification import check_metrics
+from v2.verify_qualification import check_adapter, check_metrics
 
 
 class QualificationChecks(unittest.TestCase):
@@ -37,3 +38,14 @@ class QualificationChecks(unittest.TestCase):
         report['complete_pairs_correct_and_total'] = [127, 128]
         with self.assertRaisesRegex(ValueError, 'contradicts marginal counts'):
             check_metrics(report, 8)
+
+    def test_rejects_a_training_receipt_with_all_zero_b_factors(self):
+        names = [f'base.model.language_model.layers.{i}.lora_B.weight' for i in range(12)]
+        header = json.dumps({name: {'dtype': 'F32', 'data_offsets': [4*i, 4*i+4]}
+                             for i, name in enumerate(names)}).encode()
+        prefix = struct.pack('<Q', len(header)) + header
+        receipt = {'optimizer_steps': 478, 'first_nonzero_b': 1,
+                   'first_grad_norm': .01, 'sentinel_max_delta': .1}
+        with self.assertRaisesRegex(ValueError, 'all zero'):
+            check_adapter(prefix + bytes(48), receipt, 1912)
+        self.assertEqual(check_adapter(prefix + struct.pack('<f', .01) + bytes(44), receipt, 1912), 1)
