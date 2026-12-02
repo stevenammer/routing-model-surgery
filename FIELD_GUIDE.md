@@ -2,7 +2,7 @@
 
 ## A field guide to a brain operation that changed nothing, and why that's the useful part
 
-*AI-assisted editorial draft for Steven Ammer's public GitHub field-guide collection. Reporting cutoff is public commit [`3ab2bcf`](https://github.com/stevenammer/routing-model-surgery/tree/3ab2bcfd88e72393a7de2c21e305401e05927453). It's an editorial account built from the public source, results and proofs at that commit. Everything in the repository is synthetic and contains no private data. Chapter 6 and the summary incorporate the December 2 adapter audit and dated protocol amendment. [Current V2 status](results/v2/README.md).*
+*AI-assisted editorial draft. Reporting cutoff is December 2, 2026, through V2 qualification. The pinned historical sources below cover V1 and the original V2 protocol. The V2 results page carries the later receipts. Everything in the experiment is synthetic. [Current V2 status](results/v2/README.md).*
 
 ## 1. The question behind the knife
 
@@ -70,7 +70,12 @@ The plan, from the [V2 protocol](https://github.com/stevenammer/routing-model-su
 - The adapter has to hit at least 90% in each route-by-key cell of the main and same-count panels, at least 85% on complete pairs, and at most 5% changes under irrelevant-bit toggles. Ties count as wrong.
 - Only a model that clears that gate may enter a separate, locked intervention run on the 16 causal families. The competence runner never opens the causal split.
 
-The [amended protocol](v2/README.md#december-2-amendment-verify-the-optimizer-engaged) changes precision and checks that the optimizer moves weights on its first step. It also checks the final adapter's effect on training-only logits before opening competence.
+The [amended protocol](v2/README.md#december-2-amendment-verify-the-optimizer-engaged) changes precision and checks that the optimizer moves weights on its first step. It also checks the final adapter's effect on training-only logits before opening competence. In the eight-example canary, loss fell from 0.722408 to 0.000686, and all 12 B matrices changed on the first AdamW step. [Canary receipt](results/v2/canary-receipt.json)
+
+A separate replay reproduced the failure on the original batches. All 478 FP16 backward passes produced nonfinite gradients, so GradScaler skipped every AdamW step. The first batch still produced nonfinite gradients when run without loss scaling. [Precision replay](results/v2/README.md#precision-replay)
+
+
+The repaired run completed 478 optimizer steps. Mean training loss fell from 0.074214 to 0.00000119, and all 12 saved B matrices were nonzero. The adapter got 64 of 64 in every competence cell and 128 of 128 complete pairs. Flipping an irrelevant bit changed zero of 256 decisions. The adapter cleared the preregistered gate for the separate intervention. [Qualification result](results/v2/README.md#attempt-2-qualification-passed)
 
 ## 7. Everything here is made up on purpose
 
@@ -80,11 +85,11 @@ The fixtures are invented capability flags and templates. The notebook makes no 
 
 Find where a decision lives before editing it. Write the pass line before you run. Test the starting model before you test the surgery. Publish the zero.
 
-The honest summary at this cutoff: the proofs hold in the abstract, the first transplant didn't move a single held-out decision, and the first V2 adapter needs a valid training run before it can tell us anything about the proposed causal edit.
+The honest summary at this cutoff: the proofs hold in the abstract, the first transplant didn't move a single held-out decision, and the repaired V2 adapter qualified for the locked intervention.
 
 ### Receipts
 
-All links pin commit `3ab2bcf`.
+The historical links below pin commit `3ab2bcf`. [V2 result files through the current cutoff](results/v2/README.md)
 
 - [README: claims, run commands, limits](https://github.com/stevenammer/routing-model-surgery/blob/3ab2bcfd88e72393a7de2c21e305401e05927453/README.md)
 - [V1 result](https://github.com/stevenammer/routing-model-surgery/blob/3ab2bcfd88e72393a7de2c21e305401e05927453/results/v1/README.md), [locked site](https://github.com/stevenammer/routing-model-surgery/blob/3ab2bcfd88e72393a7de2c21e305401e05927453/results/v1/locked-site.json), [verified summary](https://github.com/stevenammer/routing-model-surgery/blob/3ab2bcfd88e72393a7de2c21e305401e05927453/results/v1/verified-summary.json), [synthetic receipt](https://github.com/stevenammer/routing-model-surgery/blob/3ab2bcfd88e72393a7de2c21e305401e05927453/results/v1/receipt.json), [receipt checker](https://github.com/stevenammer/routing-model-surgery/blob/3ab2bcfd88e72393a7de2c21e305401e05927453/verify_receipt.py)

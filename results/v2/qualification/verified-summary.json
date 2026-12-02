@@ -1,0 +1,18 @@
+{
+  "adapted": {
+    "gate_met": true,
+    "paired_accuracy": 1.0,
+    "irrelevant_flip_rate": 0.0,
+    "minimum_main_accuracy": 1.0,
+    "minimum_same_count_accuracy": 1.0
+  },
+  "original": {
+    "gate_met": false,
+    "paired_accuracy": 0.1015625,
+    "irrelevant_flip_rate": 0.0390625,
+    "minimum_main_accuracy": 0.0625,
+    "minimum_same_count_accuracy": 0.046875
+  },
+  "nonzero_b_factors": 12,
+  "adapter_sha256": "74379dd31c9919ec28709000c37d597acf73b15350e95214a96d014a4b26ae96"
+}

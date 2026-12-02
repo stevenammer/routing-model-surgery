@@ -1,0 +1,297 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "rank": 8,
+  "adapter_sha256": "74379dd31c9919ec28709000c37d597acf73b15350e95214a96d014a4b26ae96",
+  "seed": 20261202,
+  "epochs": 2,
+  "batch": 8,
+  "unique_train_prompts": 1912,
+  "training_history": [
+    {
+      "epoch": 1,
+      "mean_loss": 0.07421421286732245,
+      "dev": {
+        "correct_and_total": {
+          "irrelevant/escalate/A": [
+            64,
+            64
+          ],
+          "irrelevant/escalate/B": [
+            64,
+            64
+          ],
+          "irrelevant/local/A": [
+            64,
+            64
+          ],
+          "irrelevant/local/B": [
+            64,
+            64
+          ],
+          "main/escalate/A": [
+            64,
+            64
+          ],
+          "main/escalate/B": [
+            64,
+            64
+          ],
+          "main/local/A": [
+            64,
+            64
+          ],
+          "main/local/B": [
+            64,
+            64
+          ],
+          "same_count/escalate/A": [
+            64,
+            64
+          ],
+          "same_count/escalate/B": [
+            64,
+            64
+          ],
+          "same_count/local/A": [
+            64,
+            64
+          ],
+          "same_count/local/B": [
+            64,
+            64
+          ]
+        },
+        "complete_pairs_correct_and_total": [
+          128,
+          128
+        ],
+        "irrelevant_changed_and_total": [
+          0,
+          256
+        ],
+        "gate_met": true
+      }
+    },
+    {
+      "epoch": 2,
+      "mean_loss": 1.187723557381729e-06,
+      "dev": {
+        "correct_and_total": {
+          "irrelevant/escalate/A": [
+            64,
+            64
+          ],
+          "irrelevant/escalate/B": [
+            64,
+            64
+          ],
+          "irrelevant/local/A": [
+            64,
+            64
+          ],
+          "irrelevant/local/B": [
+            64,
+            64
+          ],
+          "main/escalate/A": [
+            64,
+            64
+          ],
+          "main/escalate/B": [
+            64,
+            64
+          ],
+          "main/local/A": [
+            64,
+            64
+          ],
+          "main/local/B": [
+            64,
+            64
+          ],
+          "same_count/escalate/A": [
+            64,
+            64
+          ],
+          "same_count/escalate/B": [
+            64,
+            64
+          ],
+          "same_count/local/A": [
+            64,
+            64
+          ],
+          "same_count/local/B": [
+            64,
+            64
+          ]
+        },
+        "complete_pairs_correct_and_total": [
+          128,
+          128
+        ],
+        "irrelevant_changed_and_total": [
+          0,
+          256
+        ],
+        "gate_met": true
+      }
+    }
+  ],
+  "manifest": {
+    "causal": {
+      "families": 16,
+      "rows": 1536,
+      "sha256": "0f1b6d07c9e7a021a482648fdf52030db56340da77a645edc0fe2516da76328e"
+    },
+    "competence": {
+      "families": 8,
+      "rows": 768,
+      "sha256": "777576c3430cdaf88b0606ecd5f96c3d094af1a18b87e5fc12fec5c3c7324c4a"
+    },
+    "dev": {
+      "families": 8,
+      "rows": 768,
+      "sha256": "b563541bafcedeb55405ed64152ed82a8ea5cd9425fc914e76b2bbefc4d3e88d"
+    },
+    "train": {
+      "families": 24,
+      "rows": 2304,
+      "sha256": "901edca0351cd52b27994f834c8272710dcbae8073b7e31eba0b2d5c254d8c1f"
+    }
+  },
+  "adapted": {
+    "correct_and_total": {
+      "irrelevant/escalate/A": [
+        64,
+        64
+      ],
+      "irrelevant/escalate/B": [
+        64,
+        64
+      ],
+      "irrelevant/local/A": [
+        64,
+        64
+      ],
+      "irrelevant/local/B": [
+        64,
+        64
+      ],
+      "main/escalate/A": [
+        64,
+        64
+      ],
+      "main/escalate/B": [
+        64,
+        64
+      ],
+      "main/local/A": [
+        64,
+        64
+      ],
+      "main/local/B": [
+        64,
+        64
+      ],
+      "same_count/escalate/A": [
+        64,
+        64
+      ],
+      "same_count/escalate/B": [
+        64,
+        64
+      ],
+      "same_count/local/A": [
+        64,
+        64
+      ],
+      "same_count/local/B": [
+        64,
+        64
+      ]
+    },
+    "complete_pairs_correct_and_total": [
+      128,
+      128
+    ],
+    "irrelevant_changed_and_total": [
+      0,
+      256
+    ],
+    "gate_met": true
+  },
+  "original": {
+    "correct_and_total": {
+      "irrelevant/escalate/A": [
+        14,
+        64
+      ],
+      "irrelevant/escalate/B": [
+        5,
+        64
+      ],
+      "irrelevant/local/A": [
+        60,
+        64
+      ],
+      "irrelevant/local/B": [
+        64,
+        64
+      ],
+      "main/escalate/A": [
+        13,
+        64
+      ],
+      "main/escalate/B": [
+        4,
+        64
+      ],
+      "main/local/A": [
+        60,
+        64
+      ],
+      "main/local/B": [
+        64,
+        64
+      ],
+      "same_count/escalate/A": [
+        13,
+        64
+      ],
+      "same_count/escalate/B": [
+        3,
+        64
+      ],
+      "same_count/local/A": [
+        57,
+        64
+      ],
+      "same_count/local/B": [
+        64,
+        64
+      ]
+    },
+    "complete_pairs_correct_and_total": [
+      13,
+      128
+    ],
+    "irrelevant_changed_and_total": [
+      10,
+      256
+    ],
+    "gate_met": false
+  },
+  "torch": "2.11.0+cu130",
+  "transformers": "5.2.0",
+  "peft": "0.18.1",
+  "gpu": "Tesla T4",
+  "dtype": "float32 base / float32 adapter",
+  "training_integrity": {
+    "optimizer_steps": 478,
+    "first_grad_norm": 1.476489543914795,
+    "first_nonzero_b": 12,
+    "sentinel_max_delta": 10.826388359069824
+  }
+}

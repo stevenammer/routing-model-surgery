@@ -11,6 +11,7 @@ Can a targeted change inside a small language model improve the decision to answ
 | A local-first policy's success change is measurable against always-cloud | On a complete paired trace, Lean proves that the difference equals local-only wins minus local-only losses among requests kept local. |
 | A rank-one projection removes a unit direction in exact arithmetic | Lean checks removal, orthogonal readout preservation, and idempotence for rational vectors in every finite dimension. It proves every column of the weight delta is a scalar multiple of the same direction, so its rank is at most one. An independent rational-vector test checks the identities over 324 cases. |
 | The checkpoint changes its routing decision under the proposed intervention | V1 failed the preregistered gate. The patch changed 0/128 held-out decisions and beat the strongest controls in 0/16 families. [V1 result and receipt](results/v1/README.md) |
+| A task-trained adapter can learn the synthetic decision policy | V2 passed qualification with 768/768 competence cases correct, 128/128 complete pairs, and 0/256 irrelevant-bit flips. [V2 qualification](results/v2/README.md#attempt-2-qualification-passed) |
 
 For a unit column vector `u`, the proposed weight edit is `W′ = W − u(uᵀW)`. With activation `s = uᵀWx`, any linear readout `v` changes by `−s(vᵀu)` at that layer. When `v` is orthogonal to `u`, its exact linear readout is preserved. This doesn't establish behavior in later nonlinear layers or prove that the chosen direction improves routing. The model and the evaluation have to answer that.
 
@@ -37,4 +38,4 @@ A passing result on these fixtures would be evidence about the stated synthetic 
 
 The [V2 protocol](v2/README.md) first qualifies a task-trained decision model against a fixed competence gate.
 
-The [V2 training audit](results/v2/README.md) found a zero-update adapter in the first attempt. The protocol now verifies the optimizer and the frozen readout before scoring competence.
+The [V2 training audit](results/v2/README.md) found a zero-update adapter in the first attempt. A training-only replay traced it to nonfinite FP16 gradients and 478 skipped AdamW updates. A separate FP32 canary confirmed real updates. Full qualification requires its own optimizer and frozen-readout checks before scoring competence.

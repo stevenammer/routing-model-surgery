@@ -1,0 +1,18 @@
+{
+  "initial_loss": 0.7224084138870239,
+  "final_loss": 0.0006861409638077021,
+  "max_logit_delta": 7.686163902282715,
+  "first_step": {
+    "gradient_norm": 1.4060057401657104,
+    "missing_b_gradients": 0,
+    "nonzero_b_gradients": 12,
+    "changed_b_matrices": 12,
+    "adam_steps": 1
+  },
+  "steps": 12,
+  "train_rows": 8,
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "training_sha256": "901edca0351cd52b27994f834c8272710dcbae8073b7e31eba0b2d5c254d8c1f",
+  "gpu": "Tesla T4",
+  "passed": true
+}
