@@ -22,3 +22,9 @@ python3 v2/competence.py /tmp/routing-v2-data v2/manifest.json /tmp/routing-v2-o
 ```
 
 The second command requires one CUDA GPU, PyTorch with CUDA, Transformers 5.2.0, and PEFT 0.18.1. [LoRA reference](https://huggingface.co/docs/peft/main/en/package_reference/lora)
+
+## December 2 amendment: verify the optimizer engaged
+
+The [first execution](../results/v2/README.md) saved twelve all-zero LoRA B matrices. Its base and adapter scores were identical because its weight update was zero. The cause of the missing updates has not been established. The archived attempt used half-precision base weights and dynamic gradient scaling. The retry uses float32 throughout with an unscaled optimizer. It rejects nonfinite gradients, requires the first optimizer step to change at least one B matrix, and checks that the frozen adapter changes forced logits on a training-only batch before it opens competence. It also records the actual step count. The fixed model, seed, fixture hashes, target modules, rank, optimizer settings, schedule and gate remain as preregistered. The retry reuses the competence panel to repair an invalid execution. This panel isn't a fresh replication. The causal holdout is still sealed.
+
+A separate training-only canary comes first. It repeats a fixed balanced eight-row training batch for 12 AdamW steps. It must show a finite nonzero B gradient, one accepted first optimizer step, a changed B matrix, lower batch loss, and an enabled-versus-disabled logit difference. Its package excludes development, competence, and causal rows. The canary checks that learning occurs on this batch. It does not test generalization.
