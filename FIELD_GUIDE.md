@@ -2,7 +2,7 @@
 
 ## A field guide to a brain operation that changed nothing, and why that's the useful part
 
-*AI-assisted editorial draft for Steven Ammer's public GitHub field-guide collection. Reporting cutoff is public commit [`3ab2bcf`](https://github.com/stevenammer/routing-model-surgery/tree/3ab2bcfd88e72393a7de2c21e305401e05927453). It's an editorial account built from the public source, results and proofs at that commit. Everything in the repository is synthetic and contains no private data. The V2 work was still in progress at the cutoff and has no result.*
+*AI-assisted editorial draft for Steven Ammer's public GitHub field-guide collection. Reporting cutoff is public commit [`3ab2bcf`](https://github.com/stevenammer/routing-model-surgery/tree/3ab2bcfd88e72393a7de2c21e305401e05927453). It's an editorial account built from the public source, results and proofs at that commit. Everything in the repository is synthetic and contains no private data. Chapter 6 and the summary incorporate the December 2 adapter audit and dated protocol amendment. [Current V2 status](results/v2/README.md).*
 
 ## 1. The question behind the knife
 
@@ -60,7 +60,7 @@ The repository carries four small Lean files. They're checked mathematics, not m
 
 ## 6. V2: qualify the model before operating on it
 
-V2 is the response to V1's lesson. At the reporting cutoff it's a preregistered protocol with fixtures and checks, and **no result**. No V2 results folder exists in the repository at that commit.
+V2 is the response to V1's lesson. The first run wrote an adapter, but all twelve of its B matrices were zero. The model never got a weight update. That makes the run an invalid training attempt. The [V2 audit](results/v2/README.md) records what we checked and why the causal experiment is still sealed.
 
 The plan, from the [V2 protocol](https://github.com/stevenammer/routing-model-surgery/blob/3ab2bcfd88e72393a7de2c21e305401e05927453/v2/README.md):
 
@@ -70,7 +70,7 @@ The plan, from the [V2 protocol](https://github.com/stevenammer/routing-model-su
 - The adapter has to hit at least 90% in each route-by-key cell of the main and same-count panels, at least 85% on complete pairs, and at most 5% changes under irrelevant-bit toggles. Ties count as wrong.
 - Only a model that clears that gate may enter a separate, locked intervention run on the 16 causal families. The competence runner never opens the causal split.
 
-The recent commits add a receipt checker for the qualification and tests that the fixtures stay isolated and that the count shortcut is rejected. Those check the setup, not the model. The competence run itself needs a CUDA GPU, and I didn't run any of it.
+The [amended protocol](v2/README.md#december-2-amendment-verify-the-optimizer-engaged) changes precision and checks that the optimizer moves weights on its first step. It also checks the final adapter's effect on training-only logits before opening competence.
 
 ## 7. Everything here is made up on purpose
 
@@ -80,7 +80,7 @@ The fixtures are invented capability flags and templates. The notebook makes no 
 
 Find where a decision lives before editing it. Write the pass line before you run. Test the starting model before you test the surgery. Publish the zero.
 
-The honest summary at this cutoff: the proofs hold in the abstract, the first transplant didn't move a single held-out decision, and the second attempt is set up but hasn't reported.
+The honest summary at this cutoff: the proofs hold in the abstract, the first transplant didn't move a single held-out decision, and the first V2 adapter needs a valid training run before it can tell us anything about the proposed causal edit.
 
 ### Receipts
 

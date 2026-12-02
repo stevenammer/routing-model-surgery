@@ -66,7 +66,7 @@ def score(rows, margins):
     }
 
 
-def run(data_dir, manifest, out):
+def run(data_dir, manifest, out, *, canary=False):
     import peft
     import torch
     import transformers
@@ -85,7 +85,7 @@ def run(data_dir, manifest, out):
         raise ValueError('The A/B readouts must be distinct single tokens.')
     label_ids = [ids[0] for ids in labels]
     base = Qwen3_5ForConditionalGeneration.from_pretrained(
-        MODEL, revision=REVISION, use_safetensors=True, dtype=torch.float16,
+        MODEL, revision=REVISION, use_safetensors=True, dtype=torch.float32,
     ).to('cuda')
     lora = LoraConfig(r=8, lora_alpha=16, lora_dropout=0, bias='none', target_modules=['q_proj', 'v_proj'])
     model = get_peft_model(base, lora)
@@ -93,7 +93,12 @@ def run(data_dir, manifest, out):
     if not trainable or not all('lora_' in name for name, param in model.named_parameters() if param.requires_grad):
         raise RuntimeError('Expected only the declared LoRA parameters to be trainable.')
     optimizer = torch.optim.AdamW(trainable, lr=LEARNING_RATE, weight_decay=0.01)
-    scaler = torch.amp.GradScaler('cuda')
+    b_factors = [(name, param) for name, param in model.named_parameters()
+                 if param.requires_grad and '.lora_B.' in name]
+    if len(b_factors) != 12 or any('.language_model.' not in name for name, _ in b_factors):
+        raise RuntimeError('Expected twelve B factors in the language model.')
+    if any(torch.count_nonzero(param).item() for _, param in b_factors):
+        raise RuntimeError('The adapter must start with zero B factors.')
 
     def tokenize(row):
         text = tokenizer.apply_chat_template([{'role': 'user', 'content': row['prompt']}], tokenize=False,
@@ -125,8 +130,58 @@ def run(data_dir, manifest, out):
 
     # Duplicate prompts across training panels do not increase their weight.
     training = list({row['prompt']: (row, ids) for row, ids in encode('train')}.values())
+    if canary:
+        batch = [example for key in ('A', 'B') for state in ('local', 'escalate')
+                 for example in [item for item in training if item[0]['panel'] == 'main'
+                                 and item[0]['local_key'] == key and item[0]['state'] == state][:2]]
+        if len(batch) != BATCH:
+            raise RuntimeError('The canary requires eight balanced training-only examples.')
+        targets = torch.tensor([0 if row['label'] == 'A' else 1 for row, _ in batch], device='cuda')
+        def loss_on_batch():
+            return torch.nn.functional.cross_entropy(logits_for(batch), targets)
+        model.eval()
+        with torch.inference_mode():
+            initial = loss_on_batch().item()
+        model.train()
+        first = None
+        for step in range(12):
+            optimizer.zero_grad(set_to_none=True)
+            loss_on_batch().backward()
+            norm = torch.nn.utils.clip_grad_norm_(trainable, 1.0, error_if_nonfinite=True).item()
+            gradients = [param.grad for _, param in b_factors]
+            if not step:
+                first = {'gradient_norm': norm,
+                         'missing_b_gradients': sum(grad is None for grad in gradients),
+                         'nonzero_b_gradients': sum(grad is not None and bool(torch.count_nonzero(grad).item())
+                                                    for grad in gradients)}
+                if not first['nonzero_b_gradients']:
+                    raise RuntimeError(f'No connected nonzero B gradient: {first}')
+            optimizer.step()
+            if not step:
+                first['changed_b_matrices'] = sum(bool(torch.count_nonzero(param).item()) for _, param in b_factors)
+                first['adam_steps'] = max(int(optimizer.state[param]['step'].item()) for _, param in b_factors
+                                          if param in optimizer.state)
+                if not first['changed_b_matrices'] or first['adam_steps'] != 1:
+                    raise RuntimeError(f'First optimizer update failed: {first}')
+        model.eval()
+        with torch.inference_mode():
+            final = loss_on_batch().item()
+            enabled = logits_for(batch)
+            with model.disable_adapter():
+                disabled = logits_for(batch)
+        delta = (enabled - disabled).abs().max().item()
+        result = {'initial_loss': initial, 'final_loss': final, 'max_logit_delta': delta,
+                  'first_step': first, 'steps': 12, 'train_rows': len(batch), 'revision': REVISION,
+                  'training_sha256': manifest['train']['sha256'], 'gpu': torch.cuda.get_device_name(),
+                  'passed': all(map(math.isfinite, (initial, final, delta))) and final < initial and delta > 1e-5}
+        out.mkdir(parents=True, exist_ok=True)
+        (out / 'canary-receipt.json').write_text(json.dumps(result, indent=2, allow_nan=False) + '\n')
+        return result
     dev = encode('dev')
     history = []
+    optimizer_steps = 0
+    first_grad_norm = None
+    first_nonzero_b = None
     for epoch in range(EPOCHS):
         model.train()
         losses = []
@@ -137,17 +192,34 @@ def run(data_dir, manifest, out):
             loss = torch.nn.functional.cross_entropy(logits, targets)
             if not torch.isfinite(loss):
                 raise RuntimeError('Nonfinite training loss.')
-            scaler.scale(loss).backward()
-            scaler.unscale_(optimizer)
-            torch.nn.utils.clip_grad_norm_(trainable, 1.0)
-            scaler.step(optimizer)
-            scaler.update()
+            loss.backward()
+            norm = torch.nn.utils.clip_grad_norm_(trainable, 1.0, error_if_nonfinite=True)
+            if not optimizer_steps:
+                first_grad_norm = norm.item()
+                if first_grad_norm <= 0:
+                    raise RuntimeError('The first training batch has no adapter gradient.')
+            optimizer.step()
+            optimizer_steps += 1
+            if optimizer_steps == 1:
+                first_nonzero_b = sum(bool(torch.count_nonzero(param).item()) for _, param in b_factors)
+                if not first_nonzero_b:
+                    raise RuntimeError('The first optimizer step did not change the adapter.')
+                print('first optimizer step passed', first_grad_norm, first_nonzero_b, flush=True)
             losses.append(loss.item())
             if len(losses) % 40 == 0:
                 print('epoch', epoch + 1, 'step', len(losses), 'loss', round(losses[-1], 5), flush=True)
         history.append({'epoch': epoch + 1, 'mean_loss': sum(losses) / len(losses), 'dev': evaluate(dev)})
         print(json.dumps(history[-1]), flush=True)
 
+    # Compare the actual forced readout, using training examples only.
+    model.eval()
+    with torch.inference_mode():
+        enabled = logits_for(training[:BATCH])
+        with model.disable_adapter():
+            disabled = logits_for(training[:BATCH])
+    sentinel_delta = (enabled - disabled).abs().max().item()
+    if not math.isfinite(sentinel_delta) or sentinel_delta <= 1e-5:
+        raise RuntimeError('The frozen adapter did not change the training sentinel logits.')
     out.mkdir(parents=True, exist_ok=True)
     adapter = out / 'adapter'
     model.save_pretrained(adapter, safe_serialization=True)
@@ -161,7 +233,9 @@ def run(data_dir, manifest, out):
               'seed': SEED, 'epochs': EPOCHS, 'batch': BATCH, 'unique_train_prompts': len(training),
               'training_history': history, 'manifest': manifest, 'adapted': adapted, 'original': original,
               'torch': str(torch.__version__), 'transformers': transformers.__version__, 'peft': peft.__version__,
-              'gpu': torch.cuda.get_device_name(), 'dtype': 'float16 base / float32 adapter'}
+              'gpu': torch.cuda.get_device_name(), 'dtype': 'float32 base / float32 adapter',
+              'training_integrity': {'optimizer_steps': optimizer_steps, 'first_grad_norm': first_grad_norm,
+                                     'first_nonzero_b': first_nonzero_b, 'sentinel_max_delta': sentinel_delta}}
     (out / 'competence-receipt.json').write_text(json.dumps(result, indent=2, allow_nan=False) + '\n')
     return result
 
@@ -171,6 +245,7 @@ if __name__ == '__main__':
     parser.add_argument('data', type=Path)
     parser.add_argument('manifest', type=Path)
     parser.add_argument('out', type=Path)
+    parser.add_argument('--canary', action='store_true')
     args = parser.parse_args()
-    receipt = run(args.data, json.loads(args.manifest.read_text()), args.out)
-    print(json.dumps(receipt['adapted'], indent=2), flush=True)
+    receipt = run(args.data, json.loads(args.manifest.read_text()), args.out, canary=args.canary)
+    print(json.dumps(receipt if args.canary else receipt['adapted'], indent=2), flush=True)
