@@ -2,7 +2,7 @@
 
 ## Attempt 1: invalid training run
 
-The completed run saved an adapter with twelve all-zero B matrices. Every targeted matrix was in a language-model attention layer. Since the LoRA update is proportional to `BA`, the effective update was zero. All reported adapted and base counts matched, including 10/128 fully correct pairs. This attempt establishes no trained-router competence result. The causal split was absent from the run.
+The completed run saved an adapter with twelve all-zero B matrices. All 221,184 saved B coefficients were zero. Every targeted matrix was in a language-model attention layer. Since the LoRA update is proportional to `BA`, the effective update was zero. All reported adapted and base counts matched, including 10/128 fully correct pairs. This attempt establishes no trained-router competence result. The causal split was absent from the run.
 
 | Artifact check | Finding |
 | --- | ---: |
