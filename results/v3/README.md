@@ -1,4 +1,24 @@
-# V3 interim receipt, December 5, 2026
+# V3 position and answer-mapping results
+
+The final-token transplant flipped **96/96** decisions toward the donor and **met** the locked causal gate. The crossed-donor result was **letter-leaning**. This was an offline FP32 replication on an Intel N100 using the same frozen checkpoint and 12 synthetic families.
+
+| Block 17 position | Matched flips | Route-only flips | Letter-only flips | Edge over controls | Route minus letter | Gate |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Changed flag | 0/96 | 0/96 | 0/96 | -0.0145 logits | -0.0093 logits | Missed |
+| Delimiter | 0/96 | 0/96 | 0/96 | -0.0073 logits | -0.0013 logits | Missed |
+| Final prompt token | 96/96 | 0/96 | 96/96 | +18.8085 logits | -15.4281 logits | Met |
+
+Clean accuracy was 48/48 for local and 48/48 for escalate. The irrelevant flag flipped 0/96. Maximum no-op error was 0 logits and maximum full-donor error was 0. At the primary position, 12/12 families had a positive mean edge over the strongest control.
+
+These are paired interventions on a synthetic routing task. The crossed arms change the wording that maps routes to letters. The results concern one layer and set of positions in one adapted model. They do not establish a production routing improvement, a permanent weight edit, or a context-independent representation.
+
+The Lean kernel checked the exact encoded case coverage, control thresholds, flip counts, sums and verdicts. The Python verifier also recalculated the summary from all rows. Neither check establishes how a physical run generated those rows.
+
+Raw receipt SHA-256 `af2a7ef529e3c2d2dd075e88739f2ecba9135648b49885e3d5cb3a59008a2c6a`.
+
+[Raw CPU receipt](position-cpu-receipt.json) · [Independent summary](position-cpu-summary.json) · [Lean certificate](PositionCPU.lean) · [Lean output](position-cpu-lean.txt) · [Reproduction](../../v3/REPRODUCE.md)
+
+## Separate CPU canary
 
 The locked experiment tests 96 cases from 12 new synthetic families at block 17. The private free-GPU run was queued at this checkpoint. The CPU canary uses the same model revision, qualified adapter, FP32 and block 17 on one separate synthetic pair, scored under both A/B mappings and both patch directions. Its observations do not enter the locked test.
 

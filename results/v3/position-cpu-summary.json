@@ -1,0 +1,93 @@
+{
+  "cases": 96,
+  "clean_accuracy": {
+    "local": 1.0,
+    "escalate": 1.0
+  },
+  "no_op_max_error": 0.0,
+  "full_donor_max_error": 0.0,
+  "irrelevant_flips": 0,
+  "sites": {
+    "pivot": {
+      "mean_edge": -0.01447830597559611,
+      "positive_families": 0,
+      "direction_edges": {
+        "local": 0.0008779565493265787,
+        "escalate": -0.0298345685005188
+      },
+      "toward_flips": {
+        "matched": 0,
+        "sham": 0,
+        "random": 0,
+        "route_only": 0,
+        "letter_only": 0
+      },
+      "mean_shift": {
+        "matched": -0.009326159954071045,
+        "sham": -0.0007172524929046631,
+        "random": -0.0013016164302825928,
+        "route_only": -0.009326159954071045,
+        "letter_only": 0.0
+      },
+      "route_minus_letter": -0.009326159954071045,
+      "route_wins_families": 0,
+      "letter_wins_families": 12,
+      "gate_met": false,
+      "crossed_evidence": "inconclusive"
+    },
+    "delimiter": {
+      "mean_edge": -0.007299413283665975,
+      "positive_families": 0,
+      "direction_edges": {
+        "local": -0.0017486015955607097,
+        "escalate": -0.01285022497177124
+      },
+      "toward_flips": {
+        "matched": 0,
+        "sham": 0,
+        "random": 0,
+        "route_only": 0,
+        "letter_only": 0
+      },
+      "mean_shift": {
+        "matched": -0.0013334254423777263,
+        "sham": -7.465481758117676e-05,
+        "random": 0.00019880135854085287,
+        "route_only": -0.0013334254423777263,
+        "letter_only": 0.0
+      },
+      "route_minus_letter": -0.0013334254423777263,
+      "route_wins_families": 1,
+      "letter_wins_families": 11,
+      "gate_met": false,
+      "crossed_evidence": "inconclusive"
+    },
+    "final": {
+      "mean_edge": 18.808462490638096,
+      "positive_families": 12,
+      "direction_edges": {
+        "local": 18.256826003392536,
+        "escalate": 19.360098977883656
+      },
+      "toward_flips": {
+        "matched": 96,
+        "sham": 0,
+        "random": 0,
+        "route_only": 0,
+        "letter_only": 96
+      },
+      "mean_shift": {
+        "matched": 20.52013714114825,
+        "sham": -0.0007625619570414225,
+        "random": 1.6455809772014618,
+        "route_only": 2.372231443723043,
+        "letter_only": 17.800363798936207
+      },
+      "route_minus_letter": -15.428132355213165,
+      "route_wins_families": 0,
+      "letter_wins_families": 12,
+      "gate_met": true,
+      "crossed_evidence": "letter"
+    }
+  }
+}
