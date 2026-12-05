@@ -1,0 +1,106 @@
+{
+  "kind": "separate-cpu-canary",
+  "rows": [
+    {
+      "mapping": "A",
+      "state": "local",
+      "base": -14.511926651000977,
+      "target": 14.89533519744873,
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0,
+      "positions": {
+        "pivot": {
+          "matched": -14.514022827148438,
+          "route_only": -14.514022827148438,
+          "letter_only": -14.511926651000977
+        },
+        "delimiter": {
+          "matched": -14.50325870513916,
+          "route_only": -14.50325870513916,
+          "letter_only": -14.511926651000977
+        },
+        "final": {
+          "matched": 6.407066345214844,
+          "route_only": -12.087822914123535,
+          "letter_only": 2.8955001831054688
+        }
+      }
+    },
+    {
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.89533519744873,
+      "target": 14.511926651000977,
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0,
+      "positions": {
+        "pivot": {
+          "matched": -14.924318313598633,
+          "route_only": -14.924318313598633,
+          "letter_only": -14.89533519744873
+        },
+        "delimiter": {
+          "matched": -14.901257514953613,
+          "route_only": -14.901257514953613,
+          "letter_only": -14.89533519744873
+        },
+        "final": {
+          "matched": 7.2971954345703125,
+          "route_only": -10.343694686889648,
+          "letter_only": 3.613401412963867
+        }
+      }
+    },
+    {
+      "mapping": "B",
+      "state": "local",
+      "base": -12.601485252380371,
+      "target": 15.553282737731934,
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0,
+      "positions": {
+        "pivot": {
+          "matched": -12.595741271972656,
+          "route_only": -12.595741271972656,
+          "letter_only": -12.601485252380371
+        },
+        "delimiter": {
+          "matched": -12.591902732849121,
+          "route_only": -12.591902732849121,
+          "letter_only": -12.601485252380371
+        },
+        "final": {
+          "matched": 7.116933822631836,
+          "route_only": -12.032686233520508,
+          "letter_only": 6.094606399536133
+        }
+      }
+    },
+    {
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.553282737731934,
+      "target": 12.601485252380371,
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0,
+      "positions": {
+        "pivot": {
+          "matched": -15.565375328063965,
+          "route_only": -15.565375328063965,
+          "letter_only": -15.553282737731934
+        },
+        "delimiter": {
+          "matched": -15.5591402053833,
+          "route_only": -15.5591402053833,
+          "letter_only": -15.553282737731934
+        },
+        "final": {
+          "matched": 5.501129150390625,
+          "route_only": -13.185246467590332,
+          "letter_only": 2.187704086303711
+        }
+      }
+    }
+  ],
+  "torch": "2.10.0+cpu"
+}
