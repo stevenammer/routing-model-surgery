@@ -8,7 +8,7 @@ Can a targeted change inside a small language model improve the decision to answ
 
 - **The model really makes the decision.** After training (V2), it routed 512 of 512 held-out cases correctly.
 - **One edit doesn't move it.** Swapping the single internal vector the rules picked in advance flipped 0 of 512 decisions, and 0 of 16 test families beat the controls.
-- **So the decision isn't stored in one swappable spot.** Every run was preregistered and independently verified, and the broken first V2 run is published as broken. Synthetic data only; nothing here is about production routers.
+- **V3 tested other positions in the same block.** The final-token transplant flipped 96/96 decisions and met the locked gate. The crossed-donor result was letter-leaning. [V3 results and Lean certificate](results/v3/README.md)
 
 ## Results
 
