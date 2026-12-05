@@ -1,6 +1,6 @@
 # How fast can a local assistant answer a caller?
 
-**A short pre-rendered line can start the conversation immediately. In this test, the fastest model still needed roughly seven more seconds to deliver a useful spoken reply after that line ended.**
+**A short pre-rendered line can start the conversation immediately. The offline replay estimated about seven seconds of silence after that line, even for the fastest model.**
 
 I ran three local models through the same 12 fictional support turns on a two-thread Intel N100. The six scenario pairs covered billing, booking, email preferences, refunds, delivery, and callbacks. Each pair changed one fact. A reply passed when it got the status and next step right without a contradiction, an invented fact, or a cutoff.
 
