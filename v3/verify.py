@@ -22,10 +22,15 @@ EXPECTED = {
     "site": 17,
     "transformers": "5.2.0",
 }
+CPU_EXPECTED = {
+    **EXPECTED,
+    "lock_sha256": "ee8b39c8fd056487cec13bd4d50b201d647fafd4754023bd83982c10b5957476",
+    "compute": "Intel N100, CPU, 2 threads",
+}
 
 
-def verify(receipt):
-    for name, value in EXPECTED.items():
+def verify(receipt, expected=EXPECTED):
+    for name, value in expected.items():
         if receipt.get(name) != value:
             raise ValueError(f"Receipt identity mismatch: {name}")
     rows = receipt["rows"]
@@ -94,5 +99,6 @@ def verify(receipt):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("receipt", type=Path)
+    p.add_argument("--cpu", action="store_true", help="Verify the separately locked CPU receipt")
     args = p.parse_args()
-    print(json.dumps(verify(json.loads(args.receipt.read_text())), indent=2))
+    print(json.dumps(verify(json.loads(args.receipt.read_text()), CPU_EXPECTED if args.cpu else EXPECTED), indent=2))
