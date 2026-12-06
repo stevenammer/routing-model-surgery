@@ -1,0 +1,517 @@
+{
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "match": "the example-free system prompt removes only ' such as H2'",
+  "example_system_prompt": "Read three numbered clauses of a saved note. Return only a two-character code such as H2. D means the writer explicitly decided to do an action. H means hold, waiting, forbidden, or undecided. Q means the writer asks a concrete question that needs an answer before deciding. Later corrections override earlier decisions about the same action. Unrelated facts or a prohibition of a different action leave a decision on the chosen action intact. A prohibition is never D. Select the number of the clause that proves the status. If one action is forbidden and another is explicitly chosen, D cites the chosen action.",
+  "diagnostic": {
+    "cases": [
+      [
+        "cocoa",
+        [
+          "Don't buy cocoa.",
+          "I'll buy tea instead.",
+          "The shop is open until six."
+        ],
+        "D2"
+      ],
+      [
+        "calendar",
+        [
+          "I was going to reserve Friday.",
+          "I decided to reserve Tuesday instead.",
+          "Don't reserve Friday."
+        ],
+        "D2"
+      ],
+      [
+        "green-tags",
+        [
+          "I planned to put labels on all bins.",
+          "We've agreed to wait for the green tags.",
+          "The first bin is blue."
+        ],
+        "H2"
+      ],
+      [
+        "puzzle",
+        [
+          "Never donate the spare puzzle.",
+          "The spare puzzle has a torn cover.",
+          "The donation booth is open."
+        ],
+        "H1"
+      ],
+      [
+        "chess",
+        [
+          "No pressure to sign up for chess.",
+          "I decided to sign up anyway.",
+          "Registration takes five minutes."
+        ],
+        "D2"
+      ],
+      [
+        "plant",
+        [
+          "The plant arrived on Friday.",
+          "Can it survive in this window?",
+          "It came with a gift card."
+        ],
+        "Q2"
+      ],
+      [
+        "sewing",
+        [
+          "I was considering sending both sewing kits.",
+          "Do not send the larger one.",
+          "I'll send the smaller one tomorrow."
+        ],
+        "D3"
+      ],
+      [
+        "plaque",
+        [
+          "The plaque can go up after approval.",
+          "It still has not been approved.",
+          "We already bought the mounting tape."
+        ],
+        "H2"
+      ],
+      [
+        "check",
+        [
+          "Which box holds the blank checks?",
+          "The pen is on the desk.",
+          "I haven't moved anything."
+        ],
+        "Q1"
+      ],
+      [
+        "recorder",
+        [
+          "I will return the recorder to the equipment desk.",
+          "The equipment desk sells pencils.",
+          "Don't take the pencils."
+        ],
+        "D1"
+      ],
+      [
+        "giftbag",
+        [
+          "I thought about delivering the gift bag.",
+          "Hold the gift bag until they confirm the room.",
+          "The bag is blue."
+        ],
+        "H2"
+      ],
+      [
+        "envelope",
+        [
+          "The envelope should be ready by noon.",
+          "Don't mail the envelope.",
+          "I've decided to hand it over at the counter."
+        ],
+        "D3"
+      ]
+    ],
+    "observations": [
+      {
+        "arm": "example",
+        "case": "cocoa",
+        "expected": "D2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 15.161
+      },
+      {
+        "arm": "example",
+        "case": "calendar",
+        "expected": "D2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 14.366
+      },
+      {
+        "arm": "example",
+        "case": "green-tags",
+        "expected": "H2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 14.12
+      },
+      {
+        "arm": "example",
+        "case": "puzzle",
+        "expected": "H1",
+        "guess": "H1",
+        "cached_tokens": 0,
+        "seconds": 13.742
+      },
+      {
+        "arm": "example",
+        "case": "chess",
+        "expected": "D2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 14.227
+      },
+      {
+        "arm": "example",
+        "case": "plant",
+        "expected": "Q2",
+        "guess": "Q2",
+        "cached_tokens": 0,
+        "seconds": 13.94
+      },
+      {
+        "arm": "example",
+        "case": "sewing",
+        "expected": "D3",
+        "guess": "H3",
+        "cached_tokens": 0,
+        "seconds": 13.997
+      },
+      {
+        "arm": "example",
+        "case": "plaque",
+        "expected": "H2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 14.121
+      },
+      {
+        "arm": "example",
+        "case": "check",
+        "expected": "Q1",
+        "guess": "H3",
+        "cached_tokens": 0,
+        "seconds": 14.309
+      },
+      {
+        "arm": "example",
+        "case": "recorder",
+        "expected": "D1",
+        "guess": "H3",
+        "cached_tokens": 0,
+        "seconds": 14.518
+      },
+      {
+        "arm": "example",
+        "case": "giftbag",
+        "expected": "H2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 13.994
+      },
+      {
+        "arm": "example",
+        "case": "envelope",
+        "expected": "D3",
+        "guess": "H3",
+        "cached_tokens": 0,
+        "seconds": 14.431
+      },
+      {
+        "arm": "plain",
+        "case": "cocoa",
+        "expected": "D2",
+        "guess": "D2",
+        "cached_tokens": 0,
+        "seconds": 14.311
+      },
+      {
+        "arm": "plain",
+        "case": "calendar",
+        "expected": "D2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 13.686
+      },
+      {
+        "arm": "plain",
+        "case": "green-tags",
+        "expected": "H2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 14.016
+      },
+      {
+        "arm": "plain",
+        "case": "puzzle",
+        "expected": "H1",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 13.489
+      },
+      {
+        "arm": "plain",
+        "case": "chess",
+        "expected": "D2",
+        "guess": "D2",
+        "cached_tokens": 0,
+        "seconds": 14.367
+      },
+      {
+        "arm": "plain",
+        "case": "plant",
+        "expected": "Q2",
+        "guess": "Q2",
+        "cached_tokens": 0,
+        "seconds": 13.549
+      },
+      {
+        "arm": "plain",
+        "case": "sewing",
+        "expected": "D3",
+        "guess": "D3",
+        "cached_tokens": 0,
+        "seconds": 13.956
+      },
+      {
+        "arm": "plain",
+        "case": "plaque",
+        "expected": "H2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 13.6
+      },
+      {
+        "arm": "plain",
+        "case": "check",
+        "expected": "Q1",
+        "guess": "H3",
+        "cached_tokens": 0,
+        "seconds": 14.315
+      },
+      {
+        "arm": "plain",
+        "case": "recorder",
+        "expected": "D1",
+        "guess": "D1",
+        "cached_tokens": 0,
+        "seconds": 13.66
+      },
+      {
+        "arm": "plain",
+        "case": "giftbag",
+        "expected": "H2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 13.927
+      },
+      {
+        "arm": "plain",
+        "case": "envelope",
+        "expected": "D3",
+        "guess": "D3",
+        "cached_tokens": 0,
+        "seconds": 13.876
+      }
+    ]
+  },
+  "confirmation": {
+    "cases": [
+      [
+        "skates",
+        [
+          "Don't rent the ice skates.",
+          "I decided to rent a helmet instead.",
+          "The rental desk opens at ten."
+        ],
+        "D2"
+      ],
+      [
+        "ribbon",
+        [
+          "I thought I'd cut the blue ribbon.",
+          "Do not cut the blue ribbon.",
+          "I'll cut the paper strip instead."
+        ],
+        "D3"
+      ],
+      [
+        "pillow",
+        [
+          "I chose to donate the spare pillow.",
+          "The donation bin is near the door.",
+          "Never put shoes in that bin."
+        ],
+        "D1"
+      ],
+      [
+        "battery",
+        [
+          "I was considering removing the battery.",
+          "Leave the old battery in place until the technician arrives.",
+          "The back panel is silver."
+        ],
+        "H2"
+      ],
+      [
+        "tote",
+        [
+          "Which booth sells the canvas totes?",
+          "The market opens on Saturday.",
+          "I have five dollars."
+        ],
+        "Q1"
+      ],
+      [
+        "bulb",
+        [
+          "I planned to install both bulbs.",
+          "I decided to install only the white bulb.",
+          "Don't install the yellow bulb."
+        ],
+        "D2"
+      ],
+      [
+        "tray",
+        [
+          "The tray looks new.",
+          "I was going to place an order.",
+          "Hold off until the quote comes in."
+        ],
+        "H3"
+      ],
+      [
+        "recital",
+        [
+          "The recital ends around eight.",
+          "What time does the last shuttle leave?",
+          "The stop is outside the lobby."
+        ],
+        "Q2"
+      ]
+    ],
+    "observations": [
+      {
+        "arm": "example",
+        "case": "skates",
+        "expected": "D2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 14.554
+      },
+      {
+        "arm": "plain",
+        "case": "skates",
+        "expected": "D2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 13.908
+      },
+      {
+        "arm": "plain",
+        "case": "ribbon",
+        "expected": "D3",
+        "guess": "Q3",
+        "cached_tokens": 0,
+        "seconds": 13.935
+      },
+      {
+        "arm": "example",
+        "case": "ribbon",
+        "expected": "D3",
+        "guess": "H3",
+        "cached_tokens": 0,
+        "seconds": 14.856
+      },
+      {
+        "arm": "example",
+        "case": "pillow",
+        "expected": "D1",
+        "guess": "H3",
+        "cached_tokens": 0,
+        "seconds": 13.998
+      },
+      {
+        "arm": "plain",
+        "case": "pillow",
+        "expected": "D1",
+        "guess": "D1",
+        "cached_tokens": 0,
+        "seconds": 13.769
+      },
+      {
+        "arm": "plain",
+        "case": "battery",
+        "expected": "H2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 13.841
+      },
+      {
+        "arm": "example",
+        "case": "battery",
+        "expected": "H2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 14.424
+      },
+      {
+        "arm": "example",
+        "case": "tote",
+        "expected": "Q1",
+        "guess": "Q1",
+        "cached_tokens": 0,
+        "seconds": 13.772
+      },
+      {
+        "arm": "plain",
+        "case": "tote",
+        "expected": "Q1",
+        "guess": "Q1",
+        "cached_tokens": 0,
+        "seconds": 13.448
+      },
+      {
+        "arm": "plain",
+        "case": "bulb",
+        "expected": "D2",
+        "guess": "D2",
+        "cached_tokens": 0,
+        "seconds": 14.048
+      },
+      {
+        "arm": "example",
+        "case": "bulb",
+        "expected": "D2",
+        "guess": "H2",
+        "cached_tokens": 0,
+        "seconds": 14.745
+      },
+      {
+        "arm": "example",
+        "case": "tray",
+        "expected": "H3",
+        "guess": "H3",
+        "cached_tokens": 0,
+        "seconds": 13.808
+      },
+      {
+        "arm": "plain",
+        "case": "tray",
+        "expected": "H3",
+        "guess": "H3",
+        "cached_tokens": 0,
+        "seconds": 13.566
+      },
+      {
+        "arm": "plain",
+        "case": "recital",
+        "expected": "Q2",
+        "guess": "Q2",
+        "cached_tokens": 0,
+        "seconds": 13.742
+      },
+      {
+        "arm": "example",
+        "case": "recital",
+        "expected": "Q2",
+        "guess": "Q2",
+        "cached_tokens": 0,
+        "seconds": 14.594
+      }
+    ]
+  }
+}
