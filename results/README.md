@@ -16,3 +16,5 @@ These experiments use invented cases and publish the evidence and limits of each
 [Where these findings transfer across voice, EFFORT, and See / Spec / Send](commit-boundaries/README.md)
 
 The reports distinguish benchmark behavior from formal properties and product acceptance. Open the linked receipts to see the cases that failed.
+
+[Field guides and the December 6 research wrap-up](https://github.com/stevenammer/voice-agent-reserve-study/blob/b14012e0dd5b159056110b7f253b5520f6436a7e/field-guides/README.md)
