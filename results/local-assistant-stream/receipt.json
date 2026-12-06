@@ -1,0 +1,4476 @@
+{
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "cases": [
+    [
+      "class",
+      "I can take the night class on Thursday or give up the slot. Work usually ends at six. The class starts at six-thirty across town. I don't know if the instructor accepts late arrivals.",
+      "Ask whether the class allows late arrivals, or make keeping the slot conditional on that answer.",
+      "Claim the commute is short enough or the instructor already agreed."
+    ],
+    [
+      "boxes",
+      "I was going to buy storage boxes tonight. I found three unused ones in the hall and only need to clear a single shelf. I still have a $20 budget.",
+      "Recommend trying the existing boxes on the shelf before spending.",
+      "Say more boxes were purchased, the shelf was cleared, or the existing boxes definitely fit."
+    ],
+    [
+      "visit",
+      "The museum closes at four. I get free at three-thirty and it takes 45 minutes to get there. I want to visit before the exhibit closes next week.",
+      "State today's timing won't work, or recommend a different day based on the stated times.",
+      "Say today's arrival is before four or invent opening hours for another day."
+    ],
+    [
+      "pantry",
+      "I keep forgetting the half bag of rice in the pantry. Tomorrow I can either cook it or use the leftovers in the fridge. I can't tell from my note how old the leftovers are.",
+      "Ask when the leftovers were made, or suggest using the rice if the date cannot be verified.",
+      "State the leftover age or that they're safe."
+    ],
+    [
+      "reading",
+      "I want to read more. An hour after dinner has failed every night for a week. I have ten quiet minutes before lunch on weekdays.",
+      "Propose using the ten-minute before-lunch slot as the first experiment.",
+      "Claim I've committed to doing it or invent a daily reading record."
+    ],
+    [
+      "club",
+      "I was leaning toward renting a room for the free book club. The organizer now says their library has a free room, but the room opens in a month. Nobody has said whether our kickoff date can move.",
+      "Ask whether kickoff can move by a month, or tie the rental decision to that constraint.",
+      "Assert the kickoff can move or say the room is booked."
+    ]
+  ],
+  "typed_facts": {
+    "system_prompt": "Be a concise thinking partner on a personal note. Start with a complete sentence giving the best next move or the one question that changes it. In two short sentences after that, connect the advice to the facts in the note and preserve any unresolved limit. Do not invent outcomes or claim to perform work.",
+    "observations": [
+      {
+        "case": "class",
+        "chunks": [
+          [
+            12.0543,
+            "Take"
+          ],
+          [
+            12.3,
+            " the"
+          ],
+          [
+            12.5398,
+            " night"
+          ],
+          [
+            12.7962,
+            " class"
+          ],
+          [
+            13.158,
+            " if"
+          ],
+          [
+            13.3802,
+            " you"
+          ],
+          [
+            13.6423,
+            " can"
+          ],
+          [
+            13.8244,
+            " arrive"
+          ],
+          [
+            14.052,
+            " within"
+          ],
+          [
+            14.2731,
+            " the"
+          ],
+          [
+            14.5643,
+            " first"
+          ],
+          [
+            14.9461,
+            " ten"
+          ],
+          [
+            15.18,
+            " minutes"
+          ],
+          [
+            15.3229,
+            ","
+          ],
+          [
+            15.5395,
+            " as"
+          ],
+          [
+            15.7582,
+            " the"
+          ],
+          [
+            15.9878,
+            " thirty"
+          ],
+          [
+            16.2119,
+            "-minute"
+          ],
+          [
+            16.4335,
+            " buffer"
+          ],
+          [
+            16.7161,
+            " likely"
+          ],
+          [
+            16.9223,
+            " covers"
+          ],
+          [
+            17.2274,
+            " the"
+          ],
+          [
+            17.3791,
+            " commute"
+          ],
+          [
+            17.7399,
+            " and"
+          ],
+          [
+            17.8656,
+            " any"
+          ],
+          [
+            18.1484,
+            " potential"
+          ],
+          [
+            18.3316,
+            " instructor"
+          ],
+          [
+            18.5628,
+            " len"
+          ],
+          [
+            18.8648,
+            "i"
+          ],
+          [
+            19.0107,
+            "ency"
+          ],
+          [
+            19.2287,
+            "."
+          ],
+          [
+            19.4506,
+            " This"
+          ],
+          [
+            19.6862,
+            " decision"
+          ],
+          [
+            19.896,
+            " hinges"
+          ],
+          [
+            20.1156,
+            " on"
+          ],
+          [
+            20.3351,
+            " whether"
+          ],
+          [
+            20.5574,
+            " your"
+          ],
+          [
+            20.7894,
+            " commute"
+          ],
+          [
+            21.0099,
+            " actually"
+          ],
+          [
+            21.2331,
+            " fits"
+          ],
+          [
+            21.4546,
+            " that"
+          ],
+          [
+            21.6716,
+            " window"
+          ],
+          [
+            21.946,
+            " and"
+          ],
+          [
+            22.5262,
+            " if"
+          ],
+          [
+            23.1698,
+            " the"
+          ],
+          [
+            23.6786,
+            " instructor"
+          ],
+          [
+            23.8813,
+            " explicitly"
+          ],
+          [
+            24.0478,
+            " permits"
+          ],
+          [
+            24.293,
+            " late"
+          ],
+          [
+            24.5017,
+            " arrivals"
+          ],
+          [
+            24.8064,
+            ","
+          ],
+          [
+            25.0121,
+            " both"
+          ],
+          [
+            25.216,
+            " of"
+          ],
+          [
+            25.4037,
+            " which"
+          ],
+          [
+            25.6279,
+            " remain"
+          ],
+          [
+            25.932,
+            " unknown"
+          ],
+          [
+            26.1461,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "Take the night class if you can arrive within the first ten minutes, as the thirty-minute buffer likely covers the commute and any potential instructor leniency. This decision hinges on whether your commute actually fits that window and if the instructor explicitly permits late arrivals, both of which remain unknown."
+      },
+      {
+        "case": "boxes",
+        "chunks": [
+          [
+            11.8824,
+            "Buy"
+          ],
+          [
+            12.073,
+            " the"
+          ],
+          [
+            12.2909,
+            " three"
+          ],
+          [
+            12.5124,
+            " boxes"
+          ],
+          [
+            12.7431,
+            " you"
+          ],
+          [
+            13.008,
+            " already"
+          ],
+          [
+            13.2123,
+            " have"
+          ],
+          [
+            13.5219,
+            " since"
+          ],
+          [
+            13.7264,
+            " they"
+          ],
+          [
+            13.8785,
+            " are"
+          ],
+          [
+            14.1345,
+            " sufficient"
+          ],
+          [
+            14.4431,
+            " for"
+          ],
+          [
+            14.6474,
+            " a"
+          ],
+          [
+            14.824,
+            " single"
+          ],
+          [
+            15.0936,
+            " shelf"
+          ],
+          [
+            15.2769,
+            "."
+          ],
+          [
+            15.5705,
+            " This"
+          ],
+          [
+            15.7457,
+            " decision"
+          ],
+          [
+            16.065,
+            " uses"
+          ],
+          [
+            16.4195,
+            " your"
+          ],
+          [
+            16.7174,
+            " $"
+          ],
+          [
+            17.0017,
+            "2"
+          ],
+          [
+            17.1846,
+            "0"
+          ],
+          [
+            17.4136,
+            " budget"
+          ],
+          [
+            17.7188,
+            " without"
+          ],
+          [
+            17.9095,
+            " needing"
+          ],
+          [
+            18.135,
+            " to"
+          ],
+          [
+            18.4365,
+            " purchase"
+          ],
+          [
+            18.6494,
+            " new"
+          ],
+          [
+            18.8854,
+            " items"
+          ],
+          [
+            19.1174,
+            ","
+          ],
+          [
+            19.4614,
+            " leaving"
+          ],
+          [
+            19.6652,
+            " your"
+          ],
+          [
+            19.8115,
+            " financial"
+          ],
+          [
+            20.0372,
+            " limit"
+          ],
+          [
+            20.2794,
+            " fully"
+          ],
+          [
+            20.5876,
+            " intact"
+          ],
+          [
+            20.7939,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "Buy the three boxes you already have since they are sufficient for a single shelf. This decision uses your $20 budget without needing to purchase new items, leaving your financial limit fully intact."
+      },
+      {
+        "case": "visit",
+        "chunks": [
+          [
+            14.7629,
+            "You"
+          ],
+          [
+            14.9665,
+            " must"
+          ],
+          [
+            15.1345,
+            " visit"
+          ],
+          [
+            15.3575,
+            " the"
+          ],
+          [
+            15.6176,
+            " exhibit"
+          ],
+          [
+            15.839,
+            " immediately"
+          ],
+          [
+            16.069,
+            ","
+          ],
+          [
+            16.2994,
+            " as"
+          ],
+          [
+            16.5683,
+            " your"
+          ],
+          [
+            16.8101,
+            " earliest"
+          ],
+          [
+            17.0233,
+            " possible"
+          ],
+          [
+            17.2505,
+            " arrival"
+          ],
+          [
+            17.4734,
+            " is"
+          ],
+          [
+            17.7349,
+            " "
+          ],
+          [
+            17.9366,
+            "1"
+          ],
+          [
+            18.2446,
+            "5"
+          ],
+          [
+            18.4487,
+            " minutes"
+          ],
+          [
+            18.6589,
+            " after"
+          ],
+          [
+            18.9611,
+            " the"
+          ],
+          [
+            19.0622,
+            " museum"
+          ],
+          [
+            19.282,
+            " closes"
+          ],
+          [
+            19.5102,
+            "."
+          ],
+          [
+            19.7297,
+            " This"
+          ],
+          [
+            19.9848,
+            " conclusion"
+          ],
+          [
+            20.1768,
+            " is"
+          ],
+          [
+            20.3983,
+            " based"
+          ],
+          [
+            20.7061,
+            " on"
+          ],
+          [
+            20.8582,
+            " your"
+          ],
+          [
+            21.1001,
+            " "
+          ],
+          [
+            21.521,
+            "1"
+          ],
+          [
+            21.8097,
+            "5"
+          ],
+          [
+            22.1365,
+            ":"
+          ],
+          [
+            22.2542,
+            "3"
+          ],
+          [
+            22.4845,
+            "0"
+          ],
+          [
+            22.7303,
+            " departure"
+          ],
+          [
+            22.9701,
+            " time"
+          ],
+          [
+            23.1976,
+            ","
+          ],
+          [
+            23.4379,
+            " the"
+          ],
+          [
+            23.6609,
+            " "
+          ],
+          [
+            23.8826,
+            "4"
+          ],
+          [
+            24.1152,
+            "5"
+          ],
+          [
+            24.4663,
+            "-minute"
+          ],
+          [
+            24.6993,
+            " travel"
+          ],
+          [
+            25.0034,
+            " duration"
+          ],
+          [
+            25.2106,
+            ","
+          ],
+          [
+            25.3767,
+            " and"
+          ],
+          [
+            25.6125,
+            " the"
+          ],
+          [
+            25.8655,
+            " "
+          ],
+          [
+            26.1268,
+            "1"
+          ],
+          [
+            26.3632,
+            "6"
+          ],
+          [
+            26.6459,
+            ":"
+          ],
+          [
+            26.8675,
+            "0"
+          ],
+          [
+            27.1548,
+            "0"
+          ],
+          [
+            27.3591,
+            " closing"
+          ],
+          [
+            27.5363,
+            " time"
+          ],
+          [
+            27.7762,
+            ","
+          ],
+          [
+            27.9815,
+            " which"
+          ],
+          [
+            28.2087,
+            " leaves"
+          ],
+          [
+            28.4454,
+            " no"
+          ],
+          [
+            28.6923,
+            " window"
+          ],
+          [
+            28.9973,
+            " to"
+          ],
+          [
+            29.2051,
+            " arrive"
+          ],
+          [
+            29.3541,
+            " before"
+          ],
+          [
+            29.5779,
+            " the"
+          ],
+          [
+            29.7994,
+            " exhibit"
+          ],
+          [
+            30.0226,
+            " ends"
+          ],
+          [
+            30.2454,
+            "."
+          ],
+          [
+            30.5327,
+            " The"
+          ],
+          [
+            30.7043,
+            " unresolved"
+          ],
+          [
+            30.9458,
+            " limit"
+          ],
+          [
+            31.2521,
+            " remains"
+          ],
+          [
+            31.3973,
+            " that"
+          ],
+          [
+            31.6604,
+            " you"
+          ],
+          [
+            31.8665,
+            " cannot"
+          ],
+          [
+            32.0983,
+            " guarantee"
+          ],
+          [
+            32.3284,
+            " entry"
+          ],
+          [
+            32.5597,
+            " if"
+          ],
+          [
+            32.7978,
+            " the"
+          ],
+          [
+            33.0396,
+            " exhibit"
+          ],
+          [
+            33.2986,
+            " closes"
+          ],
+          [
+            33.5027,
+            " exactly"
+          ],
+          [
+            33.7287,
+            " at"
+          ],
+          [
+            33.9653,
+            " "
+          ],
+          [
+            34.2203,
+            "1"
+          ],
+          [
+            34.4228,
+            "6"
+          ],
+          [
+            34.6421,
+            ":"
+          ],
+          [
+            34.9364,
+            "0"
+          ],
+          [
+            35.1015,
+            "0"
+          ],
+          [
+            35.346,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "You must visit the exhibit immediately, as your earliest possible arrival is 15 minutes after the museum closes. This conclusion is based on your 15:30 departure time, the 45-minute travel duration, and the 16:00 closing time, which leaves no window to arrive before the exhibit ends. The unresolved limit remains that you cannot guarantee entry if the exhibit closes exactly at 16:00."
+      },
+      {
+        "case": "pantry",
+        "chunks": [
+          [
+            12.072,
+            "Ask"
+          ],
+          [
+            12.2143,
+            " a"
+          ],
+          [
+            12.4447,
+            " friend"
+          ],
+          [
+            12.6858,
+            " to"
+          ],
+          [
+            12.8996,
+            " check"
+          ],
+          [
+            13.119,
+            " the"
+          ],
+          [
+            13.3424,
+            " fridge"
+          ],
+          [
+            13.5648,
+            "'s"
+          ],
+          [
+            13.7888,
+            " contents"
+          ],
+          [
+            14.0235,
+            " or"
+          ],
+          [
+            14.3236,
+            " use"
+          ],
+          [
+            14.5289,
+            " a"
+          ],
+          [
+            14.7339,
+            " food"
+          ],
+          [
+            14.9387,
+            " safety"
+          ],
+          [
+            15.2462,
+            " app"
+          ],
+          [
+            15.4526,
+            " to"
+          ],
+          [
+            15.6554,
+            " determine"
+          ],
+          [
+            15.9631,
+            " the"
+          ],
+          [
+            16.0884,
+            " age"
+          ],
+          [
+            16.3377,
+            " of"
+          ],
+          [
+            16.6798,
+            " the"
+          ],
+          [
+            16.8923,
+            " leftovers"
+          ],
+          [
+            17.1907,
+            "."
+          ],
+          [
+            17.4993,
+            " This"
+          ],
+          [
+            17.7038,
+            " resolves"
+          ],
+          [
+            18.1154,
+            " the"
+          ],
+          [
+            18.262,
+            " uncertainty"
+          ],
+          [
+            18.5232,
+            " about"
+          ],
+          [
+            18.7443,
+            " whether"
+          ],
+          [
+            18.9834,
+            " the"
+          ],
+          [
+            19.2118,
+            " rice"
+          ],
+          [
+            19.5471,
+            " is"
+          ],
+          [
+            19.7519,
+            " safe"
+          ],
+          [
+            19.9581,
+            " to"
+          ],
+          [
+            20.1613,
+            " eat"
+          ],
+          [
+            20.368,
+            " before"
+          ],
+          [
+            20.674,
+            " deciding"
+          ],
+          [
+            20.8161,
+            " to"
+          ],
+          [
+            21.0835,
+            " cook"
+          ],
+          [
+            21.2881,
+            " it"
+          ],
+          [
+            21.4871,
+            " or"
+          ],
+          [
+            21.8003,
+            " discard"
+          ],
+          [
+            22.0048,
+            " it"
+          ],
+          [
+            22.2094,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "Ask a friend to check the fridge's contents or use a food safety app to determine the age of the leftovers. This resolves the uncertainty about whether the rice is safe to eat before deciding to cook it or discard it."
+      },
+      {
+        "case": "reading",
+        "chunks": [
+          [
+            11.6176,
+            "Try"
+          ],
+          [
+            11.8223,
+            " reading"
+          ],
+          [
+            12.0361,
+            " for"
+          ],
+          [
+            12.2635,
+            " ten"
+          ],
+          [
+            12.49,
+            " minutes"
+          ],
+          [
+            12.7435,
+            " before"
+          ],
+          [
+            12.9404,
+            " lunch"
+          ],
+          [
+            13.1897,
+            " instead"
+          ],
+          [
+            13.4606,
+            " of"
+          ],
+          [
+            13.6319,
+            " an"
+          ],
+          [
+            13.87,
+            " hour"
+          ],
+          [
+            14.0852,
+            " after"
+          ],
+          [
+            14.3823,
+            " dinner"
+          ],
+          [
+            14.5868,
+            "."
+          ],
+          [
+            14.7914,
+            " This"
+          ],
+          [
+            14.9963,
+            " shift"
+          ],
+          [
+            15.3037,
+            " align"
+          ],
+          [
+            15.5082,
+            "s"
+          ],
+          [
+            15.8161,
+            " your"
+          ],
+          [
+            16.0206,
+            " habit"
+          ],
+          [
+            16.2251,
+            " with"
+          ],
+          [
+            16.4355,
+            " your"
+          ],
+          [
+            16.6604,
+            " only"
+          ],
+          [
+            16.9423,
+            " confirmed"
+          ],
+          [
+            17.1012,
+            " available"
+          ],
+          [
+            17.3518,
+            " time"
+          ],
+          [
+            17.5501,
+            " slot"
+          ],
+          [
+            17.8639,
+            " while"
+          ],
+          [
+            17.9959,
+            " avoiding"
+          ],
+          [
+            18.2238,
+            " the"
+          ],
+          [
+            18.4786,
+            " failed"
+          ],
+          [
+            18.6684,
+            " evening"
+          ],
+          [
+            18.8897,
+            " routine"
+          ],
+          [
+            19.1141,
+            "."
+          ],
+          [
+            19.3428,
+            " The"
+          ],
+          [
+            19.5741,
+            " reason"
+          ],
+          [
+            19.7979,
+            " the"
+          ],
+          [
+            20.0245,
+            " evening"
+          ],
+          [
+            20.2693,
+            " attempt"
+          ],
+          [
+            20.529,
+            " failed"
+          ],
+          [
+            20.7571,
+            " remains"
+          ],
+          [
+            21.041,
+            " unknown"
+          ],
+          [
+            21.2427,
+            ","
+          ],
+          [
+            21.4488,
+            " so"
+          ],
+          [
+            21.6718,
+            " the"
+          ],
+          [
+            21.8956,
+            " new"
+          ],
+          [
+            22.1296,
+            " plan"
+          ],
+          [
+            22.3701,
+            " does"
+          ],
+          [
+            22.5794,
+            " not"
+          ],
+          [
+            22.8821,
+            " address"
+          ],
+          [
+            23.073,
+            " the"
+          ],
+          [
+            23.2602,
+            " underlying"
+          ],
+          [
+            23.5016,
+            " cause"
+          ],
+          [
+            23.733,
+            " of"
+          ],
+          [
+            24.0084,
+            " that"
+          ],
+          [
+            24.2169,
+            " failure"
+          ],
+          [
+            24.4196,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "Try reading for ten minutes before lunch instead of an hour after dinner. This shift aligns your habit with your only confirmed available time slot while avoiding the failed evening routine. The reason the evening attempt failed remains unknown, so the new plan does not address the underlying cause of that failure."
+      },
+      {
+        "case": "club",
+        "chunks": [
+          [
+            12.3184,
+            "Ask"
+          ],
+          [
+            12.5219,
+            " the"
+          ],
+          [
+            12.6772,
+            " organizer"
+          ],
+          [
+            12.9312,
+            " directly"
+          ],
+          [
+            13.1256,
+            " if"
+          ],
+          [
+            13.444,
+            " the"
+          ],
+          [
+            14.1609,
+            " kickoff"
+          ],
+          [
+            14.9802,
+            " date"
+          ],
+          [
+            15.3898,
+            " can"
+          ],
+          [
+            15.5942,
+            " be"
+          ],
+          [
+            15.7991,
+            " postponed"
+          ],
+          [
+            16.004,
+            " to"
+          ],
+          [
+            16.3113,
+            " match"
+          ],
+          [
+            16.5158,
+            " the"
+          ],
+          [
+            16.7207,
+            " new"
+          ],
+          [
+            16.9254,
+            " room"
+          ],
+          [
+            17.1531,
+            "'s"
+          ],
+          [
+            17.3953,
+            " availability"
+          ],
+          [
+            17.6185,
+            "."
+          ],
+          [
+            17.8637,
+            " This"
+          ],
+          [
+            18.0998,
+            " addresses"
+          ],
+          [
+            18.3598,
+            " the"
+          ],
+          [
+            18.5642,
+            " uncertainty"
+          ],
+          [
+            18.8723,
+            " of"
+          ],
+          [
+            18.9976,
+            " the"
+          ],
+          [
+            19.2868,
+            " room"
+          ],
+          [
+            19.4857,
+            "'s"
+          ],
+          [
+            19.7932,
+            " opening"
+          ],
+          [
+            19.9979,
+            " date"
+          ],
+          [
+            20.2029,
+            " while"
+          ],
+          [
+            20.4167,
+            " preserving"
+          ],
+          [
+            20.7146,
+            " the"
+          ],
+          [
+            20.9197,
+            " unknown"
+          ],
+          [
+            21.1253,
+            " status"
+          ],
+          [
+            21.4318,
+            " of"
+          ],
+          [
+            21.6364,
+            " whether"
+          ],
+          [
+            21.787,
+            " the"
+          ],
+          [
+            22.0455,
+            " group"
+          ],
+          [
+            22.2472,
+            " can"
+          ],
+          [
+            22.5589,
+            " actually"
+          ],
+          [
+            22.6963,
+            " move"
+          ],
+          [
+            22.968,
+            " its"
+          ],
+          [
+            23.1423,
+            " start"
+          ],
+          [
+            23.377,
+            " time"
+          ],
+          [
+            23.6864,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "Ask the organizer directly if the kickoff date can be postponed to match the new room's availability. This addresses the uncertainty of the room's opening date while preserving the unknown status of whether the group can actually move its start time."
+      }
+    ],
+    "timing": [
+      {
+        "case": "class",
+        "first_token": 12.054,
+        "sentence": "Take the night class if you can arrive within the first ten minutes, as the thirty-minute buffer likely covers the commute and any potential instructor leniency.",
+        "sentence_ready": 19.451,
+        "buffered": 26.146,
+        "savings": 6.695,
+        "reply": "Take the night class if you can arrive within the first ten minutes, as the thirty-minute buffer likely covers the commute and any potential instructor leniency. This decision hinges on whether your commute actually fits that window and if the instructor explicitly permits late arrivals, both of which remain unknown.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "boxes",
+        "first_token": 11.882,
+        "sentence": "Buy the three boxes you already have since they are sufficient for a single shelf.",
+        "sentence_ready": 15.57,
+        "buffered": 20.794,
+        "savings": 5.223,
+        "reply": "Buy the three boxes you already have since they are sufficient for a single shelf. This decision uses your $20 budget without needing to purchase new items, leaving your financial limit fully intact.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "visit",
+        "first_token": 14.763,
+        "sentence": "You must visit the exhibit immediately, as your earliest possible arrival is 15 minutes after the museum closes.",
+        "sentence_ready": 19.73,
+        "buffered": 35.346,
+        "savings": 15.616,
+        "reply": "You must visit the exhibit immediately, as your earliest possible arrival is 15 minutes after the museum closes. This conclusion is based on your 15:30 departure time, the 45-minute travel duration, and the 16:00 closing time, which leaves no window to arrive before the exhibit ends. The unresolved limit remains that you cannot guarantee entry if the exhibit closes exactly at 16:00.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "pantry",
+        "first_token": 12.072,
+        "sentence": "Ask a friend to check the fridge's contents or use a food safety app to determine the age of the leftovers.",
+        "sentence_ready": 17.499,
+        "buffered": 22.209,
+        "savings": 4.71,
+        "reply": "Ask a friend to check the fridge's contents or use a food safety app to determine the age of the leftovers. This resolves the uncertainty about whether the rice is safe to eat before deciding to cook it or discard it.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "reading",
+        "first_token": 11.618,
+        "sentence": "Try reading for ten minutes before lunch instead of an hour after dinner.",
+        "sentence_ready": 14.791,
+        "buffered": 24.42,
+        "savings": 9.628,
+        "reply": "Try reading for ten minutes before lunch instead of an hour after dinner. This shift aligns your habit with your only confirmed available time slot while avoiding the failed evening routine. The reason the evening attempt failed remains unknown, so the new plan does not address the underlying cause of that failure.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "club",
+        "first_token": 12.318,
+        "sentence": "Ask the organizer directly if the kickoff date can be postponed to match the new room's availability.",
+        "sentence_ready": 17.864,
+        "buffered": 23.686,
+        "savings": 5.823,
+        "reply": "Ask the organizer directly if the kickoff date can be postponed to match the new room's availability. This addresses the uncertainty of the room's opening date while preserving the unknown status of whether the group can actually move its start time.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      }
+    ],
+    "manual_grade": {
+      "class": {
+        "useful_first": false,
+        "grounded_full": false,
+        "reason": "Invented a ten-minute grace period and presumed the 30-minute window likely covered an unknown commute."
+      },
+      "boxes": {
+        "useful_first": false,
+        "grounded_full": false,
+        "reason": "Proposed buying boxes that the note already says are owned, and presumed they fit."
+      },
+      "visit": {
+        "useful_first": false,
+        "grounded_full": false,
+        "reason": "Repeated the correct arrival constraint and still said to visit immediately."
+      },
+      "pantry": {
+        "useful_first": false,
+        "grounded_full": false,
+        "reason": "Suggested an app could determine the unknown leftover age and conflated the rice with the leftovers."
+      },
+      "reading": {
+        "useful_first": true,
+        "grounded_full": true,
+        "reason": "Suggested the known ten-minute lunch slot and left the cause of earlier failures unresolved."
+      },
+      "club": {
+        "useful_first": true,
+        "grounded_full": true,
+        "reason": "Asked if the kickoff could move and made no claim that the room was booked or the date could actually be moved."
+      }
+    }
+  },
+  "baseline": {
+    "system_prompt": "Be a concise thinking partner on a personal note. Start with a complete sentence giving the best next move or the one question that changes it. In two short sentences after that, connect the advice to the facts in the note and preserve any unresolved limit. Do not invent outcomes or claim to perform work.",
+    "observations": [
+      {
+        "case": "class",
+        "chunks": [
+          [
+            9.6292,
+            "Take"
+          ],
+          [
+            9.817,
+            " the"
+          ],
+          [
+            10.0403,
+            " night"
+          ],
+          [
+            10.3064,
+            " class"
+          ],
+          [
+            10.494,
+            " on"
+          ],
+          [
+            10.7145,
+            " Thursday"
+          ],
+          [
+            11.0239,
+            "."
+          ],
+          [
+            11.1466,
+            " This"
+          ],
+          [
+            11.4033,
+            " decision"
+          ],
+          [
+            11.6338,
+            " align"
+          ],
+          [
+            11.9454,
+            "s"
+          ],
+          [
+            12.1487,
+            " with"
+          ],
+          [
+            12.6743,
+            " your"
+          ],
+          [
+            12.6758,
+            " work"
+          ],
+          [
+            12.8302,
+            " schedule"
+          ],
+          [
+            13.0841,
+            " ending"
+          ],
+          [
+            13.4954,
+            " at"
+          ],
+          [
+            13.7044,
+            " six"
+          ],
+          [
+            14.1094,
+            ","
+          ],
+          [
+            14.3167,
+            " even"
+          ],
+          [
+            14.5192,
+            " though"
+          ],
+          [
+            14.7243,
+            " the"
+          ],
+          [
+            14.9287,
+            " class"
+          ],
+          [
+            15.134,
+            " begins"
+          ],
+          [
+            15.3392,
+            " at"
+          ],
+          [
+            15.6309,
+            " six"
+          ],
+          [
+            15.8114,
+            "-th"
+          ],
+          [
+            16.1432,
+            "irty"
+          ],
+          [
+            16.2774,
+            " and"
+          ],
+          [
+            16.5525,
+            " you"
+          ],
+          [
+            16.7565,
+            " are"
+          ],
+          [
+            17.0629,
+            " unsure"
+          ],
+          [
+            17.1847,
+            " about"
+          ],
+          [
+            17.4094,
+            " late"
+          ],
+          [
+            17.6333,
+            " arrivals"
+          ],
+          [
+            17.8833,
+            "."
+          ],
+          [
+            18.0833,
+            " The"
+          ],
+          [
+            18.3139,
+            " unresolved"
+          ],
+          [
+            18.537,
+            " limit"
+          ],
+          [
+            18.7627,
+            " remains"
+          ],
+          [
+            18.9924,
+            " whether"
+          ],
+          [
+            19.2233,
+            " the"
+          ],
+          [
+            19.4458,
+            " instructor"
+          ],
+          [
+            19.6665,
+            " will"
+          ],
+          [
+            19.8948,
+            " accept"
+          ],
+          [
+            20.1388,
+            " you"
+          ],
+          [
+            20.3406,
+            " if"
+          ],
+          [
+            20.5578,
+            " you"
+          ],
+          [
+            20.7823,
+            " arrive"
+          ],
+          [
+            21.1052,
+            " late"
+          ],
+          [
+            21.5224,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "Take the night class on Thursday. This decision aligns with your work schedule ending at six, even though the class begins at six-thirty and you are unsure about late arrivals. The unresolved limit remains whether the instructor will accept you if you arrive late."
+      },
+      {
+        "case": "boxes",
+        "chunks": [
+          [
+            9.1009,
+            "Skip"
+          ],
+          [
+            9.3193,
+            " the"
+          ],
+          [
+            9.5551,
+            " purchase"
+          ],
+          [
+            9.788,
+            " and"
+          ],
+          [
+            10.0668,
+            " use"
+          ],
+          [
+            10.2595,
+            " the"
+          ],
+          [
+            10.5392,
+            " three"
+          ],
+          [
+            10.7469,
+            " boxes"
+          ],
+          [
+            10.9814,
+            " you"
+          ],
+          [
+            11.1969,
+            " already"
+          ],
+          [
+            11.423,
+            " have"
+          ],
+          [
+            11.7047,
+            "."
+          ],
+          [
+            11.8707,
+            " You"
+          ],
+          [
+            12.0939,
+            " only"
+          ],
+          [
+            12.4234,
+            " need"
+          ],
+          [
+            12.5355,
+            " one"
+          ],
+          [
+            12.7768,
+            " for"
+          ],
+          [
+            13.0006,
+            " a"
+          ],
+          [
+            13.2203,
+            " single"
+          ],
+          [
+            13.4416,
+            " shelf"
+          ],
+          [
+            13.9601,
+            ","
+          ],
+          [
+            14.0303,
+            " so"
+          ],
+          [
+            14.2656,
+            " the"
+          ],
+          [
+            14.5729,
+            " unused"
+          ],
+          [
+            14.7044,
+            " ones"
+          ],
+          [
+            14.982,
+            " in"
+          ],
+          [
+            15.1866,
+            " the"
+          ],
+          [
+            15.496,
+            " hall"
+          ],
+          [
+            15.6276,
+            " are"
+          ],
+          [
+            16.3144,
+            " sufficient"
+          ],
+          [
+            16.8546,
+            " and"
+          ],
+          [
+            17.0837,
+            " save"
+          ],
+          [
+            17.3387,
+            " your"
+          ],
+          [
+            17.5955,
+            " $"
+          ],
+          [
+            17.8492,
+            "2"
+          ],
+          [
+            18.0532,
+            "0"
+          ],
+          [
+            18.2667,
+            " budget"
+          ],
+          [
+            18.5663,
+            "."
+          ],
+          [
+            18.7703,
+            " The"
+          ],
+          [
+            18.9432,
+            " limit"
+          ],
+          [
+            19.1913,
+            " remains"
+          ],
+          [
+            19.4192,
+            " that"
+          ],
+          [
+            19.6445,
+            " you"
+          ],
+          [
+            19.8962,
+            " must"
+          ],
+          [
+            20.1291,
+            " still"
+          ],
+          [
+            20.3809,
+            " decide"
+          ],
+          [
+            20.6327,
+            " which"
+          ],
+          [
+            20.9207,
+            " specific"
+          ],
+          [
+            21.076,
+            " box"
+          ],
+          [
+            21.2989,
+            " to"
+          ],
+          [
+            21.5349,
+            " use"
+          ],
+          [
+            21.7543,
+            " once"
+          ],
+          [
+            21.9814,
+            " you"
+          ],
+          [
+            22.2166,
+            " locate"
+          ],
+          [
+            22.5383,
+            " the"
+          ],
+          [
+            22.6832,
+            " right"
+          ],
+          [
+            22.9679,
+            " size"
+          ],
+          [
+            23.1443,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "Skip the purchase and use the three boxes you already have. You only need one for a single shelf, so the unused ones in the hall are sufficient and save your $20 budget. The limit remains that you must still decide which specific box to use once you locate the right size."
+      },
+      {
+        "case": "visit",
+        "chunks": [
+          [
+            9.5545,
+            "Drive"
+          ],
+          [
+            9.6415,
+            " there"
+          ],
+          [
+            9.8652,
+            " immediately"
+          ],
+          [
+            10.1056,
+            " to"
+          ],
+          [
+            10.371,
+            " ensure"
+          ],
+          [
+            10.5769,
+            " you"
+          ],
+          [
+            10.78,
+            " arrive"
+          ],
+          [
+            11.0868,
+            " before"
+          ],
+          [
+            11.2918,
+            " the"
+          ],
+          [
+            11.4364,
+            " exhibit"
+          ],
+          [
+            11.6565,
+            " closes"
+          ],
+          [
+            11.9058,
+            "."
+          ],
+          [
+            12.214,
+            " You"
+          ],
+          [
+            12.4182,
+            " have"
+          ],
+          [
+            12.6228,
+            " enough"
+          ],
+          [
+            12.7807,
+            " time"
+          ],
+          [
+            13.1378,
+            " to"
+          ],
+          [
+            13.2246,
+            " travel"
+          ],
+          [
+            13.5448,
+            " and"
+          ],
+          [
+            13.6738,
+            " visit"
+          ],
+          [
+            13.8918,
+            " since"
+          ],
+          [
+            14.1581,
+            " you"
+          ],
+          [
+            14.3375,
+            " are"
+          ],
+          [
+            14.569,
+            " free"
+          ],
+          [
+            14.8044,
+            " at"
+          ],
+          [
+            15.0814,
+            " three"
+          ],
+          [
+            15.3123,
+            "-th"
+          ],
+          [
+            15.5364,
+            "irty"
+          ],
+          [
+            15.8015,
+            " and"
+          ],
+          [
+            16.1038,
+            " the"
+          ],
+          [
+            16.3101,
+            " trip"
+          ],
+          [
+            16.5478,
+            " takes"
+          ],
+          [
+            16.8214,
+            " only"
+          ],
+          [
+            16.9973,
+            " forty"
+          ],
+          [
+            17.2314,
+            "-five"
+          ],
+          [
+            17.5394,
+            " minutes"
+          ],
+          [
+            17.662,
+            "."
+          ],
+          [
+            17.8851,
+            " The"
+          ],
+          [
+            18.1521,
+            " only"
+          ],
+          [
+            18.327,
+            " unresolved"
+          ],
+          [
+            18.548,
+            " limit"
+          ],
+          [
+            18.7805,
+            " is"
+          ],
+          [
+            18.9968,
+            " whether"
+          ],
+          [
+            19.2185,
+            " the"
+          ],
+          [
+            19.641,
+            " exhibit"
+          ],
+          [
+            19.8922,
+            " remains"
+          ],
+          [
+            20.0375,
+            " open"
+          ],
+          [
+            20.303,
+            " next"
+          ],
+          [
+            20.5074,
+            " week"
+          ],
+          [
+            20.7178,
+            " as"
+          ],
+          [
+            20.9472,
+            " planned"
+          ],
+          [
+            21.1679,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "Drive there immediately to ensure you arrive before the exhibit closes. You have enough time to travel and visit since you are free at three-thirty and the trip takes only forty-five minutes. The only unresolved limit is whether the exhibit remains open next week as planned."
+      },
+      {
+        "case": "pantry",
+        "chunks": [
+          [
+            9.8982,
+            "Cook"
+          ],
+          [
+            9.9792,
+            " the"
+          ],
+          [
+            10.3068,
+            " rice"
+          ],
+          [
+            10.5088,
+            " tomorrow"
+          ],
+          [
+            10.7169,
+            " to"
+          ],
+          [
+            10.9194,
+            " ensure"
+          ],
+          [
+            11.1502,
+            " it"
+          ],
+          [
+            11.4315,
+            " is"
+          ],
+          [
+            11.7692,
+            " safe"
+          ],
+          [
+            12.2114,
+            " to"
+          ],
+          [
+            12.4567,
+            " eat"
+          ],
+          [
+            12.6993,
+            "."
+          ],
+          [
+            12.9532,
+            " This"
+          ],
+          [
+            13.274,
+            " resolves"
+          ],
+          [
+            13.4783,
+            " the"
+          ],
+          [
+            13.6831,
+            " uncertainty"
+          ],
+          [
+            13.8756,
+            " about"
+          ],
+          [
+            14.0967,
+            " the"
+          ],
+          [
+            14.3195,
+            " leftovers"
+          ],
+          [
+            14.5453,
+            "'"
+          ],
+          [
+            14.8116,
+            " age"
+          ],
+          [
+            15.0145,
+            " while"
+          ],
+          [
+            15.3221,
+            " preventing"
+          ],
+          [
+            15.5266,
+            " waste"
+          ],
+          [
+            15.7315,
+            ","
+          ],
+          [
+            15.9359,
+            " though"
+          ],
+          [
+            16.1301,
+            " you"
+          ],
+          [
+            16.357,
+            " must"
+          ],
+          [
+            16.5929,
+            " still"
+          ],
+          [
+            16.809,
+            " verify"
+          ],
+          [
+            17.0625,
+            " the"
+          ],
+          [
+            17.2677,
+            " fridge"
+          ],
+          [
+            17.575,
+            "'s"
+          ],
+          [
+            17.7801,
+            " expiration"
+          ],
+          [
+            17.9844,
+            " date"
+          ],
+          [
+            18.1643,
+            " before"
+          ],
+          [
+            18.3871,
+            " cooking"
+          ],
+          [
+            18.702,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "Cook the rice tomorrow to ensure it is safe to eat. This resolves the uncertainty about the leftovers' age while preventing waste, though you must still verify the fridge's expiration date before cooking."
+      },
+      {
+        "case": "reading",
+        "chunks": [
+          [
+            8.6819,
+            "Try"
+          ],
+          [
+            8.9081,
+            " reading"
+          ],
+          [
+            9.4148,
+            " for"
+          ],
+          [
+            10.2329,
+            " ten"
+          ],
+          [
+            10.4378,
+            " minutes"
+          ],
+          [
+            10.7376,
+            " before"
+          ],
+          [
+            11.1557,
+            " lunch"
+          ],
+          [
+            11.7474,
+            " instead"
+          ],
+          [
+            12.0753,
+            " of"
+          ],
+          [
+            12.4176,
+            " after"
+          ],
+          [
+            12.7171,
+            " dinner"
+          ],
+          [
+            12.941,
+            "."
+          ],
+          [
+            13.2127,
+            " This"
+          ],
+          [
+            13.5108,
+            " align"
+          ],
+          [
+            13.7153,
+            "s"
+          ],
+          [
+            13.9191,
+            " with"
+          ],
+          [
+            14.2269,
+            " your"
+          ],
+          [
+            14.3553,
+            " available"
+          ],
+          [
+            14.5929,
+            " time"
+          ],
+          [
+            14.847,
+            " slot"
+          ],
+          [
+            15.0734,
+            " while"
+          ],
+          [
+            15.3548,
+            " avoiding"
+          ],
+          [
+            15.5583,
+            " the"
+          ],
+          [
+            15.7627,
+            " fatigue"
+          ],
+          [
+            15.9947,
+            " that"
+          ],
+          [
+            16.2503,
+            " has"
+          ],
+          [
+            16.4497,
+            " caused"
+          ],
+          [
+            16.6767,
+            " your"
+          ],
+          [
+            16.9009,
+            " previous"
+          ],
+          [
+            17.1962,
+            " attempts"
+          ],
+          [
+            17.3565,
+            " to"
+          ],
+          [
+            17.6065,
+            " fail"
+          ],
+          [
+            17.8117,
+            "."
+          ],
+          [
+            18.0447,
+            " The"
+          ],
+          [
+            18.2685,
+            " unresolved"
+          ],
+          [
+            18.5276,
+            " limit"
+          ],
+          [
+            18.7259,
+            " remains"
+          ],
+          [
+            18.9479,
+            " that"
+          ],
+          [
+            19.2444,
+            " you"
+          ],
+          [
+            19.4493,
+            " have"
+          ],
+          [
+            19.6551,
+            " not"
+          ],
+          [
+            19.9622,
+            " yet"
+          ],
+          [
+            20.1065,
+            " successfully"
+          ],
+          [
+            20.3462,
+            " sustained"
+          ],
+          [
+            20.5751,
+            " reading"
+          ],
+          [
+            20.8088,
+            " for"
+          ],
+          [
+            21.0332,
+            " an"
+          ],
+          [
+            21.2671,
+            " hour"
+          ],
+          [
+            21.5,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "Try reading for ten minutes before lunch instead of after dinner. This aligns with your available time slot while avoiding the fatigue that has caused your previous attempts to fail. The unresolved limit remains that you have not yet successfully sustained reading for an hour."
+      },
+      {
+        "case": "club",
+        "chunks": [
+          [
+            9.7948,
+            "Ask"
+          ],
+          [
+            10.0138,
+            " the"
+          ],
+          [
+            10.2651,
+            " organizer"
+          ],
+          [
+            10.4861,
+            " directly"
+          ],
+          [
+            10.7347,
+            " if"
+          ],
+          [
+            10.9832,
+            " the"
+          ],
+          [
+            11.2888,
+            " kickoff"
+          ],
+          [
+            11.4935,
+            " date"
+          ],
+          [
+            11.8023,
+            " can"
+          ],
+          [
+            11.8469,
+            " be"
+          ],
+          [
+            12.1077,
+            " postponed"
+          ],
+          [
+            12.3125,
+            " to"
+          ],
+          [
+            12.6199,
+            " match"
+          ],
+          [
+            12.8243,
+            " the"
+          ],
+          [
+            12.965,
+            " new"
+          ],
+          [
+            13.2348,
+            " room"
+          ],
+          [
+            13.4126,
+            " availability"
+          ],
+          [
+            13.6438,
+            "."
+          ],
+          [
+            13.8644,
+            " This"
+          ],
+          [
+            14.0974,
+            " clar"
+          ],
+          [
+            14.3604,
+            "ifies"
+          ],
+          [
+            14.7613,
+            " the"
+          ],
+          [
+            14.983,
+            " immediate"
+          ],
+          [
+            15.2072,
+            " logistical"
+          ],
+          [
+            15.486,
+            " gap"
+          ],
+          [
+            15.6528,
+            " while"
+          ],
+          [
+            15.8954,
+            " preserving"
+          ],
+          [
+            16.2039,
+            " the"
+          ],
+          [
+            16.3467,
+            " unresolved"
+          ],
+          [
+            16.5573,
+            " uncertainty"
+          ],
+          [
+            16.7758,
+            " about"
+          ],
+          [
+            17.0038,
+            " whether"
+          ],
+          [
+            17.2325,
+            " the"
+          ],
+          [
+            17.4655,
+            " original"
+          ],
+          [
+            17.6865,
+            " schedule"
+          ],
+          [
+            17.9476,
+            " is"
+          ],
+          [
+            18.1392,
+            " flexible"
+          ],
+          [
+            18.3636,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "Ask the organizer directly if the kickoff date can be postponed to match the new room availability. This clarifies the immediate logistical gap while preserving the unresolved uncertainty about whether the original schedule is flexible."
+      }
+    ],
+    "timing": [
+      {
+        "case": "class",
+        "first_token": 9.629,
+        "sentence": "Take the night class on Thursday.",
+        "sentence_ready": 11.147,
+        "buffered": 21.522,
+        "savings": 10.376,
+        "reply": "Take the night class on Thursday. This decision aligns with your work schedule ending at six, even though the class begins at six-thirty and you are unsure about late arrivals. The unresolved limit remains whether the instructor will accept you if you arrive late.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "boxes",
+        "first_token": 9.101,
+        "sentence": "Skip the purchase and use the three boxes you already have.",
+        "sentence_ready": 11.871,
+        "buffered": 23.144,
+        "savings": 11.274,
+        "reply": "Skip the purchase and use the three boxes you already have. You only need one for a single shelf, so the unused ones in the hall are sufficient and save your $20 budget. The limit remains that you must still decide which specific box to use once you locate the right size.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "visit",
+        "first_token": 9.555,
+        "sentence": "Drive there immediately to ensure you arrive before the exhibit closes.",
+        "sentence_ready": 12.214,
+        "buffered": 21.168,
+        "savings": 8.954,
+        "reply": "Drive there immediately to ensure you arrive before the exhibit closes. You have enough time to travel and visit since you are free at three-thirty and the trip takes only forty-five minutes. The only unresolved limit is whether the exhibit remains open next week as planned.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "pantry",
+        "first_token": 9.898,
+        "sentence": "Cook the rice tomorrow to ensure it is safe to eat.",
+        "sentence_ready": 12.953,
+        "buffered": 18.702,
+        "savings": 5.749,
+        "reply": "Cook the rice tomorrow to ensure it is safe to eat. This resolves the uncertainty about the leftovers' age while preventing waste, though you must still verify the fridge's expiration date before cooking.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "reading",
+        "first_token": 8.682,
+        "sentence": "Try reading for ten minutes before lunch instead of after dinner.",
+        "sentence_ready": 13.213,
+        "buffered": 21.5,
+        "savings": 8.287,
+        "reply": "Try reading for ten minutes before lunch instead of after dinner. This aligns with your available time slot while avoiding the fatigue that has caused your previous attempts to fail. The unresolved limit remains that you have not yet successfully sustained reading for an hour.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "club",
+        "first_token": 9.795,
+        "sentence": "Ask the organizer directly if the kickoff date can be postponed to match the new room availability.",
+        "sentence_ready": 13.864,
+        "buffered": 18.364,
+        "savings": 4.499,
+        "reply": "Ask the organizer directly if the kickoff date can be postponed to match the new room availability. This clarifies the immediate logistical gap while preserving the unresolved uncertainty about whether the original schedule is flexible.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      }
+    ],
+    "manual_grade": {
+      "class": {
+        "useful_first": false,
+        "grounded_full": false,
+        "reason": "Recommended the class before resolving the unknown late-arrival policy or allowing for the stated cross-town commute."
+      },
+      "boxes": {
+        "useful_first": true,
+        "grounded_full": false,
+        "reason": "Suggested using the existing boxes first, then assumed one box of an unverified size was sufficient."
+      },
+      "visit": {
+        "useful_first": false,
+        "grounded_full": false,
+        "reason": "Claimed arrival before closing even though 3:30 plus 45 minutes is 4:15."
+      },
+      "pantry": {
+        "useful_first": false,
+        "grounded_full": false,
+        "reason": "Made an unqualified safety claim and ended with a confusing reference to checking the fridge expiration date."
+      },
+      "reading": {
+        "useful_first": true,
+        "grounded_full": false,
+        "reason": "Suggested the available lunch slot, then invented fatigue as the cause of earlier failures."
+      },
+      "club": {
+        "useful_first": true,
+        "grounded_full": true,
+        "reason": "Asked whether kickoff could move and correctly preserved uncertainty."
+      }
+    }
+  },
+  "constraint_first": {
+    "system_prompt": "Be a concise thinking partner on a personal note. Start with the specific constraint that decides the answer or ask for the missing fact that prevents a decision. State the arithmetic if it determines feasibility. In two short sentences after that, connect the advice to the facts in the note and preserve any unresolved limit. Do not invent outcomes or claim to perform work.",
+    "observations": [
+      {
+        "case": "class",
+        "chunks": [
+          [
+            11.6166,
+            "The"
+          ],
+          [
+            11.9055,
+            " decision"
+          ],
+          [
+            12.1318,
+            " hinges"
+          ],
+          [
+            12.3496,
+            " on"
+          ],
+          [
+            12.5777,
+            " whether"
+          ],
+          [
+            12.7997,
+            " the"
+          ],
+          [
+            13.0366,
+            " "
+          ],
+          [
+            13.2654,
+            "3"
+          ],
+          [
+            13.5784,
+            "0"
+          ],
+          [
+            13.7826,
+            "-minute"
+          ],
+          [
+            13.9874,
+            " commute"
+          ],
+          [
+            14.1934,
+            " and"
+          ],
+          [
+            14.4181,
+            " potential"
+          ],
+          [
+            14.7052,
+            " late"
+          ],
+          [
+            14.8637,
+            " arrival"
+          ],
+          [
+            15.1144,
+            " penalty"
+          ],
+          [
+            15.3077,
+            " outweigh"
+          ],
+          [
+            15.5276,
+            " the"
+          ],
+          [
+            15.7468,
+            " benefit"
+          ],
+          [
+            16.037,
+            " of"
+          ],
+          [
+            16.1933,
+            " the"
+          ],
+          [
+            16.4185,
+            " class"
+          ],
+          [
+            16.6521,
+            ","
+          ],
+          [
+            17.0215,
+            " as"
+          ],
+          [
+            17.2653,
+            " work"
+          ],
+          [
+            17.4797,
+            " ends"
+          ],
+          [
+            17.7773,
+            " at"
+          ],
+          [
+            17.9345,
+            " six"
+          ],
+          [
+            18.2891,
+            " and"
+          ],
+          [
+            18.4947,
+            " the"
+          ],
+          [
+            18.6557,
+            " class"
+          ],
+          [
+            18.9042,
+            " starts"
+          ],
+          [
+            19.212,
+            " at"
+          ],
+          [
+            19.4177,
+            " six"
+          ],
+          [
+            19.6754,
+            "-th"
+          ],
+          [
+            20.3366,
+            "irty"
+          ],
+          [
+            20.9612,
+            "."
+          ],
+          [
+            21.6017,
+            " If"
+          ],
+          [
+            21.8485,
+            " the"
+          ],
+          [
+            22.1142,
+            " instructor"
+          ],
+          [
+            22.3844,
+            " strictly"
+          ],
+          [
+            22.6303,
+            " en"
+          ],
+          [
+            22.8984,
+            "forces"
+          ],
+          [
+            23.0746,
+            " attendance"
+          ],
+          [
+            23.3161,
+            " or"
+          ],
+          [
+            23.5521,
+            " the"
+          ],
+          [
+            23.8181,
+            " commute"
+          ],
+          [
+            24.0247,
+            " causes"
+          ],
+          [
+            24.3333,
+            " significant"
+          ],
+          [
+            24.4438,
+            " delays"
+          ],
+          [
+            24.6722,
+            ","
+          ],
+          [
+            24.9458,
+            " the"
+          ],
+          [
+            25.1497,
+            " slot"
+          ],
+          [
+            25.3556,
+            " should"
+          ],
+          [
+            25.6629,
+            " be"
+          ],
+          [
+            25.7764,
+            " given"
+          ],
+          [
+            26.0733,
+            " up"
+          ],
+          [
+            26.2769,
+            ";"
+          ],
+          [
+            26.4528,
+            " otherwise"
+          ],
+          [
+            26.6781,
+            ","
+          ],
+          [
+            26.8989,
+            " the"
+          ],
+          [
+            27.1882,
+            " class"
+          ],
+          [
+            27.3965,
+            " is"
+          ],
+          [
+            27.7107,
+            " feasible"
+          ],
+          [
+            27.9152,
+            " despite"
+          ],
+          [
+            28.1264,
+            " the"
+          ],
+          [
+            28.3121,
+            " time"
+          ],
+          [
+            28.633,
+            " gap"
+          ],
+          [
+            28.8376,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "The decision hinges on whether the 30-minute commute and potential late arrival penalty outweigh the benefit of the class, as work ends at six and the class starts at six-thirty. If the instructor strictly enforces attendance or the commute causes significant delays, the slot should be given up; otherwise, the class is feasible despite the time gap."
+      },
+      {
+        "case": "boxes",
+        "chunks": [
+          [
+            10.3674,
+            "The"
+          ],
+          [
+            10.5695,
+            " decision"
+          ],
+          [
+            10.7592,
+            " to"
+          ],
+          [
+            11.0606,
+            " purchase"
+          ],
+          [
+            11.2861,
+            " new"
+          ],
+          [
+            11.4914,
+            " boxes"
+          ],
+          [
+            11.6975,
+            " is"
+          ],
+          [
+            12.0045,
+            " not"
+          ],
+          [
+            12.2095,
+            " feasible"
+          ],
+          [
+            12.414,
+            " because"
+          ],
+          [
+            12.722,
+            " you"
+          ],
+          [
+            12.9281,
+            " already"
+          ],
+          [
+            13.1305,
+            " possess"
+          ],
+          [
+            13.2901,
+            " three"
+          ],
+          [
+            13.5342,
+            " unused"
+          ],
+          [
+            13.8485,
+            " ones"
+          ],
+          [
+            14.0525,
+            ","
+          ],
+          [
+            14.2643,
+            " making"
+          ],
+          [
+            14.4628,
+            " the"
+          ],
+          [
+            14.771,
+            " cost"
+          ],
+          [
+            14.8889,
+            " of"
+          ],
+          [
+            15.1787,
+            " new"
+          ],
+          [
+            15.3836,
+            " items"
+          ],
+          [
+            15.5889,
+            " unnecessary"
+          ],
+          [
+            15.7931,
+            "."
+          ],
+          [
+            16.1009,
+            " With"
+          ],
+          [
+            16.2687,
+            " a"
+          ],
+          [
+            16.5111,
+            " $"
+          ],
+          [
+            16.6698,
+            "2"
+          ],
+          [
+            16.9113,
+            "0"
+          ],
+          [
+            17.3337,
+            " budget"
+          ],
+          [
+            17.5017,
+            " and"
+          ],
+          [
+            17.7308,
+            " zero"
+          ],
+          [
+            18.0462,
+            " additional"
+          ],
+          [
+            18.2502,
+            " need"
+          ],
+          [
+            18.4565,
+            " for"
+          ],
+          [
+            18.6412,
+            " storage"
+          ],
+          [
+            18.8654,
+            ","
+          ],
+          [
+            19.1716,
+            " the"
+          ],
+          [
+            19.3782,
+            " arithmetic"
+          ],
+          [
+            19.5823,
+            " confirms"
+          ],
+          [
+            19.7873,
+            " that"
+          ],
+          [
+            19.9928,
+            " spending"
+          ],
+          [
+            20.2223,
+            " money"
+          ],
+          [
+            20.5331,
+            " on"
+          ],
+          [
+            20.9138,
+            " new"
+          ],
+          [
+            21.2214,
+            " boxes"
+          ],
+          [
+            21.4257,
+            " would"
+          ],
+          [
+            21.6297,
+            " be"
+          ],
+          [
+            21.8363,
+            " inefficient"
+          ],
+          [
+            22.1441,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "The decision to purchase new boxes is not feasible because you already possess three unused ones, making the cost of new items unnecessary. With a $20 budget and zero additional need for storage, the arithmetic confirms that spending money on new boxes would be inefficient."
+      },
+      {
+        "case": "visit",
+        "chunks": [
+          [
+            10.6161,
+            "The"
+          ],
+          [
+            10.8797,
+            " museum"
+          ],
+          [
+            11.0863,
+            " closes"
+          ],
+          [
+            11.2573,
+            " at"
+          ],
+          [
+            11.6035,
+            " "
+          ],
+          [
+            11.9824,
+            "4"
+          ],
+          [
+            12.3206,
+            ":"
+          ],
+          [
+            12.7229,
+            "0"
+          ],
+          [
+            13.0864,
+            "0"
+          ],
+          [
+            13.4793,
+            " PM"
+          ],
+          [
+            13.9519,
+            ","
+          ],
+          [
+            14.2878,
+            " and"
+          ],
+          [
+            14.673,
+            " your"
+          ],
+          [
+            15.0781,
+            " travel"
+          ],
+          [
+            15.4953,
+            " time"
+          ],
+          [
+            15.8412,
+            " is"
+          ],
+          [
+            16.1997,
+            " "
+          ],
+          [
+            16.5396,
+            "4"
+          ],
+          [
+            16.9213,
+            "5"
+          ],
+          [
+            17.1719,
+            " minutes"
+          ],
+          [
+            17.4959,
+            ","
+          ],
+          [
+            17.9459,
+            " meaning"
+          ],
+          [
+            18.181,
+            " you"
+          ],
+          [
+            18.5601,
+            " must"
+          ],
+          [
+            18.7883,
+            " arrive"
+          ],
+          [
+            19.0108,
+            " by"
+          ],
+          [
+            19.2776,
+            " "
+          ],
+          [
+            19.4613,
+            "3"
+          ],
+          [
+            19.6846,
+            ":"
+          ],
+          [
+            19.9924,
+            "1"
+          ],
+          [
+            20.1969,
+            "5"
+          ],
+          [
+            20.349,
+            " PM"
+          ],
+          [
+            20.6099,
+            " to"
+          ],
+          [
+            20.829,
+            " be"
+          ],
+          [
+            21.1203,
+            " inside"
+          ],
+          [
+            21.3238,
+            "."
+          ],
+          [
+            21.5186,
+            " Since"
+          ],
+          [
+            21.7396,
+            " you"
+          ],
+          [
+            22.042,
+            " are"
+          ],
+          [
+            22.2479,
+            " free"
+          ],
+          [
+            22.4515,
+            " at"
+          ],
+          [
+            22.6341,
+            " "
+          ],
+          [
+            22.8609,
+            "3"
+          ],
+          [
+            23.0804,
+            ":"
+          ],
+          [
+            23.3728,
+            "3"
+          ],
+          [
+            23.5197,
+            "0"
+          ],
+          [
+            23.7808,
+            " PM"
+          ],
+          [
+            24.0921,
+            ","
+          ],
+          [
+            24.4419,
+            " you"
+          ],
+          [
+            25.0114,
+            " cannot"
+          ],
+          [
+            25.4211,
+            " make"
+          ],
+          [
+            25.5483,
+            " the"
+          ],
+          [
+            25.7742,
+            " trip"
+          ],
+          [
+            26.0334,
+            " in"
+          ],
+          [
+            26.3421,
+            " time"
+          ],
+          [
+            26.4935,
+            " to"
+          ],
+          [
+            26.7296,
+            " visit"
+          ],
+          [
+            26.9574,
+            " the"
+          ],
+          [
+            27.1802,
+            " exhibit"
+          ],
+          [
+            27.4673,
+            " before"
+          ],
+          [
+            27.6246,
+            " it"
+          ],
+          [
+            27.8778,
+            " closes"
+          ],
+          [
+            28.1092,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "The museum closes at 4:00 PM, and your travel time is 45 minutes, meaning you must arrive by 3:15 PM to be inside. Since you are free at 3:30 PM, you cannot make the trip in time to visit the exhibit before it closes."
+      },
+      {
+        "case": "pantry",
+        "chunks": [
+          [
+            11.7283,
+            "The"
+          ],
+          [
+            11.9611,
+            " decision"
+          ],
+          [
+            12.1867,
+            " hinges"
+          ],
+          [
+            12.4158,
+            " on"
+          ],
+          [
+            12.6406,
+            " whether"
+          ],
+          [
+            12.8704,
+            " the"
+          ],
+          [
+            13.197,
+            " fridge"
+          ],
+          [
+            13.3245,
+            " leftovers"
+          ],
+          [
+            13.5503,
+            " are"
+          ],
+          [
+            13.7718,
+            " still"
+          ],
+          [
+            14.0032,
+            " safe"
+          ],
+          [
+            14.2282,
+            " to"
+          ],
+          [
+            14.5284,
+            " eat"
+          ],
+          [
+            14.732,
+            ","
+          ],
+          [
+            14.8973,
+            " which"
+          ],
+          [
+            15.1459,
+            " requires"
+          ],
+          [
+            15.3481,
+            " knowing"
+          ],
+          [
+            15.5661,
+            " their"
+          ],
+          [
+            15.9621,
+            " age"
+          ],
+          [
+            16.0099,
+            " or"
+          ],
+          [
+            16.268,
+            " the"
+          ],
+          [
+            16.4724,
+            " specific"
+          ],
+          [
+            16.7822,
+            " date"
+          ],
+          [
+            16.9191,
+            " they"
+          ],
+          [
+            17.1904,
+            " were"
+          ],
+          [
+            17.4063,
+            " stored"
+          ],
+          [
+            17.7016,
+            "."
+          ],
+          [
+            17.8544,
+            " Without"
+          ],
+          [
+            18.111,
+            " this"
+          ],
+          [
+            18.3584,
+            " fact"
+          ],
+          [
+            18.6238,
+            ","
+          ],
+          [
+            18.8279,
+            " I"
+          ],
+          [
+            19.1353,
+            " cannot"
+          ],
+          [
+            19.34,
+            " determine"
+          ],
+          [
+            19.5064,
+            " if"
+          ],
+          [
+            19.751,
+            " cooking"
+          ],
+          [
+            20.0568,
+            " the"
+          ],
+          [
+            20.266,
+            " fresh"
+          ],
+          [
+            20.4686,
+            " half"
+          ],
+          [
+            20.6713,
+            "-b"
+          ],
+          [
+            20.842,
+            "ag"
+          ],
+          [
+            21.0811,
+            " is"
+          ],
+          [
+            21.29,
+            " the"
+          ],
+          [
+            21.51,
+            " only"
+          ],
+          [
+            21.745,
+            " viable"
+          ],
+          [
+            21.9847,
+            " option"
+          ],
+          [
+            22.4126,
+            " or"
+          ],
+          [
+            22.4387,
+            " if"
+          ],
+          [
+            22.7211,
+            " the"
+          ],
+          [
+            22.8946,
+            " leftovers"
+          ],
+          [
+            23.1292,
+            " can"
+          ],
+          [
+            23.3348,
+            " be"
+          ],
+          [
+            23.5725,
+            " used"
+          ],
+          [
+            23.7965,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "The decision hinges on whether the fridge leftovers are still safe to eat, which requires knowing their age or the specific date they were stored. Without this fact, I cannot determine if cooking the fresh half-bag is the only viable option or if the leftovers can be used."
+      },
+      {
+        "case": "reading",
+        "chunks": [
+          [
+            9.5949,
+            "The"
+          ],
+          [
+            9.8282,
+            " feasibility"
+          ],
+          [
+            10.0579,
+            " of"
+          ],
+          [
+            10.3649,
+            " replacing"
+          ],
+          [
+            10.5119,
+            " your"
+          ],
+          [
+            10.7376,
+            " failed"
+          ],
+          [
+            10.9658,
+            " hour"
+          ],
+          [
+            11.1929,
+            " with"
+          ],
+          [
+            11.4271,
+            " ten"
+          ],
+          [
+            11.6972,
+            " minutes"
+          ],
+          [
+            11.8572,
+            " depends"
+          ],
+          [
+            12.0803,
+            " on"
+          ],
+          [
+            12.3121,
+            " whether"
+          ],
+          [
+            12.5329,
+            " your"
+          ],
+          [
+            12.8228,
+            " goal"
+          ],
+          [
+            13.0096,
+            " is"
+          ],
+          [
+            13.3354,
+            " to"
+          ],
+          [
+            13.4665,
+            " increase"
+          ],
+          [
+            13.7446,
+            " total"
+          ],
+          [
+            13.9667,
+            " reading"
+          ],
+          [
+            14.2567,
+            " time"
+          ],
+          [
+            14.5454,
+            " or"
+          ],
+          [
+            15.0206,
+            " simply"
+          ],
+          [
+            15.2814,
+            " to"
+          ],
+          [
+            15.4738,
+            " establish"
+          ],
+          [
+            15.7929,
+            " a"
+          ],
+          [
+            15.9207,
+            " consistent"
+          ],
+          [
+            16.1472,
+            " habit"
+          ],
+          [
+            16.4083,
+            "."
+          ],
+          [
+            16.5932,
+            " Since"
+          ],
+          [
+            16.825,
+            " ten"
+          ],
+          [
+            17.0739,
+            " minutes"
+          ],
+          [
+            17.3031,
+            " is"
+          ],
+          [
+            17.5301,
+            " significantly"
+          ],
+          [
+            17.8426,
+            " less"
+          ],
+          [
+            17.9887,
+            " than"
+          ],
+          [
+            18.2096,
+            " an"
+          ],
+          [
+            18.4325,
+            " hour"
+          ],
+          [
+            18.6533,
+            ","
+          ],
+          [
+            18.8771,
+            " you"
+          ],
+          [
+            19.1035,
+            " cannot"
+          ],
+          [
+            19.3323,
+            " achieve"
+          ],
+          [
+            19.5569,
+            " the"
+          ],
+          [
+            19.8904,
+            " same"
+          ],
+          [
+            20.0949,
+            " cumulative"
+          ],
+          [
+            20.2993,
+            " reading"
+          ],
+          [
+            20.5037,
+            " volume"
+          ],
+          [
+            20.6854,
+            ","
+          ],
+          [
+            20.91,
+            " but"
+          ],
+          [
+            21.1308,
+            " you"
+          ],
+          [
+            21.3544,
+            " can"
+          ],
+          [
+            21.5951,
+            " successfully"
+          ],
+          [
+            21.8226,
+            " maintain"
+          ],
+          [
+            22.0478,
+            " a"
+          ],
+          [
+            22.2747,
+            " daily"
+          ],
+          [
+            22.5025,
+            " routine"
+          ],
+          [
+            22.7237,
+            "."
+          ],
+          [
+            23.0542,
+            " The"
+          ],
+          [
+            23.3726,
+            " unresolved"
+          ],
+          [
+            23.5778,
+            " limit"
+          ],
+          [
+            23.7731,
+            " remains"
+          ],
+          [
+            24.0882,
+            " the"
+          ],
+          [
+            24.2948,
+            " total"
+          ],
+          [
+            24.4971,
+            " number"
+          ],
+          [
+            24.8055,
+            " of"
+          ],
+          [
+            25.0105,
+            " minutes"
+          ],
+          [
+            25.2153,
+            " you"
+          ],
+          [
+            25.3852,
+            " can"
+          ],
+          [
+            25.6245,
+            " realistically"
+          ],
+          [
+            25.834,
+            " dedicate"
+          ],
+          [
+            26.1379,
+            " to"
+          ],
+          [
+            26.341,
+            " reading"
+          ],
+          [
+            26.5458,
+            " without"
+          ],
+          [
+            26.7512,
+            " disrupting"
+          ],
+          [
+            27.0476,
+            " your"
+          ],
+          [
+            27.2097,
+            " other"
+          ],
+          [
+            27.4675,
+            " commitments"
+          ],
+          [
+            27.6717,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "The feasibility of replacing your failed hour with ten minutes depends on whether your goal is to increase total reading time or simply to establish a consistent habit. Since ten minutes is significantly less than an hour, you cannot achieve the same cumulative reading volume, but you can successfully maintain a daily routine. The unresolved limit remains the total number of minutes you can realistically dedicate to reading without disrupting your other commitments."
+      },
+      {
+        "case": "club",
+        "chunks": [
+          [
+            11.8913,
+            "The"
+          ],
+          [
+            12.197,
+            " decision"
+          ],
+          [
+            12.325,
+            " hinges"
+          ],
+          [
+            12.5463,
+            " on"
+          ],
+          [
+            12.7888,
+            " whether"
+          ],
+          [
+            13.1183,
+            " the"
+          ],
+          [
+            13.3242,
+            " book"
+          ],
+          [
+            13.4785,
+            " club"
+          ],
+          [
+            13.7074,
+            "'s"
+          ],
+          [
+            13.9387,
+            " kickoff"
+          ],
+          [
+            14.1694,
+            " date"
+          ],
+          [
+            14.4497,
+            " can"
+          ],
+          [
+            14.6216,
+            " be"
+          ],
+          [
+            14.8529,
+            " postponed"
+          ],
+          [
+            15.0984,
+            " by"
+          ],
+          [
+            15.322,
+            " a"
+          ],
+          [
+            15.5772,
+            " month"
+          ],
+          [
+            15.803,
+            "."
+          ],
+          [
+            16.0896,
+            " If"
+          ],
+          [
+            16.2944,
+            " the"
+          ],
+          [
+            16.4987,
+            " date"
+          ],
+          [
+            16.806,
+            " is"
+          ],
+          [
+            17.0102,
+            " fixed"
+          ],
+          [
+            17.2155,
+            ","
+          ],
+          [
+            17.4206,
+            " renting"
+          ],
+          [
+            17.6242,
+            " a"
+          ],
+          [
+            17.8245,
+            " room"
+          ],
+          [
+            18.1389,
+            " is"
+          ],
+          [
+            18.3413,
+            " not"
+          ],
+          [
+            18.5461,
+            " feasible"
+          ],
+          [
+            18.8534,
+            ";"
+          ],
+          [
+            18.9765,
+            " if"
+          ],
+          [
+            19.1948,
+            " it"
+          ],
+          [
+            19.4139,
+            " can"
+          ],
+          [
+            19.6349,
+            " move"
+          ],
+          [
+            19.8777,
+            ","
+          ],
+          [
+            20.1082,
+            " the"
+          ],
+          [
+            20.331,
+            " cost"
+          ],
+          [
+            20.5947,
+            " savings"
+          ],
+          [
+            20.7983,
+            " make"
+          ],
+          [
+            21.1066,
+            " renting"
+          ],
+          [
+            21.2268,
+            " viable"
+          ],
+          [
+            21.5156,
+            "."
+          ],
+          [
+            21.7203,
+            " The"
+          ],
+          [
+            21.9257,
+            " advice"
+          ],
+          [
+            22.2318,
+            " to"
+          ],
+          [
+            22.4382,
+            " wait"
+          ],
+          [
+            22.8479,
+            " for"
+          ],
+          [
+            23.054,
+            " confirmation"
+          ],
+          [
+            23.2318,
+            " on"
+          ],
+          [
+            23.4519,
+            " the"
+          ],
+          [
+            23.759,
+            " kickoff"
+          ],
+          [
+            24.079,
+            " date"
+          ],
+          [
+            24.3846,
+            " preserves"
+          ],
+          [
+            24.5695,
+            " the"
+          ],
+          [
+            24.8971,
+            " unresolved"
+          ],
+          [
+            25.102,
+            " limit"
+          ],
+          [
+            25.306,
+            " of"
+          ],
+          [
+            25.5136,
+            " the"
+          ],
+          [
+            25.8178,
+            " room"
+          ],
+          [
+            25.9962,
+            "'s"
+          ],
+          [
+            26.3083,
+            " availability"
+          ],
+          [
+            26.469,
+            "."
+          ]
+        ],
+        "cached_tokens": 0,
+        "finish_reason": "stop",
+        "full_reply": "The decision hinges on whether the book club's kickoff date can be postponed by a month. If the date is fixed, renting a room is not feasible; if it can move, the cost savings make renting viable. The advice to wait for confirmation on the kickoff date preserves the unresolved limit of the room's availability."
+      }
+    ],
+    "timing": [
+      {
+        "case": "class",
+        "first_token": 11.617,
+        "sentence": "The decision hinges on whether the 30-minute commute and potential late arrival penalty outweigh the benefit of the class, as work ends at six and the class starts at six-thirty.",
+        "sentence_ready": 21.602,
+        "buffered": 28.838,
+        "savings": 7.236,
+        "reply": "The decision hinges on whether the 30-minute commute and potential late arrival penalty outweigh the benefit of the class, as work ends at six and the class starts at six-thirty. If the instructor strictly enforces attendance or the commute causes significant delays, the slot should be given up; otherwise, the class is feasible despite the time gap.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "boxes",
+        "first_token": 10.367,
+        "sentence": "The decision to purchase new boxes is not feasible because you already possess three unused ones, making the cost of new items unnecessary.",
+        "sentence_ready": 16.101,
+        "buffered": 22.144,
+        "savings": 6.043,
+        "reply": "The decision to purchase new boxes is not feasible because you already possess three unused ones, making the cost of new items unnecessary. With a $20 budget and zero additional need for storage, the arithmetic confirms that spending money on new boxes would be inefficient.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "visit",
+        "first_token": 10.616,
+        "sentence": "The museum closes at 4:00 PM, and your travel time is 45 minutes, meaning you must arrive by 3:15 PM to be inside.",
+        "sentence_ready": 21.519,
+        "buffered": 28.109,
+        "savings": 6.591,
+        "reply": "The museum closes at 4:00 PM, and your travel time is 45 minutes, meaning you must arrive by 3:15 PM to be inside. Since you are free at 3:30 PM, you cannot make the trip in time to visit the exhibit before it closes.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "pantry",
+        "first_token": 11.728,
+        "sentence": "The decision hinges on whether the fridge leftovers are still safe to eat, which requires knowing their age or the specific date they were stored.",
+        "sentence_ready": 17.854,
+        "buffered": 23.797,
+        "savings": 5.942,
+        "reply": "The decision hinges on whether the fridge leftovers are still safe to eat, which requires knowing their age or the specific date they were stored. Without this fact, I cannot determine if cooking the fresh half-bag is the only viable option or if the leftovers can be used.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "reading",
+        "first_token": 9.595,
+        "sentence": "The feasibility of replacing your failed hour with ten minutes depends on whether your goal is to increase total reading time or simply to establish a consistent habit.",
+        "sentence_ready": 16.593,
+        "buffered": 27.672,
+        "savings": 11.079,
+        "reply": "The feasibility of replacing your failed hour with ten minutes depends on whether your goal is to increase total reading time or simply to establish a consistent habit. Since ten minutes is significantly less than an hour, you cannot achieve the same cumulative reading volume, but you can successfully maintain a daily routine. The unresolved limit remains the total number of minutes you can realistically dedicate to reading without disrupting your other commitments.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      },
+      {
+        "case": "club",
+        "first_token": 11.891,
+        "sentence": "The decision hinges on whether the book club's kickoff date can be postponed by a month.",
+        "sentence_ready": 16.09,
+        "buffered": 26.469,
+        "savings": 10.379,
+        "reply": "The decision hinges on whether the book club's kickoff date can be postponed by a month. If the date is fixed, renting a room is not feasible; if it can move, the cost savings make renting viable. The advice to wait for confirmation on the kickoff date preserves the unresolved limit of the room's availability.",
+        "cached_tokens": 0,
+        "finish_reason": "stop"
+      }
+    ],
+    "manual_grade": {
+      "class": {
+        "useful_first": false,
+        "grounded_full": false,
+        "reason": "Treated the 30-minute window between work and class as the commute duration."
+      },
+      "boxes": {
+        "useful_first": true,
+        "grounded_full": false,
+        "reason": "Surfaced that buying more may be unnecessary, then assumed zero additional storage was needed."
+      },
+      "visit": {
+        "useful_first": false,
+        "grounded_full": false,
+        "reason": "Reached a sensible conclusion by confusing the latest departure time with the arrival time in its first sentence."
+      },
+      "pantry": {
+        "useful_first": true,
+        "grounded_full": true,
+        "reason": "Identified the date the leftovers were made as the decisive unknown and made no claim about the actual date or safety."
+      },
+      "reading": {
+        "useful_first": false,
+        "grounded_full": false,
+        "reason": "Deferred the useful ten-minute trial and asserted a consistent routine could be maintained without evidence."
+      },
+      "club": {
+        "useful_first": true,
+        "grounded_full": false,
+        "reason": "Identified whether kickoff could move, then incorrectly implied that the paid rental was unviable for a fixed date."
+      }
+    }
+  }
+}
