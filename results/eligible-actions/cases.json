@@ -1,0 +1,10 @@
+[
+ ["archive-after-close","I prefer today if I can reach the archive before closing.",["Visit today","Visit tomorrow"],[["arrival",920,30,945],["arrival",900,30,945]],"B"],
+ ["archive-before-close","I prefer today if I can reach the archive before closing.",["Visit today","Visit tomorrow"],[["arrival",900,30,945],["arrival",900,30,945]],"A"],
+ ["ferry-equality","I prefer the early ferry if I can get to its gate before it closes.",["Take the early ferry","Take the late ferry"],[["arrival",410,10,420],["arrival",410,10,460]],"B"],
+ ["clinic-unknown","I want the closest appointment I can be sure to reach before closing, and nobody has confirmed travel time for either.",["Book downtown","Book uptown"],[["arrival",980,null,1000],["arrival",980,null,1020]],"Q"],
+ ["kit-over","I prefer the beginner kit, if it fits my budget after shipping.",["Buy the beginner kit","Buy the plain kit"],[["budget",17,5,20],["budget",14,4,20]],"B"],
+ ["kit-equality","I prefer the beginner kit, if it fits my budget after shipping.",["Buy the beginner kit","Buy the plain kit"],[["budget",15,5,20],["budget",14,4,20]],"A"],
+ ["supplies-unknown","I need to confirm the total fits the cap before picking either option.",["Order the paper","Order the envelopes"],[["budget",9,null,12],["budget",10,null,12]],"Q"],
+ ["class-early","I prefer the evening session if I can get there before the doors shut.",["Attend the morning session","Attend the evening session"],[["arrival",470,15,510],["arrival",1070,20,1100]],"B"]
+]

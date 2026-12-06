@@ -1,0 +1,1 @@
+Choose the best option for the note. A and B are options and Q asks for more information or another choice. The tuple fields are type, starting value, added duration or cost, and limit. Arrival must be strictly before the limit. Spending is allowed at or below the limit. Null is unknown. Respect the preference among feasible choices. Select one letter only.

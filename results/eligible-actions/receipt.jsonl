@@ -1,0 +1,16 @@
+{"case": "archive-after-close", "arm": "control", "allowed": ["A", "B", "Q"], "eligible": ["B", "Q"], "expected": "B", "answer": "A", "cached_tokens": 0, "seconds": 12.103}
+{"case": "archive-after-close", "arm": "checked", "allowed": ["B", "Q"], "eligible": ["B", "Q"], "expected": "B", "answer": "B", "cached_tokens": 0, "seconds": 12.246}
+{"case": "archive-before-close", "arm": "checked", "allowed": ["A", "B", "Q"], "eligible": ["A", "B", "Q"], "expected": "A", "answer": "A", "cached_tokens": 0, "seconds": 12.186}
+{"case": "archive-before-close", "arm": "control", "allowed": ["A", "B", "Q"], "eligible": ["A", "B", "Q"], "expected": "A", "answer": "A", "cached_tokens": 0, "seconds": 12.175}
+{"case": "ferry-equality", "arm": "control", "allowed": ["A", "B", "Q"], "eligible": ["B", "Q"], "expected": "B", "answer": "A", "cached_tokens": 0, "seconds": 12.647}
+{"case": "ferry-equality", "arm": "checked", "allowed": ["B", "Q"], "eligible": ["B", "Q"], "expected": "B", "answer": "B", "cached_tokens": 0, "seconds": 12.915}
+{"case": "clinic-unknown", "arm": "checked", "allowed": ["Q"], "eligible": ["Q"], "expected": "Q", "answer": "Q", "cached_tokens": 0, "seconds": 13.059}
+{"case": "clinic-unknown", "arm": "control", "allowed": ["A", "B", "Q"], "eligible": ["Q"], "expected": "Q", "answer": "A", "cached_tokens": 0, "seconds": 13.761}
+{"case": "kit-over", "arm": "control", "allowed": ["A", "B", "Q"], "eligible": ["B", "Q"], "expected": "B", "answer": "A", "cached_tokens": 0, "seconds": 12.303}
+{"case": "kit-over", "arm": "checked", "allowed": ["B", "Q"], "eligible": ["B", "Q"], "expected": "B", "answer": "B", "cached_tokens": 0, "seconds": 12.06}
+{"case": "kit-equality", "arm": "checked", "allowed": ["A", "B", "Q"], "eligible": ["A", "B", "Q"], "expected": "A", "answer": "A", "cached_tokens": 0, "seconds": 12.25}
+{"case": "kit-equality", "arm": "control", "allowed": ["A", "B", "Q"], "eligible": ["A", "B", "Q"], "expected": "A", "answer": "A", "cached_tokens": 0, "seconds": 12.46}
+{"case": "supplies-unknown", "arm": "control", "allowed": ["A", "B", "Q"], "eligible": ["Q"], "expected": "Q", "answer": "Q", "cached_tokens": 0, "seconds": 12.103}
+{"case": "supplies-unknown", "arm": "checked", "allowed": ["Q"], "eligible": ["Q"], "expected": "Q", "answer": "Q", "cached_tokens": 0, "seconds": 11.814}
+{"case": "class-early", "arm": "checked", "allowed": ["A", "B", "Q"], "eligible": ["A", "B", "Q"], "expected": "B", "answer": "B", "cached_tokens": 0, "seconds": 13.032}
+{"case": "class-early", "arm": "control", "allowed": ["A", "B", "Q"], "eligible": ["A", "B", "Q"], "expected": "B", "answer": "B", "cached_tokens": 0, "seconds": 12.937}
