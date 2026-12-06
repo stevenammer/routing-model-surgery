@@ -12,6 +12,8 @@ Can a targeted change inside a small language model improve the decision to answ
 
 **V4 on Kaggle:** changing one vector before the answer mapping flipped 0/128 routes at each tested block. The final-token letter control flipped 125/128. [V4 results, Lean certificate and Colab notebook](results/v4/README.md)
 
+**V5:** an aligned intent change transferred without the donor’s appointment in 347/360 synthetic scheduling tests. Qwen's early fact edits moved the route, and the primary post-fact test missed its gate. [V5 results and Lean checks](results/v5/README.md)
+
 ## Results
 
 | Claim | Evidence |
