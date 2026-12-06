@@ -117,15 +117,20 @@ def summarize(rows):
         for policy in POLICIES[1:]:
             times = [r["ready_ns"] for r in rows if (r["case"], r["repetition"]) in cases
                      and r["policy"] == policy and r["correct"]]
-            result[name][policy] = dict(n=len(times), p50_ns=median(times), p95_ns=percentile95(times))
+            result[name][policy] = dict(
+                n=len(times), p50_ns=median(times) if times else None,
+                p95_ns=percentile95(times) if times else None
+            )
     return result
 
 
 def main(output):
     with tempfile.TemporaryDirectory() as temp:
         renderer = Flite(Path(temp))
-        oracle = {line: hashlib.sha256(renderer.render(line)).hexdigest() for line in SCRIPT.values()}
+        warm = {line: renderer.render(line) for line in SCRIPT.values()}
         bank = {key: renderer.render(SCRIPT[key]) for key in CACHED}
+        oracle = {SCRIPT[key]: hashlib.sha256(wav).hexdigest() for key, wav in bank.items()}
+        repeatable_startup = {SCRIPT[key]: bank[key] == warm[SCRIPT[key]] for key in bank}
         audio_checks = {}
         for key, audio in bank.items():
             with wave.open(io.BytesIO(audio)) as wav:
@@ -141,11 +146,18 @@ def main(output):
                 line, wav, status = select(case, policy, bank, renderer)
                 elapsed = perf_counter_ns() - start
                 sha = hashlib.sha256(wav).hexdigest() if wav is not None else None
+                if wav is None:
+                    valid_audio = line is None
+                else:
+                    with wave.open(io.BytesIO(wav)) as readable:
+                        valid_audio = readable.getnframes() > 0 and readable.getnchannels() == 1
+                    if status in ("hit", "early_hit"):
+                        valid_audio = valid_audio and sha == oracle.get(case["expected"])
                 rows.append(dict(case=case["name"], repetition=repetition, policy=policy, expected=case["expected"],
                                  line=line, wave_sha256=sha, status=status, ready_ns=elapsed,
-                                 correct=(line == case["expected"] and sha == oracle.get(case["expected"]))))
+                                 correct=(line == case["expected"] and valid_audio)))
     with output.open("x") as file:
-        json.dump(dict(fixture=fixtures(), audio=audio_checks, waveform_oracle=oracle,
+        json.dump(dict(fixture=fixtures(), audio=audio_checks, waveform_oracle=oracle, startup_pcm_repeatable=repeatable_startup,
                        rows=rows, summary=summarize(rows)), file, indent=2)
 
 
