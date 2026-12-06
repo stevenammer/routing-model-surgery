@@ -1,0 +1,9 @@
+# Synthetic appointment control for cross-model transfer
+
+Train three pairs of small MLPs from scratch on independently seeded synthetic intent and appointment-slot examples. The models have different encoder nonlinearities and a 12-dimensional latent. Train them to answer with the recipient's current mapping and predict its current appointment slot. Read the A/B mapping in the decoder so no donor mapping is required in the latent. This is a controlled architecture, separate from the Qwen experiment.
+
+Fit a ridge alignment on 480 independently generated noisy calibration inputs per model pair. The recipient's intent and slot must decode correctly before intervention. In the test, the donor has the opposite intent and a different slot. Transport the same-slot donor intent contrast through the fitted map and add it to the recipient's latent. Compare the raw contrast, a shuffled alignment, an unrelated same-intent slot contrast and the full translated donor latent. Swap the mapping between the donor and recipient. Count all 360 test interventions. Primary outcome is correct donor intent under recipient mapping AND preservation of the recipient slot. Record donor-slot leakage separately. Test every ordered unequal slot pair, both intent directions, both recipient mappings and three seed pairs.
+
+## Replication after the original run
+
+The first run produced only 307/360 initially clean pairs. Keep that run and its full denominator. Before the independent replication, set new training seeds 811, 927 and 1049 and increase the training duration from 350 to 1,400 optimizer steps. Keep the architecture, data generation, fit and interventions fixed. Report all 360 new rows and the initially clean subset for each run. This replication is a check of the result with better-qualified models.
