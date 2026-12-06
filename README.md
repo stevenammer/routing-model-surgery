@@ -10,6 +10,8 @@ Can a targeted change inside a small language model improve the decision to answ
 - **One edit doesn't move it.** Swapping the single internal vector the rules picked in advance flipped 0 of 512 decisions, and 0 of 16 test families beat the controls.
 - **V3 tested other positions in the same block.** The final-token transplant flipped 96/96 decisions and met the locked gate. The crossed-donor result was letter-leaning. [V3 results and Lean certificate](results/v3/README.md)
 
+[V4 protocol and Colab notebook](v4/README.md) test an activation before the answer mapping.
+
 ## Results
 
 | Claim | Evidence |

@@ -18,6 +18,14 @@ Raw receipt SHA-256 `af2a7ef529e3c2d2dd075e88739f2ecba9135648b49885e3d5cb3a59008
 
 [Raw CPU receipt](position-cpu-receipt.json) · [Independent summary](position-cpu-summary.json) · [Lean certificate](PositionCPU.lean) · [Lean output](position-cpu-lean.txt) · [Reproduction](../../v3/REPRODUCE.md)
 
+## Independent Kaggle GPU replication
+
+On a Tesla T4, the same 96 fixtures gave 96 final-token matched flips, 0 route-only flips and 96 letter-only flips. The changed-flag and delimiter sites each gave zero matched flips. Clean accuracy was 96/96, irrelevant flags changed 0 decisions, and both identity checks recorded zero error. The final site cleared the locked gate with a mean edge of 18.64 logits and the crossed contrast favored the answer letter by 15.43 logits. The GPU result agrees on all registered site verdicts with the CPU result.
+
+[Raw Kaggle receipt](position-kaggle-receipt.json) · [Independent summary](position-kaggle-summary.json) · [Lean certificate](PositionKaggle.lean) · [Lean output](position-kaggle-lean.txt)
+
+Receipt SHA-256 `c77bb3b147762730d8eb266ce04972942aff900d161b4cc5cb4ef5e6f337ff50`. [V4 tests an earlier position before the letter assignment](../../v4/README.md).
+
 ## Separate CPU canary
 
 The locked experiment tests 96 cases from 12 new synthetic families at block 17. The private free-GPU run was queued at this checkpoint. The CPU canary uses the same model revision, qualified adapter, FP32 and block 17 on one separate synthetic pair, scored under both A/B mappings and both patch directions. Its observations do not enter the locked test.

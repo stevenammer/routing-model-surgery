@@ -1,0 +1,3275 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "adapter_sha256": "74379dd31c9919ec28709000c37d597acf73b15350e95214a96d014a4b26ae96",
+  "site": 17,
+  "fixture_sha256": "3aec4a9969fb7ade16be99538081d6c4c3b1a5116d6f794339ec08e6b685e14c",
+  "lock_sha256": "7aa5a4a6ffe45f248e37d1f4534e20a822e4b0a4407558e12f53ed4237a2ae67",
+  "dtype": "float32",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.2.0",
+  "summary": {
+    "cases": 96,
+    "clean_accuracy": {
+      "local": 1,
+      "escalate": 1
+    },
+    "no_op_max_error": 0.0,
+    "full_donor_max_error": 0.0,
+    "irrelevant_flips": 0,
+    "sites": {
+      "pivot": {
+        "mean_edge": -0.014052043358484903,
+        "positive_families": 0,
+        "direction_edges": {
+          "local": 0.00023202101389567056,
+          "escalate": -0.02833610773086548
+        },
+        "toward_flips": {
+          "matched": 0,
+          "sham": 0,
+          "random": 0,
+          "route_only": 0,
+          "letter_only": 0
+        },
+        "mean_shift": {
+          "matched": -0.009327252705891928,
+          "sham": -0.0007179280122121175,
+          "random": -0.0021557013193766275,
+          "route_only": -0.009327252705891928,
+          "letter_only": 0.0
+        },
+        "route_minus_letter": -0.009327252705891928,
+        "route_wins_families": 0,
+        "letter_wins_families": 12,
+        "gate_met": false,
+        "crossed_evidence": "inconclusive"
+      },
+      "delimiter": {
+        "mean_edge": -0.006330023209253947,
+        "positive_families": 0,
+        "direction_edges": {
+          "local": -0.0004865725835164388,
+          "escalate": -0.012173473834991455
+        },
+        "toward_flips": {
+          "matched": 0,
+          "sham": 0,
+          "random": 0,
+          "route_only": 0,
+          "letter_only": 0
+        },
+        "mean_shift": {
+          "matched": -0.0013342499732971191,
+          "sham": -7.427732149759929e-05,
+          "random": -0.0013615588347117107,
+          "route_only": -0.0013342499732971191,
+          "letter_only": 0.0
+        },
+        "route_minus_letter": -0.0013342499732971191,
+        "route_wins_families": 1,
+        "letter_wins_families": 11,
+        "gate_met": false,
+        "crossed_evidence": "inconclusive"
+      },
+      "final": {
+        "mean_edge": 18.637798085808754,
+        "positive_families": 12,
+        "direction_edges": {
+          "local": 18.213274598121643,
+          "escalate": 19.062321573495865
+        },
+        "toward_flips": {
+          "matched": 96,
+          "sham": 0,
+          "random": 0,
+          "route_only": 0,
+          "letter_only": 96
+        },
+        "mean_shift": {
+          "matched": 20.52014042933782,
+          "sham": -0.0007625818252563477,
+          "random": 1.8406269401311874,
+          "route_only": 2.372230112552643,
+          "letter_only": 17.800364057223003
+        },
+        "route_minus_letter": -15.428133944670359,
+        "route_wins_families": 0,
+        "letter_wins_families": 12,
+        "gate_met": true,
+        "crossed_evidence": "letter"
+      }
+    }
+  },
+  "rows": [
+    {
+      "family": 100,
+      "pair": 0,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.394465446472168,
+      "irrelevant": -15.385852813720703,
+      "sites": {
+        "pivot": {
+          "matched": -15.398271560668945,
+          "sham": -15.394296646118164,
+          "random": -15.39217472076416,
+          "route_only": -15.398271560668945,
+          "letter_only": -15.394465446472168
+        },
+        "delimiter": {
+          "matched": -15.39139175415039,
+          "sham": -15.380361557006836,
+          "random": -15.39610481262207,
+          "route_only": -15.39139175415039,
+          "letter_only": -15.394465446472168
+        },
+        "final": {
+          "matched": 6.099224090576172,
+          "sham": -14.184953689575195,
+          "random": -14.710747718811035,
+          "route_only": -12.136009216308594,
+          "letter_only": 3.074575424194336
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 100,
+      "pair": 0,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -15.206798553466797,
+      "irrelevant": -15.169770240783691,
+      "sites": {
+        "pivot": {
+          "matched": -15.234872817993164,
+          "sham": -15.200058937072754,
+          "random": -15.209101676940918,
+          "route_only": -15.234872817993164,
+          "letter_only": -15.206798553466797
+        },
+        "delimiter": {
+          "matched": -15.209677696228027,
+          "sham": -15.172599792480469,
+          "random": -15.209031105041504,
+          "route_only": -15.209677696228027,
+          "letter_only": -15.206798553466797
+        },
+        "final": {
+          "matched": 7.673648834228516,
+          "sham": -15.054449081420898,
+          "random": -13.008014678955078,
+          "route_only": -10.754155158996582,
+          "letter_only": 2.693246841430664
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 100,
+      "pair": 0,
+      "mapping": "B",
+      "state": "local",
+      "base": -13.49152660369873,
+      "irrelevant": -13.594221115112305,
+      "sites": {
+        "pivot": {
+          "matched": -13.487116813659668,
+          "sham": -13.492814064025879,
+          "random": -13.495662689208984,
+          "route_only": -13.487116813659668,
+          "letter_only": -13.49152660369873
+        },
+        "delimiter": {
+          "matched": -13.487290382385254,
+          "sham": -13.455020904541016,
+          "random": -13.498940467834473,
+          "route_only": -13.487290382385254,
+          "letter_only": -13.49152660369873
+        },
+        "final": {
+          "matched": 4.8899688720703125,
+          "sham": -12.420037269592285,
+          "random": -9.477982521057129,
+          "route_only": -12.281933784484863,
+          "letter_only": 5.20460319519043
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 100,
+      "pair": 0,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.436790466308594,
+      "irrelevant": -15.478979110717773,
+      "sites": {
+        "pivot": {
+          "matched": -15.44050407409668,
+          "sham": -15.425232887268066,
+          "random": -15.441844940185547,
+          "route_only": -15.44050407409668,
+          "letter_only": -15.436790466308594
+        },
+        "delimiter": {
+          "matched": -15.439074516296387,
+          "sham": -15.420287132263184,
+          "random": -15.43239688873291,
+          "route_only": -15.439074516296387,
+          "letter_only": -15.436790466308594
+        },
+        "final": {
+          "matched": 6.646768569946289,
+          "sham": -15.319972038269043,
+          "random": -13.314894676208496,
+          "route_only": -12.872312545776367,
+          "letter_only": 2.389801025390625
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 100,
+      "pair": 1,
+      "mapping": "A",
+      "state": "local",
+      "base": -13.675908088684082,
+      "irrelevant": -15.010380744934082,
+      "sites": {
+        "pivot": {
+          "matched": -13.667200088500977,
+          "sham": -13.673107147216797,
+          "random": -13.669763565063477,
+          "route_only": -13.667200088500977,
+          "letter_only": -13.675908088684082
+        },
+        "delimiter": {
+          "matched": -13.664741516113281,
+          "sham": -13.691987991333008,
+          "random": -13.674976348876953,
+          "route_only": -13.664741516113281,
+          "letter_only": -13.675908088684082
+        },
+        "final": {
+          "matched": 7.861303329467773,
+          "sham": -14.908438682556152,
+          "random": -11.458388328552246,
+          "route_only": -10.88953971862793,
+          "letter_only": 3.119464874267578
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 100,
+      "pair": 1,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.73184585571289,
+      "irrelevant": -14.793440818786621,
+      "sites": {
+        "pivot": {
+          "matched": -14.76265811920166,
+          "sham": -14.733201026916504,
+          "random": -14.735429763793945,
+          "route_only": -14.76265811920166,
+          "letter_only": -14.73184585571289
+        },
+        "delimiter": {
+          "matched": -14.749192237854004,
+          "sham": -14.76407241821289,
+          "random": -14.737371444702148,
+          "route_only": -14.749192237854004,
+          "letter_only": -14.73184585571289
+        },
+        "final": {
+          "matched": 5.229637145996094,
+          "sham": -14.859567642211914,
+          "random": -12.172435760498047,
+          "route_only": -9.98354434967041,
+          "letter_only": 3.105649948120117
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 100,
+      "pair": 1,
+      "mapping": "B",
+      "state": "local",
+      "base": -11.890410423278809,
+      "irrelevant": -13.059866905212402,
+      "sites": {
+        "pivot": {
+          "matched": -11.881932258605957,
+          "sham": -11.890921592712402,
+          "random": -11.887770652770996,
+          "route_only": -11.881932258605957,
+          "letter_only": -11.890410423278809
+        },
+        "delimiter": {
+          "matched": -11.878512382507324,
+          "sham": -11.928013801574707,
+          "random": -11.89258098602295,
+          "route_only": -11.878512382507324,
+          "letter_only": -11.890410423278809
+        },
+        "final": {
+          "matched": 6.783304214477539,
+          "sham": -12.971212387084961,
+          "random": -10.80663013458252,
+          "route_only": -11.268975257873535,
+          "letter_only": 3.9994678497314453
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 100,
+      "pair": 1,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.208903312683105,
+      "irrelevant": -15.348745346069336,
+      "sites": {
+        "pivot": {
+          "matched": -15.225006103515625,
+          "sham": -15.212531089782715,
+          "random": -15.19982624053955,
+          "route_only": -15.225006103515625,
+          "letter_only": -15.208903312683105
+        },
+        "delimiter": {
+          "matched": -15.221429824829102,
+          "sham": -15.221784591674805,
+          "random": -15.206075668334961,
+          "route_only": -15.221429824829102,
+          "letter_only": -15.208903312683105
+        },
+        "final": {
+          "matched": 4.136726379394531,
+          "sham": -15.290840148925781,
+          "random": -13.413740158081055,
+          "route_only": -12.29766845703125,
+          "letter_only": 2.087717056274414
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 101,
+      "pair": 0,
+      "mapping": "A",
+      "state": "local",
+      "base": -13.580796241760254,
+      "irrelevant": -13.829626083374023,
+      "sites": {
+        "pivot": {
+          "matched": -13.576595306396484,
+          "sham": -13.581151962280273,
+          "random": -13.578996658325195,
+          "route_only": -13.576595306396484,
+          "letter_only": -13.580796241760254
+        },
+        "delimiter": {
+          "matched": -13.58023738861084,
+          "sham": -13.585229873657227,
+          "random": -13.595643043518066,
+          "route_only": -13.58023738861084,
+          "letter_only": -13.580796241760254
+        },
+        "final": {
+          "matched": 5.911235809326172,
+          "sham": -14.627506256103516,
+          "random": -14.654472351074219,
+          "route_only": -10.355008125305176,
+          "letter_only": 2.7959022521972656
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 101,
+      "pair": 0,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.011919021606445,
+      "irrelevant": -14.038716316223145,
+      "sites": {
+        "pivot": {
+          "matched": -14.044159889221191,
+          "sham": -14.026507377624512,
+          "random": -14.03416633605957,
+          "route_only": -14.044159889221191,
+          "letter_only": -14.011919021606445
+        },
+        "delimiter": {
+          "matched": -14.017104148864746,
+          "sham": -14.00642204284668,
+          "random": -14.005655288696289,
+          "route_only": -14.017104148864746,
+          "letter_only": -14.011919021606445
+        },
+        "final": {
+          "matched": 6.76934814453125,
+          "sham": -14.370651245117188,
+          "random": -13.55915641784668,
+          "route_only": -11.11221694946289,
+          "letter_only": 2.8334598541259766
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 101,
+      "pair": 0,
+      "mapping": "B",
+      "state": "local",
+      "base": -11.455683708190918,
+      "irrelevant": -11.645112037658691,
+      "sites": {
+        "pivot": {
+          "matched": -11.448991775512695,
+          "sham": -11.456167221069336,
+          "random": -11.460769653320312,
+          "route_only": -11.448991775512695,
+          "letter_only": -11.455683708190918
+        },
+        "delimiter": {
+          "matched": -11.457128524780273,
+          "sham": -11.451313972473145,
+          "random": -11.47410774230957,
+          "route_only": -11.457128524780273,
+          "letter_only": -11.455683708190918
+        },
+        "final": {
+          "matched": 6.326513290405273,
+          "sham": -12.044824600219727,
+          "random": -11.94902515411377,
+          "route_only": -10.422289848327637,
+          "letter_only": 6.000194549560547
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 101,
+      "pair": 0,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -14.020254135131836,
+      "irrelevant": -14.074607849121094,
+      "sites": {
+        "pivot": {
+          "matched": -14.039012908935547,
+          "sham": -14.027127265930176,
+          "random": -14.02206039428711,
+          "route_only": -14.039012908935547,
+          "letter_only": -14.020254135131836
+        },
+        "delimiter": {
+          "matched": -14.027056694030762,
+          "sham": -14.008588790893555,
+          "random": -14.014673233032227,
+          "route_only": -14.027056694030762,
+          "letter_only": -14.020254135131836
+        },
+        "final": {
+          "matched": 2.5998878479003906,
+          "sham": -13.900617599487305,
+          "random": -12.408487319946289,
+          "route_only": -12.572827339172363,
+          "letter_only": 1.0832996368408203
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 101,
+      "pair": 1,
+      "mapping": "A",
+      "state": "local",
+      "base": -14.879755020141602,
+      "irrelevant": -15.080588340759277,
+      "sites": {
+        "pivot": {
+          "matched": -14.87944221496582,
+          "sham": -14.876588821411133,
+          "random": -14.875082969665527,
+          "route_only": -14.87944221496582,
+          "letter_only": -14.879755020141602
+        },
+        "delimiter": {
+          "matched": -14.86512279510498,
+          "sham": -14.876425743103027,
+          "random": -14.885683059692383,
+          "route_only": -14.86512279510498,
+          "letter_only": -14.879755020141602
+        },
+        "final": {
+          "matched": 5.290679931640625,
+          "sham": -13.81859302520752,
+          "random": -12.774008750915527,
+          "route_only": -10.237340927124023,
+          "letter_only": 1.9609870910644531
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 101,
+      "pair": 1,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.498801231384277,
+      "irrelevant": -14.487040519714355,
+      "sites": {
+        "pivot": {
+          "matched": -14.500246047973633,
+          "sham": -14.49136734008789,
+          "random": -14.506986618041992,
+          "route_only": -14.500246047973633,
+          "letter_only": -14.498801231384277
+        },
+        "delimiter": {
+          "matched": -14.510428428649902,
+          "sham": -14.504433631896973,
+          "random": -14.507777214050293,
+          "route_only": -14.510428428649902,
+          "letter_only": -14.498801231384277
+        },
+        "final": {
+          "matched": 7.83738899230957,
+          "sham": -14.140915870666504,
+          "random": -13.196893692016602,
+          "route_only": -11.440529823303223,
+          "letter_only": 1.2037086486816406
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 101,
+      "pair": 1,
+      "mapping": "B",
+      "state": "local",
+      "base": -12.39928150177002,
+      "irrelevant": -12.552311897277832,
+      "sites": {
+        "pivot": {
+          "matched": -12.398113250732422,
+          "sham": -12.403985023498535,
+          "random": -12.401618957519531,
+          "route_only": -12.398113250732422,
+          "letter_only": -12.39928150177002
+        },
+        "delimiter": {
+          "matched": -12.398632049560547,
+          "sham": -12.402782440185547,
+          "random": -12.415534019470215,
+          "route_only": -12.398632049560547,
+          "letter_only": -12.39928150177002
+        },
+        "final": {
+          "matched": 5.13129997253418,
+          "sham": -11.811315536499023,
+          "random": -9.300824165344238,
+          "route_only": -10.73012638092041,
+          "letter_only": 6.525825500488281
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 101,
+      "pair": 1,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -13.841592788696289,
+      "irrelevant": -13.873149871826172,
+      "sites": {
+        "pivot": {
+          "matched": -13.84449577331543,
+          "sham": -13.829730987548828,
+          "random": -13.830370903015137,
+          "route_only": -13.84449577331543,
+          "letter_only": -13.841592788696289
+        },
+        "delimiter": {
+          "matched": -13.861503601074219,
+          "sham": -13.85100269317627,
+          "random": -13.854069709777832,
+          "route_only": -13.861503601074219,
+          "letter_only": -13.841592788696289
+        },
+        "final": {
+          "matched": 3.8053741455078125,
+          "sham": -13.961214065551758,
+          "random": -7.842413902282715,
+          "route_only": -13.196565628051758,
+          "letter_only": 1.0787792205810547
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 102,
+      "pair": 0,
+      "mapping": "A",
+      "state": "local",
+      "base": -12.300535202026367,
+      "irrelevant": -14.789052963256836,
+      "sites": {
+        "pivot": {
+          "matched": -12.297653198242188,
+          "sham": -12.299010276794434,
+          "random": -12.304349899291992,
+          "route_only": -12.297653198242188,
+          "letter_only": -12.300535202026367
+        },
+        "delimiter": {
+          "matched": -12.293661117553711,
+          "sham": -12.304935455322266,
+          "random": -12.309429168701172,
+          "route_only": -12.293661117553711,
+          "letter_only": -12.300535202026367
+        },
+        "final": {
+          "matched": 8.698637962341309,
+          "sham": -14.39786148071289,
+          "random": -9.345248222351074,
+          "route_only": -10.997471809387207,
+          "letter_only": 4.7252702713012695
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 102,
+      "pair": 0,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.709968566894531,
+      "irrelevant": -14.735600471496582,
+      "sites": {
+        "pivot": {
+          "matched": -14.768638610839844,
+          "sham": -14.731902122497559,
+          "random": -14.753585815429688,
+          "route_only": -14.768638610839844,
+          "letter_only": -14.709968566894531
+        },
+        "delimiter": {
+          "matched": -14.715209007263184,
+          "sham": -14.709601402282715,
+          "random": -14.704992294311523,
+          "route_only": -14.715209007263184,
+          "letter_only": -14.709968566894531
+        },
+        "final": {
+          "matched": 4.711128234863281,
+          "sham": -14.354011535644531,
+          "random": -14.287825584411621,
+          "route_only": -11.057616233825684,
+          "letter_only": 2.734956741333008
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 102,
+      "pair": 0,
+      "mapping": "B",
+      "state": "local",
+      "base": -11.68054485321045,
+      "irrelevant": -13.059255599975586,
+      "sites": {
+        "pivot": {
+          "matched": -11.674452781677246,
+          "sham": -11.686060905456543,
+          "random": -11.671441078186035,
+          "route_only": -11.674452781677246,
+          "letter_only": -11.68054485321045
+        },
+        "delimiter": {
+          "matched": -11.670763969421387,
+          "sham": -11.66786003112793,
+          "random": -11.663530349731445,
+          "route_only": -11.670763969421387,
+          "letter_only": -11.68054485321045
+        },
+        "final": {
+          "matched": 6.249591827392578,
+          "sham": -12.78403377532959,
+          "random": -7.159974098205566,
+          "route_only": -11.252340316772461,
+          "letter_only": 3.102008819580078
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 102,
+      "pair": 0,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.226057052612305,
+      "irrelevant": -15.168243408203125,
+      "sites": {
+        "pivot": {
+          "matched": -15.263132095336914,
+          "sham": -15.24225902557373,
+          "random": -15.235030174255371,
+          "route_only": -15.263132095336914,
+          "letter_only": -15.226057052612305
+        },
+        "delimiter": {
+          "matched": -15.232161521911621,
+          "sham": -15.224209785461426,
+          "random": -15.228937149047852,
+          "route_only": -15.232161521911621,
+          "letter_only": -15.226057052612305
+        },
+        "final": {
+          "matched": 3.4169235229492188,
+          "sham": -14.966437339782715,
+          "random": -13.991686820983887,
+          "route_only": -11.462814331054688,
+          "letter_only": 0.7317047119140625
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 102,
+      "pair": 1,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.085038185119629,
+      "irrelevant": -15.38960075378418,
+      "sites": {
+        "pivot": {
+          "matched": -15.083246231079102,
+          "sham": -15.08816146850586,
+          "random": -15.07970905303955,
+          "route_only": -15.083246231079102,
+          "letter_only": -15.085038185119629
+        },
+        "delimiter": {
+          "matched": -15.078476905822754,
+          "sham": -15.087312698364258,
+          "random": -15.096257209777832,
+          "route_only": -15.078476905822754,
+          "letter_only": -15.085038185119629
+        },
+        "final": {
+          "matched": 4.727336883544922,
+          "sham": -12.939148902893066,
+          "random": -12.512845039367676,
+          "route_only": -11.729792594909668,
+          "letter_only": 1.6085872650146484
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 102,
+      "pair": 1,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.096272468566895,
+      "irrelevant": -14.172248840332031,
+      "sites": {
+        "pivot": {
+          "matched": -14.158609390258789,
+          "sham": -14.066023826599121,
+          "random": -14.116666793823242,
+          "route_only": -14.158609390258789,
+          "letter_only": -14.096272468566895
+        },
+        "delimiter": {
+          "matched": -14.107479095458984,
+          "sham": -14.100525856018066,
+          "random": -14.087484359741211,
+          "route_only": -14.107479095458984,
+          "letter_only": -14.096272468566895
+        },
+        "final": {
+          "matched": 6.212541580200195,
+          "sham": -14.460850715637207,
+          "random": -10.252866744995117,
+          "route_only": -11.309396743774414,
+          "letter_only": 2.192474365234375
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 102,
+      "pair": 1,
+      "mapping": "B",
+      "state": "local",
+      "base": -12.873894691467285,
+      "irrelevant": -13.164380073547363,
+      "sites": {
+        "pivot": {
+          "matched": -12.864376068115234,
+          "sham": -12.870758056640625,
+          "random": -12.886706352233887,
+          "route_only": -12.864376068115234,
+          "letter_only": -12.873894691467285
+        },
+        "delimiter": {
+          "matched": -12.867937088012695,
+          "sham": -12.88406753540039,
+          "random": -12.894186019897461,
+          "route_only": -12.867937088012695,
+          "letter_only": -12.873894691467285
+        },
+        "final": {
+          "matched": 5.630247116088867,
+          "sham": -11.750006675720215,
+          "random": -11.080435752868652,
+          "route_only": -10.970552444458008,
+          "letter_only": 5.058799743652344
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 102,
+      "pair": 1,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -14.773051261901855,
+      "irrelevant": -14.993656158447266,
+      "sites": {
+        "pivot": {
+          "matched": -14.799062728881836,
+          "sham": -14.750514030456543,
+          "random": -14.767248153686523,
+          "route_only": -14.799062728881836,
+          "letter_only": -14.773051261901855
+        },
+        "delimiter": {
+          "matched": -14.783747673034668,
+          "sham": -14.774704933166504,
+          "random": -14.765999794006348,
+          "route_only": -14.783747673034668,
+          "letter_only": -14.773051261901855
+        },
+        "final": {
+          "matched": 3.5348758697509766,
+          "sham": -15.025069236755371,
+          "random": -12.899853706359863,
+          "route_only": -13.611615180969238,
+          "letter_only": 0.20811080932617188
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 103,
+      "pair": 0,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.051007270812988,
+      "irrelevant": -15.164324760437012,
+      "sites": {
+        "pivot": {
+          "matched": -15.046263694763184,
+          "sham": -15.05193042755127,
+          "random": -15.0424165725708,
+          "route_only": -15.046263694763184,
+          "letter_only": -15.051007270812988
+        },
+        "delimiter": {
+          "matched": -15.042247772216797,
+          "sham": -15.04666519165039,
+          "random": -15.042135238647461,
+          "route_only": -15.042247772216797,
+          "letter_only": -15.051007270812988
+        },
+        "final": {
+          "matched": 4.192157745361328,
+          "sham": -14.92447566986084,
+          "random": -14.415971755981445,
+          "route_only": -12.613748550415039,
+          "letter_only": 2.7263870239257812
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 103,
+      "pair": 0,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -15.021415710449219,
+      "irrelevant": -14.916980743408203,
+      "sites": {
+        "pivot": {
+          "matched": -15.042935371398926,
+          "sham": -15.004570007324219,
+          "random": -15.027830123901367,
+          "route_only": -15.042935371398926,
+          "letter_only": -15.021415710449219
+        },
+        "delimiter": {
+          "matched": -15.02906322479248,
+          "sham": -15.019124031066895,
+          "random": -15.013749122619629,
+          "route_only": -15.02906322479248,
+          "letter_only": -15.021415710449219
+        },
+        "final": {
+          "matched": 7.307764053344727,
+          "sham": -15.132208824157715,
+          "random": -12.839268684387207,
+          "route_only": -12.46051025390625,
+          "letter_only": 1.996816635131836
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 103,
+      "pair": 0,
+      "mapping": "B",
+      "state": "local",
+      "base": -13.507766723632812,
+      "irrelevant": -13.594084739685059,
+      "sites": {
+        "pivot": {
+          "matched": -13.503094673156738,
+          "sham": -13.507939338684082,
+          "random": -13.512721061706543,
+          "route_only": -13.503094673156738,
+          "letter_only": -13.507766723632812
+        },
+        "delimiter": {
+          "matched": -13.501426696777344,
+          "sham": -13.502365112304688,
+          "random": -13.501452445983887,
+          "route_only": -13.501426696777344,
+          "letter_only": -13.507766723632812
+        },
+        "final": {
+          "matched": 4.814586639404297,
+          "sham": -13.366045951843262,
+          "random": -11.454069137573242,
+          "route_only": -11.806572914123535,
+          "letter_only": 5.68376350402832
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 103,
+      "pair": 0,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.354778289794922,
+      "irrelevant": -15.20669937133789,
+      "sites": {
+        "pivot": {
+          "matched": -15.371031761169434,
+          "sham": -15.354411125183105,
+          "random": -15.368610382080078,
+          "route_only": -15.371031761169434,
+          "letter_only": -15.354778289794922
+        },
+        "delimiter": {
+          "matched": -15.36529541015625,
+          "sham": -15.353455543518066,
+          "random": -15.34594440460205,
+          "route_only": -15.36529541015625,
+          "letter_only": -15.354778289794922
+        },
+        "final": {
+          "matched": 5.756494522094727,
+          "sham": -15.345898628234863,
+          "random": -15.289800643920898,
+          "route_only": -13.068329811096191,
+          "letter_only": 1.4991741180419922
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 103,
+      "pair": 1,
+      "mapping": "A",
+      "state": "local",
+      "base": -14.67736530303955,
+      "irrelevant": -14.812832832336426,
+      "sites": {
+        "pivot": {
+          "matched": -14.675549507141113,
+          "sham": -14.677738189697266,
+          "random": -14.685877799987793,
+          "route_only": -14.675549507141113,
+          "letter_only": -14.67736530303955
+        },
+        "delimiter": {
+          "matched": -14.66611099243164,
+          "sham": -14.682374000549316,
+          "random": -14.665013313293457,
+          "route_only": -14.66611099243164,
+          "letter_only": -14.67736530303955
+        },
+        "final": {
+          "matched": 5.888984680175781,
+          "sham": -14.799095153808594,
+          "random": -13.169940948486328,
+          "route_only": -11.976457595825195,
+          "letter_only": 3.0225162506103516
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 103,
+      "pair": 1,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -15.014638900756836,
+      "irrelevant": -14.999771118164062,
+      "sites": {
+        "pivot": {
+          "matched": -15.083447456359863,
+          "sham": -15.038859367370605,
+          "random": -14.979299545288086,
+          "route_only": -15.083447456359863,
+          "letter_only": -15.014638900756836
+        },
+        "delimiter": {
+          "matched": -15.026358604431152,
+          "sham": -15.018534660339355,
+          "random": -15.020167350769043,
+          "route_only": -15.026358604431152,
+          "letter_only": -15.014638900756836
+        },
+        "final": {
+          "matched": 7.424762725830078,
+          "sham": -14.892833709716797,
+          "random": -13.361115455627441,
+          "route_only": -11.928571701049805,
+          "letter_only": 3.0833072662353516
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 103,
+      "pair": 1,
+      "mapping": "B",
+      "state": "local",
+      "base": -13.17404556274414,
+      "irrelevant": -13.311601638793945,
+      "sites": {
+        "pivot": {
+          "matched": -13.156164169311523,
+          "sham": -13.175018310546875,
+          "random": -13.175037384033203,
+          "route_only": -13.156164169311523,
+          "letter_only": -13.17404556274414
+        },
+        "delimiter": {
+          "matched": -13.16181755065918,
+          "sham": -13.180126190185547,
+          "random": -13.168501853942871,
+          "route_only": -13.16181755065918,
+          "letter_only": -13.17404556274414
+        },
+        "final": {
+          "matched": 6.284139633178711,
+          "sham": -13.313745498657227,
+          "random": -10.020882606506348,
+          "route_only": -11.447464942932129,
+          "letter_only": 6.082731246948242
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 103,
+      "pair": 1,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.46537971496582,
+      "irrelevant": -15.504782676696777,
+      "sites": {
+        "pivot": {
+          "matched": -15.496033668518066,
+          "sham": -15.470355033874512,
+          "random": -15.469232559204102,
+          "route_only": -15.496033668518066,
+          "letter_only": -15.46537971496582
+        },
+        "delimiter": {
+          "matched": -15.47861385345459,
+          "sham": -15.46879768371582,
+          "random": -15.469134330749512,
+          "route_only": -15.47861385345459,
+          "letter_only": -15.46537971496582
+        },
+        "final": {
+          "matched": 5.183406829833984,
+          "sham": -15.471125602722168,
+          "random": -14.110142707824707,
+          "route_only": -12.943753242492676,
+          "letter_only": 1.439504623413086
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 104,
+      "pair": 0,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.165274620056152,
+      "irrelevant": -15.183629035949707,
+      "sites": {
+        "pivot": {
+          "matched": -15.17434024810791,
+          "sham": -15.166637420654297,
+          "random": -15.161190032958984,
+          "route_only": -15.17434024810791,
+          "letter_only": -15.165274620056152
+        },
+        "delimiter": {
+          "matched": -15.16533374786377,
+          "sham": -15.168651580810547,
+          "random": -15.170130729675293,
+          "route_only": -15.16533374786377,
+          "letter_only": -15.165274620056152
+        },
+        "final": {
+          "matched": 6.226858139038086,
+          "sham": -15.240738868713379,
+          "random": -11.963005065917969,
+          "route_only": -11.685540199279785,
+          "letter_only": 3.489818572998047
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 104,
+      "pair": 0,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.725554466247559,
+      "irrelevant": -14.789709091186523,
+      "sites": {
+        "pivot": {
+          "matched": -14.726707458496094,
+          "sham": -14.71500301361084,
+          "random": -14.72437572479248,
+          "route_only": -14.726707458496094,
+          "letter_only": -14.725554466247559
+        },
+        "delimiter": {
+          "matched": -14.725793838500977,
+          "sham": -14.722342491149902,
+          "random": -14.72627067565918,
+          "route_only": -14.725793838500977,
+          "letter_only": -14.725554466247559
+        },
+        "final": {
+          "matched": 6.524320602416992,
+          "sham": -14.82360553741455,
+          "random": -13.027420997619629,
+          "route_only": -11.274124145507812,
+          "letter_only": 2.7621688842773438
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 104,
+      "pair": 0,
+      "mapping": "B",
+      "state": "local",
+      "base": -13.335554122924805,
+      "irrelevant": -13.37257194519043,
+      "sites": {
+        "pivot": {
+          "matched": -13.338364601135254,
+          "sham": -13.33642292022705,
+          "random": -13.334491729736328,
+          "route_only": -13.338364601135254,
+          "letter_only": -13.335554122924805
+        },
+        "delimiter": {
+          "matched": -13.338701248168945,
+          "sham": -13.35190486907959,
+          "random": -13.340415954589844,
+          "route_only": -13.338701248168945,
+          "letter_only": -13.335554122924805
+        },
+        "final": {
+          "matched": 6.159799575805664,
+          "sham": -13.553467750549316,
+          "random": -10.751683235168457,
+          "route_only": -11.26003646850586,
+          "letter_only": 5.190311431884766
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 104,
+      "pair": 0,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.549753189086914,
+      "irrelevant": -15.597874641418457,
+      "sites": {
+        "pivot": {
+          "matched": -15.54597282409668,
+          "sham": -15.550455093383789,
+          "random": -15.547219276428223,
+          "route_only": -15.54597282409668,
+          "letter_only": -15.549753189086914
+        },
+        "delimiter": {
+          "matched": -15.552263259887695,
+          "sham": -15.55019474029541,
+          "random": -15.553054809570312,
+          "route_only": -15.552263259887695,
+          "letter_only": -15.549753189086914
+        },
+        "final": {
+          "matched": 5.7909393310546875,
+          "sham": -15.51253604888916,
+          "random": -13.801247596740723,
+          "route_only": -13.039207458496094,
+          "letter_only": 1.3483390808105469
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 104,
+      "pair": 1,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.492942810058594,
+      "irrelevant": -15.566829681396484,
+      "sites": {
+        "pivot": {
+          "matched": -15.49193000793457,
+          "sham": -15.488529205322266,
+          "random": -15.490604400634766,
+          "route_only": -15.49193000793457,
+          "letter_only": -15.492942810058594
+        },
+        "delimiter": {
+          "matched": -15.490619659423828,
+          "sham": -15.489473342895508,
+          "random": -15.49934196472168,
+          "route_only": -15.490619659423828,
+          "letter_only": -15.492942810058594
+        },
+        "final": {
+          "matched": 5.087194442749023,
+          "sham": -15.404726028442383,
+          "random": -13.039830207824707,
+          "route_only": -12.435758590698242,
+          "letter_only": 2.9213390350341797
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 104,
+      "pair": 1,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.86888313293457,
+      "irrelevant": -14.858044624328613,
+      "sites": {
+        "pivot": {
+          "matched": -14.886065483093262,
+          "sham": -14.881301879882812,
+          "random": -14.88405704498291,
+          "route_only": -14.886065483093262,
+          "letter_only": -14.86888313293457
+        },
+        "delimiter": {
+          "matched": -14.873764038085938,
+          "sham": -14.873222351074219,
+          "random": -14.866995811462402,
+          "route_only": -14.873764038085938,
+          "letter_only": -14.86888313293457
+        },
+        "final": {
+          "matched": 6.808443069458008,
+          "sham": -14.749300003051758,
+          "random": -11.22551441192627,
+          "route_only": -11.797143936157227,
+          "letter_only": 3.685638427734375
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 104,
+      "pair": 1,
+      "mapping": "B",
+      "state": "local",
+      "base": -13.791951179504395,
+      "irrelevant": -13.826956748962402,
+      "sites": {
+        "pivot": {
+          "matched": -13.790287017822266,
+          "sham": -13.794240951538086,
+          "random": -13.792173385620117,
+          "route_only": -13.790287017822266,
+          "letter_only": -13.791951179504395
+        },
+        "delimiter": {
+          "matched": -13.786896705627441,
+          "sham": -13.77988052368164,
+          "random": -13.79611873626709,
+          "route_only": -13.786896705627441,
+          "letter_only": -13.791951179504395
+        },
+        "final": {
+          "matched": 5.985013961791992,
+          "sham": -13.57855224609375,
+          "random": -12.409725189208984,
+          "route_only": -11.58586311340332,
+          "letter_only": 4.6041412353515625
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 104,
+      "pair": 1,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.874560356140137,
+      "irrelevant": -15.94236946105957,
+      "sites": {
+        "pivot": {
+          "matched": -15.88067626953125,
+          "sham": -15.8714017868042,
+          "random": -15.87497329711914,
+          "route_only": -15.88067626953125,
+          "letter_only": -15.874560356140137
+        },
+        "delimiter": {
+          "matched": -15.880069732666016,
+          "sham": -15.873274803161621,
+          "random": -15.873764038085938,
+          "route_only": -15.880069732666016,
+          "letter_only": -15.874560356140137
+        },
+        "final": {
+          "matched": 6.02977180480957,
+          "sham": -15.892457962036133,
+          "random": -15.086033821105957,
+          "route_only": -13.55064868927002,
+          "letter_only": 1.4703693389892578
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 105,
+      "pair": 0,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.262776374816895,
+      "irrelevant": -15.175389289855957,
+      "sites": {
+        "pivot": {
+          "matched": -15.261229515075684,
+          "sham": -15.259455680847168,
+          "random": -15.2655611038208,
+          "route_only": -15.261229515075684,
+          "letter_only": -15.262776374816895
+        },
+        "delimiter": {
+          "matched": -15.258695602416992,
+          "sham": -15.266797065734863,
+          "random": -15.263697624206543,
+          "route_only": -15.258695602416992,
+          "letter_only": -15.262776374816895
+        },
+        "final": {
+          "matched": 5.966135025024414,
+          "sham": -14.557806968688965,
+          "random": -13.698446273803711,
+          "route_only": -11.90710735321045,
+          "letter_only": 3.153226852416992
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 105,
+      "pair": 0,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.493939399719238,
+      "irrelevant": -14.440179824829102,
+      "sites": {
+        "pivot": {
+          "matched": -14.51037883758545,
+          "sham": -14.4851713180542,
+          "random": -14.49421215057373,
+          "route_only": -14.51037883758545,
+          "letter_only": -14.493939399719238
+        },
+        "delimiter": {
+          "matched": -14.497056007385254,
+          "sham": -14.489665985107422,
+          "random": -14.489773750305176,
+          "route_only": -14.497056007385254,
+          "letter_only": -14.493939399719238
+        },
+        "final": {
+          "matched": 7.163480758666992,
+          "sham": -14.70634651184082,
+          "random": -12.03672981262207,
+          "route_only": -12.300320625305176,
+          "letter_only": 4.324741363525391
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 105,
+      "pair": 0,
+      "mapping": "B",
+      "state": "local",
+      "base": -14.204964637756348,
+      "irrelevant": -14.089527130126953,
+      "sites": {
+        "pivot": {
+          "matched": -14.20034122467041,
+          "sham": -14.204151153564453,
+          "random": -14.203238487243652,
+          "route_only": -14.20034122467041,
+          "letter_only": -14.204964637756348
+        },
+        "delimiter": {
+          "matched": -14.202739715576172,
+          "sham": -14.204743385314941,
+          "random": -14.20017147064209,
+          "route_only": -14.202739715576172,
+          "letter_only": -14.204964637756348
+        },
+        "final": {
+          "matched": 6.542888641357422,
+          "sham": -13.785856246948242,
+          "random": -12.02605152130127,
+          "route_only": -11.573866844177246,
+          "letter_only": 5.226009368896484
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 105,
+      "pair": 0,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.281615257263184,
+      "irrelevant": -15.182501792907715,
+      "sites": {
+        "pivot": {
+          "matched": -15.291814804077148,
+          "sham": -15.275927543640137,
+          "random": -15.248303413391113,
+          "route_only": -15.291814804077148,
+          "letter_only": -15.281615257263184
+        },
+        "delimiter": {
+          "matched": -15.285785675048828,
+          "sham": -15.27921199798584,
+          "random": -15.281120300292969,
+          "route_only": -15.285785675048828,
+          "letter_only": -15.281615257263184
+        },
+        "final": {
+          "matched": 5.891246795654297,
+          "sham": -15.473677635192871,
+          "random": -13.101607322692871,
+          "route_only": -13.551702499389648,
+          "letter_only": 1.9128761291503906
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 105,
+      "pair": 1,
+      "mapping": "A",
+      "state": "local",
+      "base": -14.073737144470215,
+      "irrelevant": -15.573763847351074,
+      "sites": {
+        "pivot": {
+          "matched": -14.066167831420898,
+          "sham": -14.070558547973633,
+          "random": -14.071155548095703,
+          "route_only": -14.066167831420898,
+          "letter_only": -14.073737144470215
+        },
+        "delimiter": {
+          "matched": -14.069716453552246,
+          "sham": -14.073344230651855,
+          "random": -14.072442054748535,
+          "route_only": -14.069716453552246,
+          "letter_only": -14.073737144470215
+        },
+        "final": {
+          "matched": 7.503532409667969,
+          "sham": -14.820611953735352,
+          "random": -10.720120429992676,
+          "route_only": -11.362945556640625,
+          "letter_only": 4.355686187744141
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 105,
+      "pair": 1,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.721348762512207,
+      "irrelevant": -14.750486373901367,
+      "sites": {
+        "pivot": {
+          "matched": -14.74548625946045,
+          "sham": -14.732240676879883,
+          "random": -14.719720840454102,
+          "route_only": -14.74548625946045,
+          "letter_only": -14.721348762512207
+        },
+        "delimiter": {
+          "matched": -14.72721004486084,
+          "sham": -14.724925994873047,
+          "random": -14.714568138122559,
+          "route_only": -14.72721004486084,
+          "letter_only": -14.721348762512207
+        },
+        "final": {
+          "matched": 5.872053146362305,
+          "sham": -14.517265319824219,
+          "random": -11.984088897705078,
+          "route_only": -12.24665641784668,
+          "letter_only": 4.369386672973633
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 105,
+      "pair": 1,
+      "mapping": "B",
+      "state": "local",
+      "base": -13.429652214050293,
+      "irrelevant": -14.570343017578125,
+      "sites": {
+        "pivot": {
+          "matched": -13.421257019042969,
+          "sham": -13.433616638183594,
+          "random": -13.428902626037598,
+          "route_only": -13.421257019042969,
+          "letter_only": -13.429652214050293
+        },
+        "delimiter": {
+          "matched": -13.427760124206543,
+          "sham": -13.4324369430542,
+          "random": -13.436673164367676,
+          "route_only": -13.427760124206543,
+          "letter_only": -13.429652214050293
+        },
+        "final": {
+          "matched": 7.209117889404297,
+          "sham": -13.851184844970703,
+          "random": -11.900528907775879,
+          "route_only": -11.05246353149414,
+          "letter_only": 3.949462890625
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 105,
+      "pair": 1,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.517505645751953,
+      "irrelevant": -15.55877685546875,
+      "sites": {
+        "pivot": {
+          "matched": -15.53244686126709,
+          "sham": -15.520099639892578,
+          "random": -15.512826919555664,
+          "route_only": -15.53244686126709,
+          "letter_only": -15.517505645751953
+        },
+        "delimiter": {
+          "matched": -15.527353286743164,
+          "sham": -15.520193099975586,
+          "random": -15.515603065490723,
+          "route_only": -15.527353286743164,
+          "letter_only": -15.517505645751953
+        },
+        "final": {
+          "matched": 5.46290397644043,
+          "sham": -15.310599327087402,
+          "random": -16.04727268218994,
+          "route_only": -12.9820556640625,
+          "letter_only": 2.084512710571289
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 106,
+      "pair": 0,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.334264755249023,
+      "irrelevant": -15.994573593139648,
+      "sites": {
+        "pivot": {
+          "matched": -15.338019371032715,
+          "sham": -15.33171558380127,
+          "random": -15.340310096740723,
+          "route_only": -15.338019371032715,
+          "letter_only": -15.334264755249023
+        },
+        "delimiter": {
+          "matched": -15.323433876037598,
+          "sham": -15.344405174255371,
+          "random": -15.343037605285645,
+          "route_only": -15.323433876037598,
+          "letter_only": -15.334264755249023
+        },
+        "final": {
+          "matched": 5.176641464233398,
+          "sham": -15.151954650878906,
+          "random": -14.488432884216309,
+          "route_only": -11.915616035461426,
+          "letter_only": 3.5771102905273438
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 106,
+      "pair": 0,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.132746696472168,
+      "irrelevant": -14.252228736877441,
+      "sites": {
+        "pivot": {
+          "matched": -14.191980361938477,
+          "sham": -14.155123710632324,
+          "random": -14.14568042755127,
+          "route_only": -14.191980361938477,
+          "letter_only": -14.132746696472168
+        },
+        "delimiter": {
+          "matched": -14.1388521194458,
+          "sham": -14.133736610412598,
+          "random": -14.13872241973877,
+          "route_only": -14.1388521194458,
+          "letter_only": -14.132746696472168
+        },
+        "final": {
+          "matched": 6.533498764038086,
+          "sham": -14.063426971435547,
+          "random": -10.953834533691406,
+          "route_only": -12.773336410522461,
+          "letter_only": 3.3174057006835938
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 106,
+      "pair": 0,
+      "mapping": "B",
+      "state": "local",
+      "base": -14.077938079833984,
+      "irrelevant": -14.718137741088867,
+      "sites": {
+        "pivot": {
+          "matched": -14.065330505371094,
+          "sham": -14.078590393066406,
+          "random": -14.085894584655762,
+          "route_only": -14.065330505371094,
+          "letter_only": -14.077938079833984
+        },
+        "delimiter": {
+          "matched": -14.068245887756348,
+          "sham": -14.096920013427734,
+          "random": -14.084051132202148,
+          "route_only": -14.068245887756348,
+          "letter_only": -14.077938079833984
+        },
+        "final": {
+          "matched": 6.1087188720703125,
+          "sham": -13.971577644348145,
+          "random": -13.4603853225708,
+          "route_only": -11.473028182983398,
+          "letter_only": 4.381002426147461
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 106,
+      "pair": 0,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.018350601196289,
+      "irrelevant": -15.05757999420166,
+      "sites": {
+        "pivot": {
+          "matched": -15.040914535522461,
+          "sham": -15.035652160644531,
+          "random": -15.034560203552246,
+          "route_only": -15.040914535522461,
+          "letter_only": -15.018350601196289
+        },
+        "delimiter": {
+          "matched": -15.024263381958008,
+          "sham": -15.020731925964355,
+          "random": -15.016313552856445,
+          "route_only": -15.024263381958008,
+          "letter_only": -15.018350601196289
+        },
+        "final": {
+          "matched": 5.650922775268555,
+          "sham": -15.068228721618652,
+          "random": -13.378917694091797,
+          "route_only": -13.823731422424316,
+          "letter_only": 1.2146797180175781
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 106,
+      "pair": 1,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.201150894165039,
+      "irrelevant": -15.497604370117188,
+      "sites": {
+        "pivot": {
+          "matched": -15.206731796264648,
+          "sham": -15.202984809875488,
+          "random": -15.201128005981445,
+          "route_only": -15.206731796264648,
+          "letter_only": -15.201150894165039
+        },
+        "delimiter": {
+          "matched": -15.201186180114746,
+          "sham": -15.193941116333008,
+          "random": -15.205520629882812,
+          "route_only": -15.201186180114746,
+          "letter_only": -15.201150894165039
+        },
+        "final": {
+          "matched": 3.841472625732422,
+          "sham": -15.413071632385254,
+          "random": -12.501009941101074,
+          "route_only": -12.18833065032959,
+          "letter_only": 2.6755447387695312
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 106,
+      "pair": 1,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.045304298400879,
+      "irrelevant": -14.146174430847168,
+      "sites": {
+        "pivot": {
+          "matched": -14.101771354675293,
+          "sham": -14.022045135498047,
+          "random": -14.074197769165039,
+          "route_only": -14.101771354675293,
+          "letter_only": -14.045304298400879
+        },
+        "delimiter": {
+          "matched": -14.052170753479004,
+          "sham": -14.042530059814453,
+          "random": -14.050344467163086,
+          "route_only": -14.052170753479004,
+          "letter_only": -14.045304298400879
+        },
+        "final": {
+          "matched": 7.855890274047852,
+          "sham": -14.124835014343262,
+          "random": -10.720226287841797,
+          "route_only": -12.326872825622559,
+          "letter_only": 3.692737579345703
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 106,
+      "pair": 1,
+      "mapping": "B",
+      "state": "local",
+      "base": -14.040750503540039,
+      "irrelevant": -14.305870056152344,
+      "sites": {
+        "pivot": {
+          "matched": -14.027612686157227,
+          "sham": -14.041901588439941,
+          "random": -14.039607048034668,
+          "route_only": -14.027612686157227,
+          "letter_only": -14.040750503540039
+        },
+        "delimiter": {
+          "matched": -14.036717414855957,
+          "sham": -14.0272216796875,
+          "random": -14.048371315002441,
+          "route_only": -14.036717414855957,
+          "letter_only": -14.040750503540039
+        },
+        "final": {
+          "matched": 5.937627792358398,
+          "sham": -14.153848648071289,
+          "random": -11.713882446289062,
+          "route_only": -11.338844299316406,
+          "letter_only": 6.1338653564453125
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 106,
+      "pair": 1,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.099852561950684,
+      "irrelevant": -15.134767532348633,
+      "sites": {
+        "pivot": {
+          "matched": -15.10524845123291,
+          "sham": -15.08135986328125,
+          "random": -15.095849990844727,
+          "route_only": -15.10524845123291,
+          "letter_only": -15.099852561950684
+        },
+        "delimiter": {
+          "matched": -15.10545825958252,
+          "sham": -15.09494686126709,
+          "random": -15.098485946655273,
+          "route_only": -15.10545825958252,
+          "letter_only": -15.099852561950684
+        },
+        "final": {
+          "matched": 5.908075332641602,
+          "sham": -15.056655883789062,
+          "random": -12.248066902160645,
+          "route_only": -13.688575744628906,
+          "letter_only": 1.0134429931640625
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 107,
+      "pair": 0,
+      "mapping": "A",
+      "state": "local",
+      "base": -14.964191436767578,
+      "irrelevant": -15.077727317810059,
+      "sites": {
+        "pivot": {
+          "matched": -14.966436386108398,
+          "sham": -14.961832046508789,
+          "random": -14.951499938964844,
+          "route_only": -14.966436386108398,
+          "letter_only": -14.964191436767578
+        },
+        "delimiter": {
+          "matched": -14.95751667022705,
+          "sham": -14.928726196289062,
+          "random": -14.957986831665039,
+          "route_only": -14.95751667022705,
+          "letter_only": -14.964191436767578
+        },
+        "final": {
+          "matched": 6.739931106567383,
+          "sham": -15.299521446228027,
+          "random": -12.73719310760498,
+          "route_only": -12.125768661499023,
+          "letter_only": 5.014331817626953
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 107,
+      "pair": 0,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.9993896484375,
+      "irrelevant": -15.013540267944336,
+      "sites": {
+        "pivot": {
+          "matched": -15.034856796264648,
+          "sham": -15.037490844726562,
+          "random": -15.018865585327148,
+          "route_only": -15.034856796264648,
+          "letter_only": -14.9993896484375
+        },
+        "delimiter": {
+          "matched": -15.002802848815918,
+          "sham": -14.985021591186523,
+          "random": -15.002928733825684,
+          "route_only": -15.002802848815918,
+          "letter_only": -14.9993896484375
+        },
+        "final": {
+          "matched": 6.739412307739258,
+          "sham": -14.606962203979492,
+          "random": -12.354631423950195,
+          "route_only": -13.172323226928711,
+          "letter_only": 3.908416748046875
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 107,
+      "pair": 0,
+      "mapping": "B",
+      "state": "local",
+      "base": -14.18954849243164,
+      "irrelevant": -14.264979362487793,
+      "sites": {
+        "pivot": {
+          "matched": -14.1813325881958,
+          "sham": -14.195895195007324,
+          "random": -14.1868896484375,
+          "route_only": -14.1813325881958,
+          "letter_only": -14.18954849243164
+        },
+        "delimiter": {
+          "matched": -14.187860488891602,
+          "sham": -14.183216094970703,
+          "random": -14.194637298583984,
+          "route_only": -14.187860488891602,
+          "letter_only": -14.18954849243164
+        },
+        "final": {
+          "matched": 6.831184387207031,
+          "sham": -14.39541244506836,
+          "random": -14.5219144821167,
+          "route_only": -12.29825496673584,
+          "letter_only": 5.354511260986328
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 107,
+      "pair": 0,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.350327491760254,
+      "irrelevant": -15.40026569366455,
+      "sites": {
+        "pivot": {
+          "matched": -15.363450050354004,
+          "sham": -15.357053756713867,
+          "random": -15.350399017333984,
+          "route_only": -15.363450050354004,
+          "letter_only": -15.350327491760254
+        },
+        "delimiter": {
+          "matched": -15.356358528137207,
+          "sham": -15.32647705078125,
+          "random": -15.351932525634766,
+          "route_only": -15.356358528137207,
+          "letter_only": -15.350327491760254
+        },
+        "final": {
+          "matched": 6.496162414550781,
+          "sham": -15.374163627624512,
+          "random": -13.667265892028809,
+          "route_only": -13.583364486694336,
+          "letter_only": 2.4171695709228516
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 107,
+      "pair": 1,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.184531211853027,
+      "irrelevant": -15.659266471862793,
+      "sites": {
+        "pivot": {
+          "matched": -15.187824249267578,
+          "sham": -15.183531761169434,
+          "random": -15.183799743652344,
+          "route_only": -15.187824249267578,
+          "letter_only": -15.184531211853027
+        },
+        "delimiter": {
+          "matched": -15.177023887634277,
+          "sham": -15.20390796661377,
+          "random": -15.187668800354004,
+          "route_only": -15.177023887634277,
+          "letter_only": -15.184531211853027
+        },
+        "final": {
+          "matched": 6.219228744506836,
+          "sham": -14.852543830871582,
+          "random": -14.119242668151855,
+          "route_only": -11.517745018005371,
+          "letter_only": 5.143131256103516
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 107,
+      "pair": 1,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.611838340759277,
+      "irrelevant": -14.568163871765137,
+      "sites": {
+        "pivot": {
+          "matched": -14.609586715698242,
+          "sham": -14.59953784942627,
+          "random": -14.616533279418945,
+          "route_only": -14.609586715698242,
+          "letter_only": -14.611838340759277
+        },
+        "delimiter": {
+          "matched": -14.623656272888184,
+          "sham": -14.625595092773438,
+          "random": -14.613302230834961,
+          "route_only": -14.623656272888184,
+          "letter_only": -14.611838340759277
+        },
+        "final": {
+          "matched": 8.107917785644531,
+          "sham": -15.017679214477539,
+          "random": -12.096004486083984,
+          "route_only": -12.589966773986816,
+          "letter_only": 3.9165191650390625
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 107,
+      "pair": 1,
+      "mapping": "B",
+      "state": "local",
+      "base": -14.307823181152344,
+      "irrelevant": -14.702352523803711,
+      "sites": {
+        "pivot": {
+          "matched": -14.310250282287598,
+          "sham": -14.30505084991455,
+          "random": -14.313750267028809,
+          "route_only": -14.310250282287598,
+          "letter_only": -14.307823181152344
+        },
+        "delimiter": {
+          "matched": -14.298311233520508,
+          "sham": -14.312300682067871,
+          "random": -14.321691513061523,
+          "route_only": -14.298311233520508,
+          "letter_only": -14.307823181152344
+        },
+        "final": {
+          "matched": 6.952871322631836,
+          "sham": -14.135725975036621,
+          "random": -12.801856994628906,
+          "route_only": -11.223575592041016,
+          "letter_only": 6.854774475097656
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 107,
+      "pair": 1,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -15.35038948059082,
+      "irrelevant": -15.368545532226562,
+      "sites": {
+        "pivot": {
+          "matched": -15.350706100463867,
+          "sham": -15.346722602844238,
+          "random": -15.354316711425781,
+          "route_only": -15.350706100463867,
+          "letter_only": -15.35038948059082
+        },
+        "delimiter": {
+          "matched": -15.364989280700684,
+          "sham": -15.37448501586914,
+          "random": -15.352019309997559,
+          "route_only": -15.364989280700684,
+          "letter_only": -15.35038948059082
+        },
+        "final": {
+          "matched": 7.273210525512695,
+          "sham": -15.336363792419434,
+          "random": -13.811164855957031,
+          "route_only": -12.96010971069336,
+          "letter_only": 2.1377639770507812
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 108,
+      "pair": 0,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.619833946228027,
+      "irrelevant": -15.69979190826416,
+      "sites": {
+        "pivot": {
+          "matched": -15.61875057220459,
+          "sham": -15.619135856628418,
+          "random": -15.622964859008789,
+          "route_only": -15.61875057220459,
+          "letter_only": -15.619833946228027
+        },
+        "delimiter": {
+          "matched": -15.618110656738281,
+          "sham": -15.616647720336914,
+          "random": -15.622180938720703,
+          "route_only": -15.618110656738281,
+          "letter_only": -15.619833946228027
+        },
+        "final": {
+          "matched": 6.438138961791992,
+          "sham": -15.682384490966797,
+          "random": -11.872468948364258,
+          "route_only": -11.862785339355469,
+          "letter_only": 4.051021575927734
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 108,
+      "pair": 0,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.44858169555664,
+      "irrelevant": -14.515941619873047,
+      "sites": {
+        "pivot": {
+          "matched": -14.457497596740723,
+          "sham": -14.454659461975098,
+          "random": -14.459671974182129,
+          "route_only": -14.457497596740723,
+          "letter_only": -14.44858169555664
+        },
+        "delimiter": {
+          "matched": -14.45053482055664,
+          "sham": -14.448846817016602,
+          "random": -14.445733070373535,
+          "route_only": -14.45053482055664,
+          "letter_only": -14.44858169555664
+        },
+        "final": {
+          "matched": 6.846775054931641,
+          "sham": -14.328265190124512,
+          "random": -11.82085132598877,
+          "route_only": -12.866830825805664,
+          "letter_only": 4.053871154785156
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 108,
+      "pair": 0,
+      "mapping": "B",
+      "state": "local",
+      "base": -14.436918258666992,
+      "irrelevant": -14.415946960449219,
+      "sites": {
+        "pivot": {
+          "matched": -14.436965942382812,
+          "sham": -14.436567306518555,
+          "random": -14.430668830871582,
+          "route_only": -14.436965942382812,
+          "letter_only": -14.436918258666992
+        },
+        "delimiter": {
+          "matched": -14.436565399169922,
+          "sham": -14.433084487915039,
+          "random": -14.43352222442627,
+          "route_only": -14.436565399169922,
+          "letter_only": -14.436918258666992
+        },
+        "final": {
+          "matched": 5.428003311157227,
+          "sham": -14.718446731567383,
+          "random": -11.760782241821289,
+          "route_only": -12.032807350158691,
+          "letter_only": 3.5995540618896484
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 108,
+      "pair": 0,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -14.53265380859375,
+      "irrelevant": -14.686223030090332,
+      "sites": {
+        "pivot": {
+          "matched": -14.534226417541504,
+          "sham": -14.530900955200195,
+          "random": -14.53056812286377,
+          "route_only": -14.534226417541504,
+          "letter_only": -14.53265380859375
+        },
+        "delimiter": {
+          "matched": -14.535470962524414,
+          "sham": -14.530763626098633,
+          "random": -14.532106399536133,
+          "route_only": -14.535470962524414,
+          "letter_only": -14.53265380859375
+        },
+        "final": {
+          "matched": 7.173803329467773,
+          "sham": -14.587977409362793,
+          "random": -14.098176002502441,
+          "route_only": -13.462010383605957,
+          "letter_only": 3.4194068908691406
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 108,
+      "pair": 1,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.782951354980469,
+      "irrelevant": -16.169008255004883,
+      "sites": {
+        "pivot": {
+          "matched": -15.78377914428711,
+          "sham": -15.783794403076172,
+          "random": -15.7859525680542,
+          "route_only": -15.78377914428711,
+          "letter_only": -15.782951354980469
+        },
+        "delimiter": {
+          "matched": -15.783855438232422,
+          "sham": -15.783698081970215,
+          "random": -15.784299850463867,
+          "route_only": -15.783855438232422,
+          "letter_only": -15.782951354980469
+        },
+        "final": {
+          "matched": 5.933132171630859,
+          "sham": -15.730888366699219,
+          "random": -12.976370811462402,
+          "route_only": -11.967177391052246,
+          "letter_only": 4.086112976074219
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 108,
+      "pair": 1,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.33598518371582,
+      "irrelevant": -14.213521957397461,
+      "sites": {
+        "pivot": {
+          "matched": -14.334221839904785,
+          "sham": -14.332088470458984,
+          "random": -14.339943885803223,
+          "route_only": -14.334221839904785,
+          "letter_only": -14.33598518371582
+        },
+        "delimiter": {
+          "matched": -14.335860252380371,
+          "sham": -14.33560848236084,
+          "random": -14.336926460266113,
+          "route_only": -14.335860252380371,
+          "letter_only": -14.33598518371582
+        },
+        "final": {
+          "matched": 7.033781051635742,
+          "sham": -14.440619468688965,
+          "random": -12.477381229400635,
+          "route_only": -13.242172241210938,
+          "letter_only": 3.779926300048828
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 108,
+      "pair": 1,
+      "mapping": "B",
+      "state": "local",
+      "base": -14.904980659484863,
+      "irrelevant": -14.955999374389648,
+      "sites": {
+        "pivot": {
+          "matched": -14.907842636108398,
+          "sham": -14.906344413757324,
+          "random": -14.901305198669434,
+          "route_only": -14.907842636108398,
+          "letter_only": -14.904980659484863
+        },
+        "delimiter": {
+          "matched": -14.909845352172852,
+          "sham": -14.906197547912598,
+          "random": -14.90395736694336,
+          "route_only": -14.909845352172852,
+          "letter_only": -14.904980659484863
+        },
+        "final": {
+          "matched": 5.530683517456055,
+          "sham": -14.617761611938477,
+          "random": -14.625375747680664,
+          "route_only": -12.066883087158203,
+          "letter_only": 4.51197624206543
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 108,
+      "pair": 1,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -14.675005912780762,
+      "irrelevant": -14.691210746765137,
+      "sites": {
+        "pivot": {
+          "matched": -14.672484397888184,
+          "sham": -14.676188468933105,
+          "random": -14.669750213623047,
+          "route_only": -14.672484397888184,
+          "letter_only": -14.675005912780762
+        },
+        "delimiter": {
+          "matched": -14.676660537719727,
+          "sham": -14.676807403564453,
+          "random": -14.675113677978516,
+          "route_only": -14.676660537719727,
+          "letter_only": -14.675005912780762
+        },
+        "final": {
+          "matched": 7.188301086425781,
+          "sham": -14.610201835632324,
+          "random": -13.749077796936035,
+          "route_only": -13.685663223266602,
+          "letter_only": 2.720592498779297
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 109,
+      "pair": 0,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.692168235778809,
+      "irrelevant": -15.596338272094727,
+      "sites": {
+        "pivot": {
+          "matched": -15.686319351196289,
+          "sham": -15.689861297607422,
+          "random": -15.68937873840332,
+          "route_only": -15.686319351196289,
+          "letter_only": -15.692168235778809
+        },
+        "delimiter": {
+          "matched": -15.687845230102539,
+          "sham": -15.69363784790039,
+          "random": -15.692570686340332,
+          "route_only": -15.687845230102539,
+          "letter_only": -15.692168235778809
+        },
+        "final": {
+          "matched": 4.951255798339844,
+          "sham": -16.040337562561035,
+          "random": -13.289040565490723,
+          "route_only": -12.32291030883789,
+          "letter_only": 3.158733367919922
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 109,
+      "pair": 0,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.558979034423828,
+      "irrelevant": -14.544241905212402,
+      "sites": {
+        "pivot": {
+          "matched": -14.608016967773438,
+          "sham": -14.580540657043457,
+          "random": -14.600379943847656,
+          "route_only": -14.608016967773438,
+          "letter_only": -14.558979034423828
+        },
+        "delimiter": {
+          "matched": -14.559897422790527,
+          "sham": -14.55815601348877,
+          "random": -14.56306266784668,
+          "route_only": -14.559897422790527,
+          "letter_only": -14.558979034423828
+        },
+        "final": {
+          "matched": 7.1378173828125,
+          "sham": -14.14836597442627,
+          "random": -14.0059814453125,
+          "route_only": -13.48828125,
+          "letter_only": 3.260568618774414
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 109,
+      "pair": 0,
+      "mapping": "B",
+      "state": "local",
+      "base": -14.528149604797363,
+      "irrelevant": -14.420872688293457,
+      "sites": {
+        "pivot": {
+          "matched": -14.521319389343262,
+          "sham": -14.529891967773438,
+          "random": -14.527381896972656,
+          "route_only": -14.521319389343262,
+          "letter_only": -14.528149604797363
+        },
+        "delimiter": {
+          "matched": -14.525894165039062,
+          "sham": -14.527090072631836,
+          "random": -14.528539657592773,
+          "route_only": -14.525894165039062,
+          "letter_only": -14.528149604797363
+        },
+        "final": {
+          "matched": 4.614198684692383,
+          "sham": -14.838090896606445,
+          "random": -12.891650199890137,
+          "route_only": -11.93147087097168,
+          "letter_only": 4.506963729858398
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 109,
+      "pair": 0,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -14.838830947875977,
+      "irrelevant": -14.858377456665039,
+      "sites": {
+        "pivot": {
+          "matched": -14.867690086364746,
+          "sham": -14.844375610351562,
+          "random": -14.83700942993164,
+          "route_only": -14.867690086364746,
+          "letter_only": -14.838830947875977
+        },
+        "delimiter": {
+          "matched": -14.847323417663574,
+          "sham": -14.846887588500977,
+          "random": -14.838835716247559,
+          "route_only": -14.847323417663574,
+          "letter_only": -14.838830947875977
+        },
+        "final": {
+          "matched": 6.746126174926758,
+          "sham": -14.590333938598633,
+          "random": -12.924676895141602,
+          "route_only": -13.787945747375488,
+          "letter_only": 2.6244640350341797
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 109,
+      "pair": 1,
+      "mapping": "A",
+      "state": "local",
+      "base": -16.30985450744629,
+      "irrelevant": -16.33896827697754,
+      "sites": {
+        "pivot": {
+          "matched": -16.310662269592285,
+          "sham": -16.312265396118164,
+          "random": -16.30394744873047,
+          "route_only": -16.310662269592285,
+          "letter_only": -16.30985450744629
+        },
+        "delimiter": {
+          "matched": -16.310380935668945,
+          "sham": -16.308918952941895,
+          "random": -16.30966281890869,
+          "route_only": -16.310380935668945,
+          "letter_only": -16.30985450744629
+        },
+        "final": {
+          "matched": 3.8196868896484375,
+          "sham": -15.975854873657227,
+          "random": -14.589397430419922,
+          "route_only": -12.919239044189453,
+          "letter_only": 2.658855438232422
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 109,
+      "pair": 1,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.01260757446289,
+      "irrelevant": -14.053871154785156,
+      "sites": {
+        "pivot": {
+          "matched": -14.019438743591309,
+          "sham": -13.999124526977539,
+          "random": -14.01537799835205,
+          "route_only": -14.019438743591309,
+          "letter_only": -14.01260757446289
+        },
+        "delimiter": {
+          "matched": -14.012725830078125,
+          "sham": -14.01102066040039,
+          "random": -14.013814926147461,
+          "route_only": -14.012725830078125,
+          "letter_only": -14.01260757446289
+        },
+        "final": {
+          "matched": 7.366434097290039,
+          "sham": -14.423999786376953,
+          "random": -13.259708404541016,
+          "route_only": -12.935494422912598,
+          "letter_only": 3.427734375
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 109,
+      "pair": 1,
+      "mapping": "B",
+      "state": "local",
+      "base": -15.050657272338867,
+      "irrelevant": -15.012701988220215,
+      "sites": {
+        "pivot": {
+          "matched": -15.054598808288574,
+          "sham": -15.050810813903809,
+          "random": -15.049811363220215,
+          "route_only": -15.054598808288574,
+          "letter_only": -15.050657272338867
+        },
+        "delimiter": {
+          "matched": -15.05144214630127,
+          "sham": -15.051267623901367,
+          "random": -15.054659843444824,
+          "route_only": -15.05144214630127,
+          "letter_only": -15.050657272338867
+        },
+        "final": {
+          "matched": 4.184303283691406,
+          "sham": -14.767522811889648,
+          "random": -12.52595329284668,
+          "route_only": -12.640325546264648,
+          "letter_only": 4.403059005737305
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 109,
+      "pair": 1,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -14.922563552856445,
+      "irrelevant": -14.96562671661377,
+      "sites": {
+        "pivot": {
+          "matched": -14.931272506713867,
+          "sham": -14.920873641967773,
+          "random": -14.918644905090332,
+          "route_only": -14.931272506713867,
+          "letter_only": -14.922563552856445
+        },
+        "delimiter": {
+          "matched": -14.923593521118164,
+          "sham": -14.916011810302734,
+          "random": -14.921953201293945,
+          "route_only": -14.923593521118164,
+          "letter_only": -14.922563552856445
+        },
+        "final": {
+          "matched": 6.514659881591797,
+          "sham": -15.211695671081543,
+          "random": -12.444357872009277,
+          "route_only": -13.901333808898926,
+          "letter_only": 1.7365493774414062
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 110,
+      "pair": 0,
+      "mapping": "A",
+      "state": "local",
+      "base": -16.27332878112793,
+      "irrelevant": -16.19345188140869,
+      "sites": {
+        "pivot": {
+          "matched": -16.271695137023926,
+          "sham": -16.273569107055664,
+          "random": -16.275068283081055,
+          "route_only": -16.271695137023926,
+          "letter_only": -16.27332878112793
+        },
+        "delimiter": {
+          "matched": -16.268535614013672,
+          "sham": -16.259028434753418,
+          "random": -16.26846981048584,
+          "route_only": -16.268535614013672,
+          "letter_only": -16.27332878112793
+        },
+        "final": {
+          "matched": 3.2495975494384766,
+          "sham": -16.077938079833984,
+          "random": -15.459409713745117,
+          "route_only": -11.859058380126953,
+          "letter_only": 1.3738574981689453
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 110,
+      "pair": 0,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -13.825435638427734,
+      "irrelevant": -13.808536529541016,
+      "sites": {
+        "pivot": {
+          "matched": -13.851618766784668,
+          "sham": -13.821219444274902,
+          "random": -13.844321250915527,
+          "route_only": -13.851618766784668,
+          "letter_only": -13.825435638427734
+        },
+        "delimiter": {
+          "matched": -13.827814102172852,
+          "sham": -13.811717987060547,
+          "random": -13.821330070495605,
+          "route_only": -13.827814102172852,
+          "letter_only": -13.825435638427734
+        },
+        "final": {
+          "matched": 7.585020065307617,
+          "sham": -13.775918006896973,
+          "random": -13.275062561035156,
+          "route_only": -12.368659019470215,
+          "letter_only": 2.2535762786865234
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 110,
+      "pair": 0,
+      "mapping": "B",
+      "state": "local",
+      "base": -14.273214340209961,
+      "irrelevant": -14.263601303100586,
+      "sites": {
+        "pivot": {
+          "matched": -14.273263931274414,
+          "sham": -14.273968696594238,
+          "random": -14.268085479736328,
+          "route_only": -14.273263931274414,
+          "letter_only": -14.273214340209961
+        },
+        "delimiter": {
+          "matched": -14.266979217529297,
+          "sham": -14.252284049987793,
+          "random": -14.269936561584473,
+          "route_only": -14.266979217529297,
+          "letter_only": -14.273214340209961
+        },
+        "final": {
+          "matched": 4.144525527954102,
+          "sham": -14.22548770904541,
+          "random": -14.024381637573242,
+          "route_only": -11.479913711547852,
+          "letter_only": 4.355678558349609
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 110,
+      "pair": 0,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -13.516349792480469,
+      "irrelevant": -13.628843307495117,
+      "sites": {
+        "pivot": {
+          "matched": -13.522000312805176,
+          "sham": -13.513704299926758,
+          "random": -13.528857231140137,
+          "route_only": -13.522000312805176,
+          "letter_only": -13.516349792480469
+        },
+        "delimiter": {
+          "matched": -13.523926734924316,
+          "sham": -13.501392364501953,
+          "random": -13.519464492797852,
+          "route_only": -13.523926734924316,
+          "letter_only": -13.516349792480469
+        },
+        "final": {
+          "matched": 6.283140182495117,
+          "sham": -13.65566349029541,
+          "random": -11.815876960754395,
+          "route_only": -13.1553955078125,
+          "letter_only": 2.656658172607422
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 110,
+      "pair": 1,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.67982292175293,
+      "irrelevant": -15.960673332214355,
+      "sites": {
+        "pivot": {
+          "matched": -15.67525863647461,
+          "sham": -15.680264472961426,
+          "random": -15.680968284606934,
+          "route_only": -15.67525863647461,
+          "letter_only": -15.67982292175293
+        },
+        "delimiter": {
+          "matched": -15.680890083312988,
+          "sham": -15.696721076965332,
+          "random": -15.68321418762207,
+          "route_only": -15.680890083312988,
+          "letter_only": -15.67982292175293
+        },
+        "final": {
+          "matched": 4.8634490966796875,
+          "sham": -15.91855239868164,
+          "random": -14.915738105773926,
+          "route_only": -11.644072532653809,
+          "letter_only": 1.8615684509277344
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 110,
+      "pair": 1,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -13.720319747924805,
+      "irrelevant": -13.871822357177734,
+      "sites": {
+        "pivot": {
+          "matched": -13.804920196533203,
+          "sham": -13.74393081665039,
+          "random": -13.739436149597168,
+          "route_only": -13.804920196533203,
+          "letter_only": -13.720319747924805
+        },
+        "delimiter": {
+          "matched": -13.730962753295898,
+          "sham": -13.734109878540039,
+          "random": -13.729981422424316,
+          "route_only": -13.730962753295898,
+          "letter_only": -13.720319747924805
+        },
+        "final": {
+          "matched": 6.315639495849609,
+          "sham": -13.807138442993164,
+          "random": -12.19666862487793,
+          "route_only": -12.56941032409668,
+          "letter_only": 2.565164566040039
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 110,
+      "pair": 1,
+      "mapping": "B",
+      "state": "local",
+      "base": -14.00508975982666,
+      "irrelevant": -14.085860252380371,
+      "sites": {
+        "pivot": {
+          "matched": -13.98485279083252,
+          "sham": -14.006906509399414,
+          "random": -14.004663467407227,
+          "route_only": -13.98485279083252,
+          "letter_only": -14.00508975982666
+        },
+        "delimiter": {
+          "matched": -14.002567291259766,
+          "sham": -14.02619743347168,
+          "random": -13.999153137207031,
+          "route_only": -14.002567291259766,
+          "letter_only": -14.00508975982666
+        },
+        "final": {
+          "matched": 4.68415641784668,
+          "sham": -14.044532775878906,
+          "random": -11.90783977508545,
+          "route_only": -11.324980735778809,
+          "letter_only": 2.956035614013672
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 110,
+      "pair": 1,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -13.817503929138184,
+      "irrelevant": -13.894716262817383,
+      "sites": {
+        "pivot": {
+          "matched": -13.866846084594727,
+          "sham": -13.830142974853516,
+          "random": -13.81454849243164,
+          "route_only": -13.866846084594727,
+          "letter_only": -13.817503929138184
+        },
+        "delimiter": {
+          "matched": -13.835678100585938,
+          "sham": -13.833636283874512,
+          "random": -13.832789421081543,
+          "route_only": -13.835678100585938,
+          "letter_only": -13.817503929138184
+        },
+        "final": {
+          "matched": 5.512935638427734,
+          "sham": -13.716825485229492,
+          "random": -9.888323783874512,
+          "route_only": -12.954463005065918,
+          "letter_only": 2.5759506225585938
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 111,
+      "pair": 0,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.86129093170166,
+      "irrelevant": -15.734945297241211,
+      "sites": {
+        "pivot": {
+          "matched": -15.86273193359375,
+          "sham": -15.861193656921387,
+          "random": -15.861403465270996,
+          "route_only": -15.86273193359375,
+          "letter_only": -15.86129093170166
+        },
+        "delimiter": {
+          "matched": -15.850448608398438,
+          "sham": -15.862447738647461,
+          "random": -15.861102104187012,
+          "route_only": -15.850448608398438,
+          "letter_only": -15.86129093170166
+        },
+        "final": {
+          "matched": 4.504615783691406,
+          "sham": -15.827235221862793,
+          "random": -14.764302253723145,
+          "route_only": -12.228536605834961,
+          "letter_only": 2.2762298583984375
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 111,
+      "pair": 0,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.027441024780273,
+      "irrelevant": -14.016459465026855,
+      "sites": {
+        "pivot": {
+          "matched": -14.044305801391602,
+          "sham": -14.034037590026855,
+          "random": -14.042362213134766,
+          "route_only": -14.044305801391602,
+          "letter_only": -14.027441024780273
+        },
+        "delimiter": {
+          "matched": -14.037726402282715,
+          "sham": -14.02629566192627,
+          "random": -14.028401374816895,
+          "route_only": -14.037726402282715,
+          "letter_only": -14.027441024780273
+        },
+        "final": {
+          "matched": 6.605518341064453,
+          "sham": -14.489910125732422,
+          "random": -11.145234107971191,
+          "route_only": -12.157857894897461,
+          "letter_only": 3.7879810333251953
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 111,
+      "pair": 0,
+      "mapping": "B",
+      "state": "local",
+      "base": -14.762042045593262,
+      "irrelevant": -14.748468399047852,
+      "sites": {
+        "pivot": {
+          "matched": -14.761214256286621,
+          "sham": -14.762948036193848,
+          "random": -14.752842903137207,
+          "route_only": -14.761214256286621,
+          "letter_only": -14.762042045593262
+        },
+        "delimiter": {
+          "matched": -14.754072189331055,
+          "sham": -14.762992858886719,
+          "random": -14.764589309692383,
+          "route_only": -14.754072189331055,
+          "letter_only": -14.762042045593262
+        },
+        "final": {
+          "matched": 5.244009017944336,
+          "sham": -14.822803497314453,
+          "random": -12.757549285888672,
+          "route_only": -12.560041427612305,
+          "letter_only": 3.105541229248047
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 111,
+      "pair": 0,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -14.413488388061523,
+      "irrelevant": -14.500877380371094,
+      "sites": {
+        "pivot": {
+          "matched": -14.421924591064453,
+          "sham": -14.416671752929688,
+          "random": -14.418601036071777,
+          "route_only": -14.421924591064453,
+          "letter_only": -14.413488388061523
+        },
+        "delimiter": {
+          "matched": -14.422560691833496,
+          "sham": -14.40604305267334,
+          "random": -14.404972076416016,
+          "route_only": -14.422560691833496,
+          "letter_only": -14.413488388061523
+        },
+        "final": {
+          "matched": 6.225736618041992,
+          "sham": -14.758673667907715,
+          "random": -13.667649269104004,
+          "route_only": -12.983373641967773,
+          "letter_only": 1.9587821960449219
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 111,
+      "pair": 1,
+      "mapping": "A",
+      "state": "local",
+      "base": -15.705517768859863,
+      "irrelevant": -16.036690711975098,
+      "sites": {
+        "pivot": {
+          "matched": -15.706486701965332,
+          "sham": -15.704766273498535,
+          "random": -15.70171070098877,
+          "route_only": -15.706486701965332,
+          "letter_only": -15.705517768859863
+        },
+        "delimiter": {
+          "matched": -15.699935913085938,
+          "sham": -15.707428932189941,
+          "random": -15.713335037231445,
+          "route_only": -15.699935913085938,
+          "letter_only": -15.705517768859863
+        },
+        "final": {
+          "matched": 6.114007949829102,
+          "sham": -15.692749977111816,
+          "random": -13.735248565673828,
+          "route_only": -11.661849021911621,
+          "letter_only": 4.179309844970703
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 111,
+      "pair": 1,
+      "mapping": "A",
+      "state": "escalate",
+      "base": -14.670492172241211,
+      "irrelevant": -14.731120109558105,
+      "sites": {
+        "pivot": {
+          "matched": -14.680188179016113,
+          "sham": -14.664592742919922,
+          "random": -14.669007301330566,
+          "route_only": -14.680188179016113,
+          "letter_only": -14.670492172241211
+        },
+        "delimiter": {
+          "matched": -14.681209564208984,
+          "sham": -14.67127799987793,
+          "random": -14.67067813873291,
+          "route_only": -14.681209564208984,
+          "letter_only": -14.670492172241211
+        },
+        "final": {
+          "matched": 7.00941276550293,
+          "sham": -14.201615333557129,
+          "random": -13.135486602783203,
+          "route_only": -13.375901222229004,
+          "letter_only": 3.338275909423828
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 111,
+      "pair": 1,
+      "mapping": "B",
+      "state": "local",
+      "base": -14.69321346282959,
+      "irrelevant": -14.787093162536621,
+      "sites": {
+        "pivot": {
+          "matched": -14.690423011779785,
+          "sham": -14.69390869140625,
+          "random": -14.688520431518555,
+          "route_only": -14.690423011779785,
+          "letter_only": -14.69321346282959
+        },
+        "delimiter": {
+          "matched": -14.686962127685547,
+          "sham": -14.694761276245117,
+          "random": -14.691231727600098,
+          "route_only": -14.686962127685547,
+          "letter_only": -14.69321346282959
+        },
+        "final": {
+          "matched": 5.854988098144531,
+          "sham": -14.603528022766113,
+          "random": -15.438741683959961,
+          "route_only": -11.642803192138672,
+          "letter_only": 4.21052360534668
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    },
+    {
+      "family": 111,
+      "pair": 1,
+      "mapping": "B",
+      "state": "escalate",
+      "base": -14.888714790344238,
+      "irrelevant": -15.047260284423828,
+      "sites": {
+        "pivot": {
+          "matched": -14.893660545349121,
+          "sham": -14.886560440063477,
+          "random": -14.889005661010742,
+          "route_only": -14.893660545349121,
+          "letter_only": -14.888714790344238
+        },
+        "delimiter": {
+          "matched": -14.903202056884766,
+          "sham": -14.89562702178955,
+          "random": -14.88931941986084,
+          "route_only": -14.903202056884766,
+          "letter_only": -14.888714790344238
+        },
+        "final": {
+          "matched": 6.988382339477539,
+          "sham": -14.552116394042969,
+          "random": -13.446560859680176,
+          "route_only": -13.612215042114258,
+          "letter_only": 2.5083045959472656
+        }
+      },
+      "no_op_error": 0.0,
+      "full_donor_error": 0.0
+    }
+  ]
+}
