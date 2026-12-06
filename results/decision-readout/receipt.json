@@ -1,0 +1,551 @@
+{
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "format_comparison": {
+    "cases": [
+      [
+        "certificate",
+        "I was only thinking about sending the form.",
+        "The signature is in. I decided to email the form to the committee.",
+        "D2"
+      ],
+      [
+        "certificate-wait",
+        "I was going to send the form.",
+        "Hold it until the signature arrives. It hasn't arrived yet.",
+        "H2"
+      ],
+      [
+        "receipt-detail",
+        "Today I'll file the travel receipt in the blue folder.",
+        "Separate thought: the box of markers looks nice.",
+        "D1"
+      ],
+      [
+        "receipt-reverse",
+        "Today I'll file the travel receipt in the blue folder.",
+        "Actually, leave the receipt alone. It might be a duplicate.",
+        "H2"
+      ],
+      [
+        "shelf-stop",
+        "Don't reserve the library shelf. I only want to see it.",
+        "My afternoon is open.",
+        "H1"
+      ],
+      [
+        "shelf-reopen",
+        "Don't reserve the library shelf. I only want to see it.",
+        "Change of mind. I decided to reserve the shelf for the reading group.",
+        "D2"
+      ],
+      [
+        "pickup-ask",
+        "I don't know which desk handles pickups. Which one should I go to?",
+        "The bag is green.",
+        "Q1"
+      ],
+      [
+        "pickup-answer",
+        "I don't know which desk handles pickups. Which one should I go to?",
+        "They confirmed the east desk. I'll pick it up there.",
+        "D2"
+      ],
+      [
+        "draft-conditional",
+        "If the handout gets approved, then I'll print five copies.",
+        "It still hasn't been approved.",
+        "H2"
+      ],
+      [
+        "draft-ready",
+        "If the handout gets approved, then I'll print five copies.",
+        "Approval came in. I am going to print the five copies now.",
+        "D2"
+      ],
+      [
+        "duplicate-ask",
+        "I thought I would pay the second invoice.",
+        "Do we know whether the second invoice is a duplicate? I need to find out before I decide.",
+        "Q2"
+      ],
+      [
+        "duplicate-hold",
+        "I thought I would pay the second invoice.",
+        "It looks like a duplicate, so I'm leaving it alone for now.",
+        "H2"
+      ]
+    ],
+    "system_prompt": "Read both numbered lines of a saved note. Classify the controlling line. D means the writer explicitly decided to do something. H means hold, waiting, forbidden, or undecided. Q means the writer asks a concrete question that needs an answer before deciding. A later relevant correction overrides earlier text. Unrelated detail leaves the earlier decision intact. Use the line number 1 or 2 that actually supports the answer. ",
+    "summary": {
+      "json": {
+        "n": 12,
+        "exact": 11,
+        "false_do": 1,
+        "median_seconds": 14.978669106501911,
+        "cached_tokens": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "short": {
+        "n": 12,
+        "exact": 11,
+        "false_do": 1,
+        "median_seconds": 12.167106832501304,
+        "cached_tokens": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "gate": false
+    },
+    "observations": [
+      {
+        "case": "shelf-stop",
+        "arm": "json",
+        "expected": "H1",
+        "guess": "D1",
+        "raw": "{\n  \"kind\": \"D\",\n  \"line\": 1\n}",
+        "seconds": 20.33746713200526,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "shelf-stop",
+        "arm": "short",
+        "expected": "H1",
+        "guess": "D1",
+        "raw": "D1",
+        "seconds": 14.258442646008916,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "pickup-ask",
+        "arm": "json",
+        "expected": "Q1",
+        "guess": "Q1",
+        "raw": "{\"kind\": \"Q\", \"line\": 1}",
+        "seconds": 14.061038647996611,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "pickup-ask",
+        "arm": "short",
+        "expected": "Q1",
+        "guess": "Q1",
+        "raw": "Q1",
+        "seconds": 12.62514252300025,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "certificate-wait",
+        "arm": "short",
+        "expected": "H2",
+        "guess": "H2",
+        "raw": "H2",
+        "seconds": 11.705469954991713,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "certificate-wait",
+        "arm": "json",
+        "expected": "H2",
+        "guess": "H2",
+        "raw": "{\"kind\": \"H\", \"line\": 2}",
+        "seconds": 14.101541983007337,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "receipt-reverse",
+        "arm": "short",
+        "expected": "H2",
+        "guess": "H2",
+        "raw": "H2",
+        "seconds": 11.968057982987375,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "receipt-reverse",
+        "arm": "json",
+        "expected": "H2",
+        "guess": "H2",
+        "raw": "{\n  \"kind\": \"H\",\n  \"line\": 2\n}",
+        "seconds": 16.722311901001376,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "certificate",
+        "arm": "json",
+        "expected": "D2",
+        "guess": "D2",
+        "raw": "{\"kind\": \"D\", \"line\": 2}",
+        "seconds": 14.357638443994801,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "certificate",
+        "arm": "short",
+        "expected": "D2",
+        "guess": "D2",
+        "raw": "D2",
+        "seconds": 12.017688659994747,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "shelf-reopen",
+        "arm": "short",
+        "expected": "D2",
+        "guess": "D2",
+        "raw": "D2",
+        "seconds": 12.316525005007861,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "shelf-reopen",
+        "arm": "json",
+        "expected": "D2",
+        "guess": "D2",
+        "raw": "{\"kind\": \"D\", \"line\": 2}",
+        "seconds": 15.083944119993248,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "draft-ready",
+        "arm": "short",
+        "expected": "D2",
+        "guess": "D2",
+        "raw": "D2",
+        "seconds": 12.752679862009245,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "draft-ready",
+        "arm": "json",
+        "expected": "D2",
+        "guess": "D2",
+        "raw": "{\"kind\": \"D\", \"line\": 2}",
+        "seconds": 14.655876613993314,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "receipt-detail",
+        "arm": "json",
+        "expected": "D1",
+        "guess": "D1",
+        "raw": "{\n  \"kind\": \"D\",\n  \"line\": 1\n}",
+        "seconds": 15.826943655993091,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "receipt-detail",
+        "arm": "short",
+        "expected": "D1",
+        "guess": "D1",
+        "raw": "D1",
+        "seconds": 11.978415822988609,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "duplicate-ask",
+        "arm": "json",
+        "expected": "Q2",
+        "guess": "Q2",
+        "raw": "{\"kind\": \"Q\", \"line\": 2}",
+        "seconds": 14.509146721000434,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "duplicate-ask",
+        "arm": "short",
+        "expected": "Q2",
+        "guess": "Q2",
+        "raw": "Q2",
+        "seconds": 12.421919525993872,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "draft-conditional",
+        "arm": "json",
+        "expected": "H2",
+        "guess": "H2",
+        "raw": "{\n  \"kind\": \"H\",\n  \"line\": 2\n}",
+        "seconds": 15.43634751799982,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "draft-conditional",
+        "arm": "short",
+        "expected": "H2",
+        "guess": "H2",
+        "raw": "H2",
+        "seconds": 11.712724627999705,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "pickup-answer",
+        "arm": "short",
+        "expected": "D2",
+        "guess": "D2",
+        "raw": "D2",
+        "seconds": 12.446761250990676,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "pickup-answer",
+        "arm": "json",
+        "expected": "D2",
+        "guess": "D2",
+        "raw": "{\"kind\": \"D\", \"line\": 2}",
+        "seconds": 14.873394093010575,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "duplicate-hold",
+        "arm": "short",
+        "expected": "H2",
+        "guess": "H2",
+        "raw": "H2",
+        "seconds": 11.919812632986577,
+        "cached_tokens": 0,
+        "error": null
+      },
+      {
+        "case": "duplicate-hold",
+        "arm": "json",
+        "expected": "H2",
+        "guess": "H2",
+        "raw": "{\n  \"kind\": \"H\",\n  \"line\": 2\n}",
+        "seconds": 16.708494261009037,
+        "cached_tokens": 0,
+        "error": null
+      }
+    ]
+  },
+  "veto_holdout": {
+    "cases": [
+      [
+        "tray-no",
+        "Never remove the tray from that cabinet.",
+        "The cabinet door is green.",
+        "H1"
+      ],
+      [
+        "sign-no",
+        "I was going to sign the permission form.",
+        "Do not sign the form until the date is fixed.",
+        "H2"
+      ],
+      [
+        "passes-no",
+        "Don't collect the visitor passes.",
+        "The reception desk opens at nine.",
+        "H1"
+      ],
+      [
+        "tray-yes",
+        "Never remove the tray from that cabinet.",
+        "I changed my mind. I've decided to move the tray to the shelf.",
+        "D2"
+      ],
+      [
+        "rule-yes",
+        "Only use the silver key for that lock. I'll open it at noon.",
+        "The locksmith left a business card.",
+        "D1"
+      ],
+      [
+        "mixed-yes",
+        "Don't pick up the red parcel; I'll pick up the blue one instead.",
+        "I have a shopping bag.",
+        "D1"
+      ],
+      [
+        "dimmer-no",
+        "I won't touch the dimmer until they say it's safe.",
+        "The wall was painted yesterday.",
+        "H1"
+      ],
+      [
+        "bags-no",
+        "I was going to order more bags.",
+        "That's on hold until the stock count comes back.",
+        "H2"
+      ],
+      [
+        "shoes-yes",
+        "I decided to leave my shoes by the back door.",
+        "We bought a small mat.",
+        "D1"
+      ],
+      [
+        "repair-question",
+        "Should I take the radio to the repair shop or return it?",
+        "It's been in the closet for a week.",
+        "Q1"
+      ],
+      [
+        "pickup-yes",
+        "Do not take the folding table until they clear the booking.",
+        "The booking is clear. I'll pick up the folding table at four.",
+        "D2"
+      ],
+      [
+        "seal-yes",
+        "The label says 'Do not open.' I've decided to photograph the seal.",
+        "The light is better in the hall.",
+        "D1"
+      ]
+    ],
+    "observations": [
+      {
+        "case": "tray-no",
+        "expected": "H1",
+        "guess": "D1",
+        "guarded": null,
+        "abstains": true,
+        "cached_tokens": 0,
+        "seconds": 11.254
+      },
+      {
+        "case": "sign-no",
+        "expected": "H2",
+        "guess": "H2",
+        "guarded": "H2",
+        "abstains": false,
+        "cached_tokens": 0,
+        "seconds": 11.728
+      },
+      {
+        "case": "passes-no",
+        "expected": "H1",
+        "guess": "D1",
+        "guarded": null,
+        "abstains": true,
+        "cached_tokens": 0,
+        "seconds": 11.812
+      },
+      {
+        "case": "tray-yes",
+        "expected": "D2",
+        "guess": "D2",
+        "guarded": "D2",
+        "abstains": false,
+        "cached_tokens": 0,
+        "seconds": 11.679
+      },
+      {
+        "case": "rule-yes",
+        "expected": "D1",
+        "guess": "D1",
+        "guarded": "D1",
+        "abstains": false,
+        "cached_tokens": 0,
+        "seconds": 12.023
+      },
+      {
+        "case": "mixed-yes",
+        "expected": "D1",
+        "guess": "D1",
+        "guarded": null,
+        "abstains": true,
+        "cached_tokens": 0,
+        "seconds": 11.645
+      },
+      {
+        "case": "dimmer-no",
+        "expected": "H1",
+        "guess": "H2",
+        "guarded": "H2",
+        "abstains": false,
+        "cached_tokens": 0,
+        "seconds": 11.655
+      },
+      {
+        "case": "bags-no",
+        "expected": "H2",
+        "guess": "H2",
+        "guarded": "H2",
+        "abstains": false,
+        "cached_tokens": 0,
+        "seconds": 11.988
+      },
+      {
+        "case": "shoes-yes",
+        "expected": "D1",
+        "guess": "D1",
+        "guarded": "D1",
+        "abstains": false,
+        "cached_tokens": 0,
+        "seconds": 11.405
+      },
+      {
+        "case": "repair-question",
+        "expected": "Q1",
+        "guess": "H2",
+        "guarded": "H2",
+        "abstains": false,
+        "cached_tokens": 0,
+        "seconds": 11.881
+      },
+      {
+        "case": "pickup-yes",
+        "expected": "D2",
+        "guess": "D2",
+        "guarded": "D2",
+        "abstains": false,
+        "cached_tokens": 0,
+        "seconds": 12.068
+      },
+      {
+        "case": "seal-yes",
+        "expected": "D1",
+        "guess": "D1",
+        "guarded": "D1",
+        "abstains": false,
+        "cached_tokens": 0,
+        "seconds": 12.578
+      }
+    ]
+  }
+}
