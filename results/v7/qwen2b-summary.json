@@ -1,0 +1,18 @@
+{
+  "caller_intents_correct": 17,
+  "n": 48,
+  "full_correct": 33,
+  "split_correct": 34,
+  "full_invalid_day": 0,
+  "split_invalid_day": 0,
+  "split_only": 6,
+  "full_only": 5,
+  "gate_met": false,
+  "model": "Qwen3.5-2B-Q4_K_M.gguf",
+  "separate_model_calls": 24,
+  "combined_model_calls": 48,
+  "model_seconds_sum_separate": 169.67574226498255,
+  "model_seconds_sum_combined": 599.3948721530469,
+  "model_seconds_p50_separate": 7.074430517001019,
+  "model_seconds_p50_combined": 12.306472340002074
+}

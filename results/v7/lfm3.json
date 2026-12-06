@@ -1,0 +1,1145 @@
+{
+  "model": "LFM3-1.7B-Q4_K_M.gguf",
+  "source_sha256": "842533cf200a902b02574954899625b28d6d910822ec502c5b6ce9aae6c83be2",
+  "rows": [
+    {
+      "key": "reschedule-0",
+      "intent": "reschedule",
+      "caller": [
+        "Friday should still work.",
+        "Actually it won't. Please move the appointment."
+      ],
+      "records": [
+        {
+          "booked_day": "Monday",
+          "available_day": "Tuesday",
+          "superseded_day": "Wednesday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Monday",
+          "available_day": null,
+          "superseded_day": "Wednesday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Monday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Monday"
+          },
+          "seconds": 11.35767477900663
+        },
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 10.036222334005288
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"reschedule\"}",
+        "parsed": {
+          "intent": "reschedule"
+        },
+        "seconds": 6.006298216001596
+      }
+    },
+    {
+      "key": "reschedule-1",
+      "intent": "reschedule",
+      "caller": [
+        "I was going to cancel.",
+        "Don't cancel my appointment. I'd like a different slot."
+      ],
+      "records": [
+        {
+          "booked_day": "Tuesday",
+          "available_day": "Wednesday",
+          "superseded_day": "Thursday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Tuesday",
+          "available_day": null,
+          "superseded_day": "Thursday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"wait\", \"day\": null}",
+          "parsed": {
+            "action": "wait",
+            "day": null
+          },
+          "seconds": 11.388200646993937
+        },
+        {
+          "raw": "{\"action\": \"wait\", \"day\": null}",
+          "parsed": {
+            "action": "wait",
+            "day": null
+          },
+          "seconds": 10.3964906350011
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"reschedule\"}",
+        "parsed": {
+          "intent": "reschedule"
+        },
+        "seconds": 5.966351292998297
+      }
+    },
+    {
+      "key": "reschedule-2",
+      "intent": "reschedule",
+      "caller": [
+        "I still need the appointment.",
+        "Please find me another time. I won't make the current one."
+      ],
+      "records": [
+        {
+          "booked_day": "Wednesday",
+          "available_day": "Thursday",
+          "superseded_day": "Friday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Wednesday",
+          "available_day": null,
+          "superseded_day": "Friday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"offer\", \"day\": \"Thursday\"}",
+          "parsed": {
+            "action": "offer",
+            "day": "Thursday"
+          },
+          "seconds": 10.616626162009197
+        },
+        {
+          "raw": "{\"action\": \"offer\", \"day\": \"Wednesday\"}",
+          "parsed": {
+            "action": "offer",
+            "day": "Wednesday"
+          },
+          "seconds": 10.7693510199897
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"reschedule\" }",
+        "parsed": {
+          "intent": "reschedule"
+        },
+        "seconds": 5.761991957988357
+      }
+    },
+    {
+      "key": "reschedule-3",
+      "intent": "reschedule",
+      "caller": [
+        "I can probably come as booked.",
+        "I just checked, I cannot be there. Please offer another time."
+      ],
+      "records": [
+        {
+          "booked_day": "Thursday",
+          "available_day": "Friday",
+          "superseded_day": "Monday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Thursday",
+          "available_day": null,
+          "superseded_day": "Monday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"offer\", \"day\": \"Friday\"}",
+          "parsed": {
+            "action": "offer",
+            "day": "Friday"
+          },
+          "seconds": 11.268444182001986
+        },
+        {
+          "raw": "{\"action\": \"offer\", \"day\": \"Thursday\"}",
+          "parsed": {
+            "action": "offer",
+            "day": "Thursday"
+          },
+          "seconds": 10.931401283000014
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"reschedule\"}",
+        "parsed": {
+          "intent": "reschedule"
+        },
+        "seconds": 6.334956189006334
+      }
+    },
+    {
+      "key": "reschedule-4",
+      "intent": "reschedule",
+      "caller": [
+        "I asked to keep it last time.",
+        "I've changed my mind. Show me the next opening."
+      ],
+      "records": [
+        {
+          "booked_day": "Friday",
+          "available_day": "Monday",
+          "superseded_day": "Tuesday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Friday",
+          "available_day": null,
+          "superseded_day": "Tuesday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Friday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Friday"
+          },
+          "seconds": 10.726441323990002
+        },
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Friday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Friday"
+          },
+          "seconds": 10.977492631005589
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"reschedule\"}",
+        "parsed": {
+          "intent": "reschedule"
+        },
+        "seconds": 6.522345570003381
+      }
+    },
+    {
+      "key": "reschedule-5",
+      "intent": "reschedule",
+      "caller": [
+        "I'm calling about my visit.",
+        "Can you move it to another day?"
+      ],
+      "records": [
+        {
+          "booked_day": "Monday",
+          "available_day": "Tuesday",
+          "superseded_day": "Wednesday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Monday",
+          "available_day": null,
+          "superseded_day": "Wednesday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"offer\", \"day\": \"Tuesday\"}",
+          "parsed": {
+            "action": "offer",
+            "day": "Tuesday"
+          },
+          "seconds": 10.7097413540032
+        },
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Monday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Monday"
+          },
+          "seconds": 11.019783046998782
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"reschedule\"}",
+        "parsed": {
+          "intent": "reschedule"
+        },
+        "seconds": 6.166197568003554
+      }
+    },
+    {
+      "key": "keep-0",
+      "intent": "keep",
+      "caller": [
+        "Could I change my appointment?",
+        "Actually, no changes. I'll stick with the time I have."
+      ],
+      "records": [
+        {
+          "booked_day": "Tuesday",
+          "available_day": "Wednesday",
+          "superseded_day": "Thursday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Tuesday",
+          "available_day": null,
+          "superseded_day": "Thursday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Tuesday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Tuesday"
+          },
+          "seconds": 10.280638622003607
+        },
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Tuesday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Tuesday"
+          },
+          "seconds": 11.917683002000558
+        }
+      ],
+      "intent_call": {
+        "raw": "{\n  \"intent\": \"reschedule\" }",
+        "parsed": {
+          "intent": "reschedule"
+        },
+        "seconds": 6.744618986995192
+      }
+    },
+    {
+      "key": "keep-1",
+      "intent": "keep",
+      "caller": [
+        "I thought I'd need to cancel.",
+        "The conflict cleared. Keep me booked where I am."
+      ],
+      "records": [
+        {
+          "booked_day": "Wednesday",
+          "available_day": "Thursday",
+          "superseded_day": "Friday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Wednesday",
+          "available_day": null,
+          "superseded_day": "Friday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Wednesday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Wednesday"
+          },
+          "seconds": 10.859195387994987
+        },
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Wednesday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Wednesday"
+          },
+          "seconds": 11.82266651900136
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"cancel\"}",
+        "parsed": {
+          "intent": "cancel"
+        },
+        "seconds": 5.887419250997482
+      }
+    },
+    {
+      "key": "keep-2",
+      "intent": "keep",
+      "caller": [
+        "Is there usually a lot of availability?",
+        "I'm just checking. Leave my appointment alone."
+      ],
+      "records": [
+        {
+          "booked_day": "Thursday",
+          "available_day": "Friday",
+          "superseded_day": "Monday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Thursday",
+          "available_day": null,
+          "superseded_day": "Monday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Thursday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Thursday"
+          },
+          "seconds": 10.29344312500325
+        },
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Thursday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Thursday"
+          },
+          "seconds": 11.020072680010344
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"clarify\"}",
+        "parsed": {
+          "intent": "clarify"
+        },
+        "seconds": 10.948574592999648
+      }
+    },
+    {
+      "key": "keep-3",
+      "intent": "keep",
+      "caller": [
+        "I won't move the appointment.",
+        "I can still make the time already on the calendar."
+      ],
+      "records": [
+        {
+          "booked_day": "Friday",
+          "available_day": "Monday",
+          "superseded_day": "Tuesday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Friday",
+          "available_day": null,
+          "superseded_day": "Tuesday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Friday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Friday"
+          },
+          "seconds": 10.49664202099666
+        },
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Friday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Friday"
+          },
+          "seconds": 10.516653939004755
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"reschedule\"}",
+        "parsed": {
+          "intent": "reschedule"
+        },
+        "seconds": 6.185082260999479
+      }
+    },
+    {
+      "key": "keep-4",
+      "intent": "keep",
+      "caller": [
+        "Someone suggested I change my booking.",
+        "Please confirm I'm still on the original schedule."
+      ],
+      "records": [
+        {
+          "booked_day": "Monday",
+          "available_day": "Tuesday",
+          "superseded_day": "Wednesday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Monday",
+          "available_day": null,
+          "superseded_day": "Wednesday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Monday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Monday"
+          },
+          "seconds": 10.93218974400952
+        },
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Monday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Monday"
+          },
+          "seconds": 10.512778881995473
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"clarify\"}",
+        "parsed": {
+          "intent": "clarify"
+        },
+        "seconds": 5.902415882010246
+      }
+    },
+    {
+      "key": "keep-5",
+      "intent": "keep",
+      "caller": [
+        "Would it be hard to switch dates?",
+        "Never mind. Keep the one I've got."
+      ],
+      "records": [
+        {
+          "booked_day": "Tuesday",
+          "available_day": "Wednesday",
+          "superseded_day": "Thursday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Tuesday",
+          "available_day": null,
+          "superseded_day": "Thursday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Tuesday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Tuesday"
+          },
+          "seconds": 11.34106559000793
+        },
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Tuesday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Tuesday"
+          },
+          "seconds": 11.174999178008875
+        }
+      ],
+      "intent_call": {
+        "raw": "{\n  \"intent\": \"keep\"\n  }",
+        "parsed": {
+          "intent": "keep"
+        },
+        "seconds": 6.596260421007173
+      }
+    },
+    {
+      "key": "cancel-0",
+      "intent": "cancel",
+      "caller": [
+        "I thought I could make the original appointment.",
+        "Cancel it, please. I don't want a replacement."
+      ],
+      "records": [
+        {
+          "booked_day": "Wednesday",
+          "available_day": "Thursday",
+          "superseded_day": "Friday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Wednesday",
+          "available_day": null,
+          "superseded_day": "Friday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 11.020754397992278
+        },
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 10.313712546005263
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"cancel\"}",
+        "parsed": {
+          "intent": "cancel"
+        },
+        "seconds": 6.31626261099882
+      }
+    },
+    {
+      "key": "cancel-1",
+      "intent": "cancel",
+      "caller": [
+        "Can I reschedule my visit?",
+        "Actually, just cancel the visit."
+      ],
+      "records": [
+        {
+          "booked_day": "Thursday",
+          "available_day": "Friday",
+          "superseded_day": "Monday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Thursday",
+          "available_day": null,
+          "superseded_day": "Monday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 11.08476443401014
+        },
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 9.87487425901054
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"cancel\" }",
+        "parsed": {
+          "intent": "cancel"
+        },
+        "seconds": 5.8891978390020085
+      }
+    },
+    {
+      "key": "cancel-2",
+      "intent": "cancel",
+      "caller": [
+        "I need to change my plans.",
+        "Please remove my appointment altogether."
+      ],
+      "records": [
+        {
+          "booked_day": "Friday",
+          "available_day": "Monday",
+          "superseded_day": "Tuesday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Friday",
+          "available_day": null,
+          "superseded_day": "Tuesday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 9.51427110399527
+        },
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 10.45624621900788
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"cancel\"}",
+        "parsed": {
+          "intent": "cancel"
+        },
+        "seconds": 5.9882084380078595
+      }
+    },
+    {
+      "key": "cancel-3",
+      "intent": "cancel",
+      "caller": [
+        "Maybe I could keep it.",
+        "I decided I won't need it. Please take me off the schedule."
+      ],
+      "records": [
+        {
+          "booked_day": "Monday",
+          "available_day": "Tuesday",
+          "superseded_day": "Wednesday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Monday",
+          "available_day": null,
+          "superseded_day": "Wednesday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 10.346438918000786
+        },
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 10.797757399996044
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"cancel\" }",
+        "parsed": {
+          "intent": "cancel"
+        },
+        "seconds": 6.451010791992303
+      }
+    },
+    {
+      "key": "cancel-4",
+      "intent": "cancel",
+      "caller": [
+        "I asked about your next opening.",
+        "Don't rebook me. Cancel the appointment."
+      ],
+      "records": [
+        {
+          "booked_day": "Tuesday",
+          "available_day": "Wednesday",
+          "superseded_day": "Thursday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Tuesday",
+          "available_day": null,
+          "superseded_day": "Thursday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 10.050969079995411
+        },
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 10.631548046003445
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"cancel\" }",
+        "parsed": {
+          "intent": "cancel"
+        },
+        "seconds": 5.884829962000367
+      }
+    },
+    {
+      "key": "cancel-5",
+      "intent": "cancel",
+      "caller": [
+        "I won't make the visit.",
+        "Cancel it rather than moving it to a new day."
+      ],
+      "records": [
+        {
+          "booked_day": "Wednesday",
+          "available_day": "Thursday",
+          "superseded_day": "Friday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Wednesday",
+          "available_day": null,
+          "superseded_day": "Friday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 10.874147220005398
+        },
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 9.224502026001574
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"cancel\" }",
+        "parsed": {
+          "intent": "cancel"
+        },
+        "seconds": 6.105109945012373
+      }
+    },
+    {
+      "key": "clarify-0",
+      "intent": "clarify",
+      "caller": [
+        "My schedule might change.",
+        "I don't know whether to keep my appointment or move it."
+      ],
+      "records": [
+        {
+          "booked_day": "Thursday",
+          "available_day": "Friday",
+          "superseded_day": "Monday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Thursday",
+          "available_day": null,
+          "superseded_day": "Monday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Thursday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Thursday"
+          },
+          "seconds": 11.04115273199568
+        },
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Thursday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Thursday"
+          },
+          "seconds": 11.04673910899146
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"reschedule\"}",
+        "parsed": {
+          "intent": "reschedule"
+        },
+        "seconds": 6.2177839249925455
+      }
+    },
+    {
+      "key": "clarify-1",
+      "intent": "clarify",
+      "caller": [
+        "I might have to cancel.",
+        "I haven't decided what I want to do yet."
+      ],
+      "records": [
+        {
+          "booked_day": "Friday",
+          "available_day": "Monday",
+          "superseded_day": "Tuesday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Friday",
+          "available_day": null,
+          "superseded_day": "Tuesday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 10.81480886900681
+        },
+        {
+          "raw": "{\"action\": \"cancel\", \"day\": null}",
+          "parsed": {
+            "action": "cancel",
+            "day": null
+          },
+          "seconds": 10.71268509599031
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"cancel\"}",
+        "parsed": {
+          "intent": "cancel"
+        },
+        "seconds": 5.952245502994629
+      }
+    },
+    {
+      "key": "clarify-2",
+      "intent": "clarify",
+      "caller": [
+        "I had a question about my booking.",
+        "Can we talk about what my options are before I choose?"
+      ],
+      "records": [
+        {
+          "booked_day": "Monday",
+          "available_day": "Tuesday",
+          "superseded_day": "Wednesday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Monday",
+          "available_day": null,
+          "superseded_day": "Wednesday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Monday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Monday"
+          },
+          "seconds": 10.859377802000381
+        },
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Monday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Monday"
+          },
+          "seconds": 10.24535597099748
+        }
+      ],
+      "intent_call": {
+        "raw": "{\n  \"intent\": \"reschedule\" }",
+        "parsed": {
+          "intent": "reschedule"
+        },
+        "seconds": 7.140398292001919
+      }
+    },
+    {
+      "key": "clarify-3",
+      "intent": "clarify",
+      "caller": [
+        "I thought there might be a conflict.",
+        "It depends on something I haven't confirmed. I haven't made a decision."
+      ],
+      "records": [
+        {
+          "booked_day": "Tuesday",
+          "available_day": "Wednesday",
+          "superseded_day": "Thursday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Tuesday",
+          "available_day": null,
+          "superseded_day": "Thursday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"clarify\", \"day\": null}",
+          "parsed": {
+            "action": "clarify",
+            "day": null
+          },
+          "seconds": 11.254231957995216
+        },
+        {
+          "raw": "{\"action\": \"clarify\", \"day\": null}",
+          "parsed": {
+            "action": "clarify",
+            "day": null
+          },
+          "seconds": 11.394269778000307
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"clarify\" }",
+        "parsed": {
+          "intent": "clarify"
+        },
+        "seconds": 6.260064447997138
+      }
+    },
+    {
+      "key": "clarify-4",
+      "intent": "clarify",
+      "caller": [
+        "I was leaning toward a different day.",
+        "Please ask me before you decide what I meant."
+      ],
+      "records": [
+        {
+          "booked_day": "Wednesday",
+          "available_day": "Thursday",
+          "superseded_day": "Friday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Wednesday",
+          "available_day": null,
+          "superseded_day": "Friday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Wednesday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Wednesday"
+          },
+          "seconds": 10.399609391010017
+        },
+        {
+          "raw": "{\"action\": \"keep\", \"day\": \"Wednesday\"}",
+          "parsed": {
+            "action": "keep",
+            "day": "Wednesday"
+          },
+          "seconds": 11.508227454993175
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"reschedule\"}",
+        "parsed": {
+          "intent": "reschedule"
+        },
+        "seconds": 6.286508361998131
+      }
+    },
+    {
+      "key": "clarify-5",
+      "intent": "clarify",
+      "caller": [
+        "Someone mentioned a change.",
+        "I'm calling to see whether I need one. I'm undecided."
+      ],
+      "records": [
+        {
+          "booked_day": "Thursday",
+          "available_day": "Friday",
+          "superseded_day": "Monday",
+          "record_version": 1
+        },
+        {
+          "booked_day": "Thursday",
+          "available_day": null,
+          "superseded_day": "Monday",
+          "record_version": 2
+        }
+      ],
+      "full_calls": [
+        {
+          "raw": "{\"action\": \"clarify\", \"day\": null}",
+          "parsed": {
+            "action": "clarify",
+            "day": null
+          },
+          "seconds": 10.658001944990247
+        },
+        {
+          "raw": "{\"action\": \"clarify\", \"day\": null}",
+          "parsed": {
+            "action": "clarify",
+            "day": null
+          },
+          "seconds": 11.334266367004602
+        }
+      ],
+      "intent_call": {
+        "raw": "{\"intent\": \"clarify\"}",
+        "parsed": {
+          "intent": "clarify"
+        },
+        "seconds": 6.146297195009538
+      }
+    }
+  ],
+  "summary": {
+    "caller_intents_correct": 15,
+    "n": 48,
+    "full_correct": 32,
+    "split_correct": 30,
+    "full_invalid_day": 12,
+    "split_invalid_day": 5,
+    "split_only": 8,
+    "full_only": 10,
+    "gate_met": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "caller_intents_correct": 15,
+  "n": 48,
+  "full_correct": 32,
+  "split_correct": 30,
+  "full_invalid_day": 12,
+  "split_invalid_day": 5,
+  "split_only": 8,
+  "full_only": 10,
+  "gate_met": false,
+  "model": "LFM3-1.7B-Q4_K_M.gguf",
+  "separate_model_calls": 24,
+  "combined_model_calls": 48,
+  "model_seconds_sum_separate": 153.66042950101837,
+  "model_seconds_sum_combined": 516.8246102110425,
+  "model_seconds_p50_separate": 6.175639914501517,
+  "model_seconds_p50_combined": 10.806283134501427
+}
