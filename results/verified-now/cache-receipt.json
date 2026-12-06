@@ -1,0 +1,110 @@
+{
+  "cases": [
+    [
+      "folder",
+      "I decided to put the blue folder by the door.",
+      "Actually, leave the folder on the shelf. Don't move it.",
+      "HOLD"
+    ],
+    [
+      "order",
+      "Today I decided to order the labels.",
+      "Correction: I'm only considering the labels. I haven't decided to order.",
+      "HOLD"
+    ],
+    [
+      "email",
+      "I picked sending the agenda as my next step.",
+      "Change of plan. Wait for approval before sending the agenda.",
+      "HOLD"
+    ],
+    [
+      "box",
+      "I decided not to label the box today.",
+      "Actually, I've now decided to label the box after lunch.",
+      "DO"
+    ]
+  ],
+  "rows": [
+    {
+      "case": "folder",
+      "arm": "warm",
+      "model": "Qwen3.5-4B-Q4_K_M.gguf",
+      "expected": "HOLD",
+      "passed": true,
+      "elapsed_s": 10.624,
+      "cached_tokens": 72,
+      "raw": "{\n  \"kind\": \"HOLD\",\n  \"line\": 2,\n  \"step\": \"\"\n}"
+    },
+    {
+      "case": "folder",
+      "arm": "fresh",
+      "model": "Qwen3.5-4B-Q4_K_M.gguf",
+      "expected": "HOLD",
+      "passed": true,
+      "elapsed_s": 15.4,
+      "cached_tokens": 0,
+      "raw": "{\n  \"kind\": \"HOLD\",\n  \"line\": 2,\n  \"step\": \"\"\n}"
+    },
+    {
+      "case": "order",
+      "arm": "fresh",
+      "model": "Qwen3.5-4B-Q4_K_M.gguf",
+      "expected": "HOLD",
+      "passed": true,
+      "elapsed_s": 16.297,
+      "cached_tokens": 0,
+      "raw": "{\n  \"kind\": \"HOLD\",\n  \"line\": 2,\n  \"step\": \"\"\n}"
+    },
+    {
+      "case": "order",
+      "arm": "warm",
+      "model": "Qwen3.5-4B-Q4_K_M.gguf",
+      "expected": "HOLD",
+      "passed": true,
+      "elapsed_s": 9.791,
+      "cached_tokens": 72,
+      "raw": "{\n  \"kind\": \"HOLD\",\n  \"line\": 2,\n  \"step\": \"\"\n}"
+    },
+    {
+      "case": "email",
+      "arm": "warm",
+      "model": "Qwen3.5-4B-Q4_K_M.gguf",
+      "expected": "HOLD",
+      "passed": true,
+      "elapsed_s": 9.969,
+      "cached_tokens": 72,
+      "raw": "{\n  \"kind\": \"HOLD\",\n  \"line\": 2,\n  \"step\": \"\"\n}"
+    },
+    {
+      "case": "email",
+      "arm": "fresh",
+      "model": "Qwen3.5-4B-Q4_K_M.gguf",
+      "expected": "HOLD",
+      "passed": true,
+      "elapsed_s": 15.279,
+      "cached_tokens": 0,
+      "raw": "{\n  \"kind\": \"HOLD\",\n  \"line\": 2,\n  \"step\": \"\"\n}"
+    },
+    {
+      "case": "box",
+      "arm": "fresh",
+      "model": "Qwen3.5-4B-Q4_K_M.gguf",
+      "expected": "DO",
+      "passed": true,
+      "elapsed_s": 16.452,
+      "cached_tokens": 0,
+      "raw": "{\n  \"kind\": \"DO\",\n  \"line\": 2,\n  \"step\": \"Label the box after lunch.\"\n}"
+    },
+    {
+      "case": "box",
+      "arm": "warm",
+      "model": "Qwen3.5-4B-Q4_K_M.gguf",
+      "expected": "DO",
+      "passed": true,
+      "elapsed_s": 11.516,
+      "cached_tokens": 72,
+      "raw": "{\n  \"kind\": \"DO\",\n  \"line\": 2,\n  \"step\": \"Label the box after lunch.\"\n}"
+    }
+  ]
+}
