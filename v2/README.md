@@ -33,7 +33,7 @@ A separate training-only canary comes first. It repeats a fixed balanced eight-r
 
 A training-only replay of the archived FP16 path reproduced both original epoch mean losses exactly. With the frozen checkpoint and original batch order, all 478 backward passes produced nonfinite LoRA gradients. GradScaler called AdamW zero times. Its scale fell from 65,536 to zero after attempt 166, and all 12 B matrices stayed zero. A plain FP16 backward pass on the original first batch also gave nonfinite gradients in 10 of 12 B matrices. This locates the failure in FP16 backpropagation and the resulting skipped updates. The runner used a fixed nonzero learning rate and saved the same PEFT object after training. [Replay evidence and reproduction](../results/v2/README.md#precision-replay)
 
-The sole qualification retry uses the FP32 runner already committed in the December 2 amendment (`c0a5467178afd85011662d53073fe6f45d279737`). The diagnostic adds evidence for that repair. The data splits, gates, thresholds, epoch count, and causal holdout stay fixed.
+The sole qualification retry uses the FP32 runner already committed in the December 2 amendment (`dce84dcdbe1cf065985c66f39a2f6a991864b4fe`). The diagnostic adds evidence for that repair. The data splits, gates, thresholds, epoch count, and causal holdout stay fixed.
 
 ## Causal execution lock
 

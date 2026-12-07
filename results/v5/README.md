@@ -17,6 +17,6 @@ Block 11's post-fact primary effect averaged +0.216 logits over the strongest co
 
 The learned scheduling result illustrates the product behavior to aim for. Borrow the action *reschedule* while reading the available time from this conversation. Verify the time from the current system before speaking any saved or generated reply.
 
-[Locked V5 protocol](../../v5/PROTOCOL.md) · [Colab notebook](https://colab.research.google.com/github/stevenammer/routing-model-surgery/blob/d52eb604dec3f93628b020bafc3d38408cc1fece/v5/joint_route.ipynb) · [Raw Kaggle receipt](kaggle-receipt.json) · [Summary](kaggle-summary.json) · [Lean certificate](JointKaggle.lean)
+[Locked V5 protocol](../../v5/PROTOCOL.md) · [Colab notebook](https://colab.research.google.com/github/stevenammer/routing-model-surgery/blob/dff42cf5040f1bc05a35379b7b8b5b9775bb4a2f/v5/joint_route.ipynb) · [Raw Kaggle receipt](kaggle-receipt.json) · [Summary](kaggle-summary.json) · [Lean certificate](JointKaggle.lean)
 
 Run provenance: Tesla T4, FP32, frozen V2 adapter and pinned checkpoint. The Kaggle receipt SHA-256 is `12a099e30827434d11cafe0cc85968ef7f6c4d9436053428cdf08711a7018cb8`. Python verified provenance and recomputed the summary. Lean 4.36.0 checked the exact encoded margins, control counts and gate calculations. The published notebook remains available for another GPU replication.

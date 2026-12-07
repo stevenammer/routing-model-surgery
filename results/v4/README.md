@@ -13,7 +13,7 @@ The equal-count results rule out a deterministic rule based only on the total nu
 
 The run used a Kaggle Tesla T4, FP32, the pinned Qwen3.5-0.8B checkpoint, and the frozen V2 adapter. The exact same protocol is available as a Colab notebook. Browser access was unavailable for the Colab execution, so this release has one GPU receipt for V4.
 
-[Locked protocol](../../v4/PROTOCOL.md) · [Open in Colab](https://colab.research.google.com/github/stevenammer/routing-model-surgery/blob/070c45ad1e8c4c13fe0c03a5975931035c08041b/v4/route_before_letter.ipynb) · [Raw Kaggle receipt](kaggle-receipt.json) · [Summary](kaggle-summary.json) · [Lean certificate](PrefixKaggle.lean)
+[Locked protocol](../../v4/PROTOCOL.md) · [Open in Colab](https://colab.research.google.com/github/stevenammer/routing-model-surgery/blob/1da6af924c85184661db9bb83c95e8da03652e03/v4/route_before_letter.ipynb) · [Raw Kaggle receipt](kaggle-receipt.json) · [Summary](kaggle-summary.json) · [Lean certificate](PrefixKaggle.lean)
 
 Receipt SHA-256 `29b6697e5ea52a664e6bce704b1da586ad336a5eef3e8c658f010b18bc1b6923`. Python checked the receipt identity and recomputed the summary. Lean 4.36.0 verified the specified case coverage, counts, control errors and gate decisions over their exact integer encoding. The empirical execution supplies the measured inputs to that check.
 
