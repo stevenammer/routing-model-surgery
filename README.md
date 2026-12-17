@@ -1,5 +1,7 @@
 # Routing model surgery
 
+New here? The [field guide](FIELD_GUIDE.md) tells the story in plain English: what I built, what broke, and where to check me.
+
 Can a targeted change inside a small language model improve the decision to answer locally or escalate? This research pairs a controlled neural intervention with exact routing and linear algebra proofs.
 
 ## The answer, at a glance
@@ -13,6 +15,12 @@ Can a targeted change inside a small language model improve the decision to answ
 **V4 on Kaggle:** changing one vector before the answer mapping flipped 0/128 routes at each tested block. The final-token letter control flipped 125/128. [V4 results, Lean certificate and Colab notebook](results/v4/README.md)
 
 **V5:** an aligned intent change transferred without the donor’s appointment in 347/360 synthetic scheduling tests. Qwen's early fact edits moved the route, and the primary post-fact test missed its gate. [V5 results and Lean checks](results/v5/README.md)
+
+**V6:** translating a decision between two different sentence encoders didn't beat the recipient's own intent edit. [V6 results](results/v6/README.md)
+
+**V7:** on the N100, reusing the caller's intent cut repeat model work when only the calendar changed, but neither small local model cleared the quality gate. [V7 results](results/v7/README.md)
+
+**V8:** checking for calendar and conversation changes before playing prepared audio got 72/72 expected publications or suppressions in a synthetic replay. Playing the old clip unconditionally got 16/72. [V8 results](results/v8/README.md)
 
 ## Results
 
@@ -52,3 +60,7 @@ A passing result on these fixtures would be evidence about the stated synthetic 
 The [V2 protocol](v2/README.md) first qualifies a task-trained decision model against a fixed competence gate.
 
 The [V2 training audit](results/v2/README.md) found a zero-update adapter in the first attempt. A training-only replay traced it to nonfinite FP16 gradients and 478 skipped AdamW updates. A separate FP32 canary confirmed real updates. Full qualification requires its own optimizer and frozen-readout checks before scoring competence.
+
+## More of my work
+
+This is one of ten public projects. The [field guide to my profile](https://github.com/stevenammer/stevenammer/blob/main/FIELD_GUIDE.md) shows how they fit together.
