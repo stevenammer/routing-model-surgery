@@ -22,6 +22,8 @@ Can a targeted change inside a small language model improve the decision to answ
 
 **V8:** checking for calendar and conversation changes before playing prepared audio got 72/72 expected publications or suppressions in a synthetic replay. Playing the old clip unconditionally got 16/72. [V8 results](results/v8/README.md)
 
+**V9:** the map suggests the route moves from flag words to the final token before becoming an answer letter. A wider span passed the confirmation gate on new families. [V9 results](results/v9/README.md)
+
 ## Results
 
 | Claim | Evidence |

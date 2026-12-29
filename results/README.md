@@ -12,6 +12,7 @@ These experiments use invented cases and publish the evidence and limits of each
 | Can local inference support longer review and coding? | Separate evaluations exercised a slower deep-review lane and feedback on code drafts. | [Deep review](local-assistant-deep-review/README.md) · [Local coder](local-coder-feedback/README.md) |
 | What does prerendering buy in a conversation? | A saved substantive line can play promptly after a current-fact check. A generic acknowledgment covers only its own duration. | [Model timing](local-assistant-voice/README.md) · [35-second voice demo](https://github.com/stevenammer/voice-agent-reserve-study/blob/30ad6f7cb0863a954b2f18a15f06883ae51503af/study9/voice_demo/README.md) |
 | What happens when a caller or authoritative fact changes after preparation? | A synthetic run with trusted inputs produced all 72 expected outputs or suppressions, including all 24 cases that had to suppress audio. | [Validated prerender replay](v8/README.md) |
+| Where does a routing decision move before it becomes a letter? | A wide span after the flags passed confirmation on new families; the single-token result remains a map finding. | [Routing decision map](v9/README.md) |
 
 [Where these findings transfer across voice, EFFORT, and See / Spec / Send](commit-boundaries/README.md)
 

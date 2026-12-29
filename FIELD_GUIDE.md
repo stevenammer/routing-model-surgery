@@ -46,5 +46,5 @@ None of this has touched a real router with real requests. It'd take paired loca
 - [README](README.md): claims, run commands and limits.
 - [V1 result](results/v1/README.md) and its [receipt checker](verify_receipt.py)
 - [V2 qualification and causal result](results/v2/README.md)
-- [V3](results/v3/README.md), [V4](results/v4/README.md), [V5](results/v5/README.md), [V6](results/v6/README.md), [V7](results/v7/README.md), [V8](results/v8/README.md)
+- [V3](results/v3/README.md), [V4](results/v4/README.md), [V5](results/v5/README.md), [V6](results/v6/README.md), [V7](results/v7/README.md), [V8](results/v8/README.md), [V9](results/v9/README.md)
 - Proofs: [RoutePolicy](formal/RoutePolicy.lean), [Projection](formal/Projection.lean), [VectorProjection](formal/VectorProjection.lean), [CapabilityCounts](formal/CapabilityCounts.lean)
