@@ -1,5 +1,7 @@
 # Whole overnight jobs
 
+**Newer:** [a second test on 102 fresh jobs](../whole-jobs-2/README.md) found that showing the real file path does as well as opening the file, unless thinking is on, where I can't tell. This page's files also repeat the same filler sentences, which may make thinking look better than it is.
+
 **December 29, 2026:** Both preset checks passed on 30 invented jobs and one server. But the gain is over a prompt with a bad example path in it.
 
 I ran LFM2.5 8B on each job 3 times in 3 ways: today asks for the file; opens uses code to open it; opens, thinks adds thinking. That's 270 worker runs.

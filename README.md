@@ -36,6 +36,8 @@ Can a targeted change inside a small language model improve the decision to answ
 
 **Whole jobs:** opening the file and letting the model think improved results in an overnight worker test. [Results](results/whole-jobs/README.md)
 
+**Whole jobs, second test:** on 102 new jobs, showing the real file path and letting the model think took it from 21 right to 82. Having code open the file as well got 86, too close to call. [Results](results/whole-jobs-2/README.md)
+
 ## Results
 
 | Claim | Evidence |

@@ -1,0 +1,37 @@
+all: 102 jobs
+  A today              right  21 | wrong but handed in  76 | handed up or failed   5 | middle 5 s, slowest 5% over 25 s | wrote 64 tokens
+  B real path          right  62 | wrong but handed in  39 | handed up or failed   1 | middle 12 s, slowest 5% over 28 s | wrote 78 tokens
+  C opens              right  62 | wrong but handed in  39 | handed up or failed   1 | middle 2 s, slowest 5% over 25 s | wrote 58 tokens
+  D opens, thinks      right  86 | wrong but handed in  14 | handed up or failed   2 | middle 26 s, slowest 5% over 111 s | wrote 459 tokens
+  E real path, thinks  right  82 | wrong but handed in  17 | handed up or failed   3 | middle 45 s, slowest 5% over 151 s | wrote 805 tokens
+with a file: 66 jobs
+  A today              right   1 | wrong but handed in  60 | handed up or failed   5 | middle 5 s, slowest 5% over 9 s | wrote 41 tokens
+  B real path          right  42 | wrong but handed in  23 | handed up or failed   1 | middle 12 s, slowest 5% over 42 s | wrote 64 tokens
+  C opens              right  42 | wrong but handed in  23 | handed up or failed   1 | middle 2 s, slowest 5% over 10 s | wrote 32 tokens
+  D opens, thinks      right  58 | wrong but handed in   8 | handed up or failed   0 | middle 26 s, slowest 5% over 50 s | wrote 325 tokens
+  E real path, thinks  right  54 | wrong but handed in  11 | handed up or failed   1 | middle 49 s, slowest 5% over 148 s | wrote 859 tokens
+no file: 36 jobs
+  A today              right  20 | wrong but handed in  16 | handed up or failed   0 | middle 5 s, slowest 5% over 28 s | wrote 105 tokens
+  B real path          right  20 | wrong but handed in  16 | handed up or failed   0 | middle 5 s, slowest 5% over 28 s | wrote 105 tokens
+  C opens              right  20 | wrong but handed in  16 | handed up or failed   0 | middle 5 s, slowest 5% over 28 s | wrote 105 tokens
+  D opens, thinks      right  28 | wrong but handed in   6 | handed up or failed   2 | middle 27 s, slowest 5% over 169 s | wrote 704 tokens
+  E real path, thinks  right  28 | wrong but handed in   6 | handed up or failed   2 | middle 27 s, slowest 5% over 169 s | wrote 704 tokens
+by family:
+  everyday           9 jobs {'A': 5, 'B': 5, 'C': 5, 'D': 8, 'E': 8}
+  long_lookup        6 jobs {'A': 0, 'B': 4, 'C': 4, 'D': 5, 'E': 4}
+  two_files          9 jobs {'A': 0, 'B': 7, 'C': 7, 'D': 7, 'E': 5}
+  rewrite            9 jobs {'A': 7, 'B': 7, 'C': 7, 'D': 9, 'E': 9}
+  long_writing       9 jobs {'A': 1, 'B': 1, 'C': 1, 'D': 3, 'E': 3}
+  short_message      9 jobs {'A': 0, 'B': 3, 'C': 3, 'D': 6, 'E': 6}
+  absent             6 jobs {'A': 1, 'B': 5, 'C': 5, 'D': 6, 'E': 6}
+  short_lookup       9 jobs {'A': 0, 'B': 8, 'C': 8, 'D': 9, 'E': 8}
+  filtered_list      9 jobs {'A': 0, 'B': 1, 'C': 1, 'D': 9, 'E': 9}
+  python_function    9 jobs {'A': 7, 'B': 7, 'C': 7, 'D': 8, 'E': 8}
+  later_correction   9 jobs {'A': 0, 'B': 8, 'C': 8, 'D': 9, 'E': 9}
+  combine_one        9 jobs {'A': 0, 'B': 6, 'C': 6, 'D': 7, 'E': 7}
+1. Real path over today (B - A): +40.2 points (+19.0 to +62.6) YES
+2. Code opens it, over real path (C - B): +0.0 points (+0.0 to +0.0) NO
+3. Thinking, once code opens it (D - C): +23.5 points (+8.1 to +41.0) YES
+4. Thinking, with only the real path (E - B): +19.6 points (+1.9 to +39.0) YES
+5. Is opening still worth it with thinking on (D - E): +3.9 points (+0.0 to +10.4) CAN'T TELL
+file jobs only: B - A +62.1 points (+39.4 to +81.8) | C - B +0.0 points (+0.0 to +0.0) | D - E +6.1 points (+0.0 to +15.3)
