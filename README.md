@@ -24,6 +24,8 @@ Can a targeted change inside a small language model improve the decision to answ
 
 **V9:** the map suggests the route moves from flag words to the final token before becoming an answer letter. A wider span passed the confirmation gate on new families. [V9 results](results/v9/README.md)
 
+**V11:** the final token held the decision at block 14 and the answer letter at block 15 on fresh families. [V11 results](results/v11/README.md)
+
 **V10:** reading inside Qwen didn't clearly beat its own refusal score against the preset target. [V10 results](results/v10/README.md)
 
 **Allowed choices:** telling Qwen3.5 4B which options passed beat blocking it from the rest, 326/400 to 291/400. [Follow-up results](results/allowed-choices/README.md)

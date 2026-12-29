@@ -1,5 +1,7 @@
 # V9. Where does the routing decision move?
 
+December 29, 2026: [V11](../v11/README.md) has now tested the one-token reading on fresh families.
+
 In this model, the map suggests the routing decision moves from the flag words to the final token before it becomes an answer letter. This doesn't establish that the decision lives in a single token across new prompts.
 
 The question: after the model reads the facts, where is the decision to do the work here or send it up, before it becomes A or B? Editing the flag words flips the decision through block 8, partly at block 11, and not at block 12. At blocks 13 and 14, an edit at the final token mostly flips the route even when the donor uses the opposite letter rule. From block 15, that same token behaves like the answer letter: the same-rule edit flips 64 of 64, while the route edit flips none. Block 15 is a full-attention block. Blocks 3, 7, 11, 15, 19 and 23 use full attention; the others use linear attention.

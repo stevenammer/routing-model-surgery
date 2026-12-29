@@ -1,0 +1,12 @@
+families [600, 601, 602, 603, 604, 605, 606, 607] | rows 384 | all right before editing True | biggest no-op change 0.000065
+block   n route letter same-decision random no-op stored-right stored-wrong rule-swap
+   12  64 25 0 0 0 0 31 0 64
+   13  64 63 0 0 0 0 64 0 64
+   14  64 61 0 0 0 0 63 0 64
+   15  64 0 53 0 0 0 0 0 0
+   16  64 0 64 0 0 0 0 0 0
+   17  64 0 64 0 0 0 0 0 0
+other prompts main 64 right before 64 stored right way 63 wrong way 0
+other prompts irrelevant 64 right before 64 stored right way 63 wrong way 0
+block 14 route flips by family {600: 8, 601: 7, 602: 8, 603: 8, 604: 8, 605: 7, 606: 7, 607: 8}
+Q1 True Q2 True Q3 True

@@ -15,6 +15,7 @@ These experiments publish the evidence and limits of each result. Most use inven
 | What does prerendering buy in a conversation? | A saved substantive line can play promptly after a current-fact check. A generic acknowledgment covers only its own duration. | [Model timing](local-assistant-voice/README.md) · [35-second voice demo](https://github.com/stevenammer/voice-agent-reserve-study/blob/30ad6f7cb0863a954b2f18a15f06883ae51503af/study9/voice_demo/README.md) |
 | What happens when a caller or authoritative fact changes after preparation? | A synthetic run with trusted inputs produced all 72 expected outputs or suppressions, including all 24 cases that had to suppress audio. | [Validated prerender replay](v8/README.md) |
 | Where does a routing decision move before it becomes a letter? | A wide span after the flags passed confirmation on new families; the single-token result remains a map finding. | [Routing decision map](v9/README.md) |
+| Does one token hold the decision before the answer letter? | On fresh families, the decision edit worked at block 14 and the letter edit at block 15. | [One token](v11/README.md) |
 | Can reading inside a model improve detection of answers missing from a paper? | On questions about real research papers, the gain over the model's own refusal score was inconclusive against the preset target. | [Missing answers](v10/README.md) |
 
 [Where these findings transfer across voice, EFFORT, and See / Spec / Send](commit-boundaries/README.md)
