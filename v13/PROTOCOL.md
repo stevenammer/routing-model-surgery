@@ -28,3 +28,5 @@ Written December 29, 2026, after V12 and before any V13 run.
 **What a yes can hide.** Up to two usable copies may show no onset at all and the verdict can still be yes. They get listed beside it.
 **Time.** One session, six hours at most. If the timing check projects over five, it stops and this page gets a dated note before anything changes. A comes first for every copy. Extra B scans only run if time is left, and a missing one is listed as missing.
 **Guess:** yes, about 65%. The likeliest miss is one early copy that builds up slowly, as early-1 did in V12, and crosses at 16.
+
+**Note, December 29, 5:55 PM, before any A or B prompt was run.** The timing check projected 5.9 hours on a T4 and stopped, as written. Its one copy (same-11) and the D prompts are timing only: 0 of 32 flips from each of the three controls. The caps are now 8 hours projected and 9 for the session. Nothing else changed. The new code changes every file's fingerprint, so same-11 is trained again from the same start.

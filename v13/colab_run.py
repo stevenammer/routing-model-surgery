@@ -70,7 +70,7 @@ def panel(folder, name, letter, *, chip=None, deadline=None, estimate=None):
         except score.INVALID:
             pass
     if deadline is not None and monotonic() + estimate > deadline:
-        print(name, letter, "deferred by six-hour session limit", flush=True)
+        print(name, letter, "deferred by nine-hour session limit", flush=True)
         return None
     step("test", *name.split("-"), letter, out)
     result = score.load(out, name, letter)
@@ -101,8 +101,8 @@ def canary(folder, overhead, chip):
     seconds = timing["seconds"]
     total = overhead + 12 * receipt["seconds"] + (1 + 2 * (12 + 6)) * seconds
     print("train seconds", receipt["seconds"], "D seconds", seconds, "projected hours", total / 3600, flush=True)
-    if not 0 < total <= 5 * 3600:
-        sys.exit("stopped at five-hour budget check")
+    if not 0 < total <= 8 * 3600:
+        sys.exit("stopped at eight-hour budget check")
     return 2 * seconds
 
 
@@ -152,7 +152,7 @@ def main(folder):
     for kind in score.KINDS:
         check(folder, kind, chip)
     estimate = canary(folder, monotonic() - started, chip)
-    run(folder, started + 6 * 3600, estimate)
+    run(folder, started + 9 * 3600, estimate)
 
 
 if __name__ == "__main__":
