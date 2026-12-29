@@ -1,0 +1,26 @@
+step A: {"scores": {"worker": 11.130525502234464, "noact": 10.86757518619832, "last": 19.444422102031478, "bare": 15.838752150927315, "think": 23.419851977380343}, "winner": "think", "goes": "think"}
+
+lfm25-8b: 820 questions, 0 failed calls
+  think  exact  score  29.0 | no answer given  4.4% | wrote 461 tokens
+  think  find   score  27.1 | no answer given  8.3% | wrote 525 tokens
+  think  today  score  19.3 | no answer given 11.6% | wrote 513 tokens
+  worker exact  score  15.2 | no answer given 33.7% | wrote 102 tokens
+  worker find   score  14.6 | no answer given  3.8% | wrote 180 tokens
+  worker today  score   8.7 | no answer given 29.4% | wrote 133 tokens
+  find over today, worker prompt: +5.9 (+4.5 to +7.4)
+  find over today, think: +7.8 (+5.5 to +10.1)
+  think over worker, find text: +12.4 (+10.3 to +14.6)
+
+qwen35-4b: 820 questions, 0 failed calls
+  think  exact  score   1.6 | no answer given 98.0% | wrote 894 tokens
+  think  find   score   2.8 | no answer given 96.2% | wrote 889 tokens
+  think  today  score   2.1 | no answer given 97.3% | wrote 892 tokens
+  worker exact  score  52.0 | no answer given  0.0% | wrote 20 tokens
+  worker find   score  39.6 | no answer given  0.0% | wrote 22 tokens
+  worker today  score  28.9 | no answer given  0.0% | wrote 25 tokens
+  find over today, worker prompt: +10.6 (+8.3 to +13.0)
+  find over today, think: +0.6 (-0.5 to +1.8)
+  think over worker, find text: -36.8 (-39.0 to -34.6)
+
+1. Find helps LFM: YES
+2. The new prompt helps: NO

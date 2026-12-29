@@ -1,0 +1,6 @@
+dev 820 questions, 270 papers
+today                      some of the answer's evidence  35.2% | all of it  29.4% | 7534 characters shown
+even                       some of the answer's evidence  26.6% | all of it  13.8% | 7380 characters shown
+find                       some of the answer's evidence  72.8% | all of it  61.0% | 7101 characters shown
+some find has it and today doesn't: 358; the other way: 50; gain +37.6%, 95% range +33.3% to +41.7% (papers resampled)
+all find has it and today doesn't: 316; the other way: 57; gain +31.6%, 95% range +27.2% to +35.9% (papers resampled)

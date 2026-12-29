@@ -1,0 +1,22 @@
+
+lfm25-8b: 820 questions with an answer, 58 without; 0 failed calls
+  none   score   6.7 | said NOT SAID 100.0% | read 96 tokens
+  today  score   8.3 | said NOT SAID 89.3% | made something up when the paper doesn't say  6.9% | read 1607 tokens
+  find   score   9.6 | said NOT SAID 78.0% | made something up when the paper doesn't say 12.1% | read 1552 tokens
+  asks   score   6.7 | said NOT SAID 100.0% | made something up when the paper doesn't say  0.0% | read 7202 tokens
+  exact  score  11.0 | said NOT SAID 88.2% | read 300 tokens
+  find over today: +1.3 points (-0.0 to +2.5) | making things up +5.2 points (-5.1 to +15.5)
+  asks over today: -1.7 points (-2.5 to -1.0) | making things up -6.9 points (-14.0 to -1.6)
+  asks over find: -2.9 points (-3.9 to -1.9) | making things up -12.1 points (-21.0 to -4.6)
+  asked to look on 791 of 820 answerable questions
+
+qwen35-4b: 820 questions with an answer, 58 without; 0 failed calls
+  none   score   6.7 | said NOT SAID 100.0% | read 96 tokens
+  today  score  26.1 | said NOT SAID 42.4% | made something up when the paper doesn't say 25.9% | read 1599 tokens
+  find   score  41.2 | said NOT SAID 18.9% | made something up when the paper doesn't say 29.3% | read 1560 tokens
+  asks   score  26.6 | said NOT SAID 46.1% | made something up when the paper doesn't say 22.4% | read 1658 tokens
+  exact  score  46.3 | said NOT SAID 30.4% | read 299 tokens
+  find over today: +15.1 points (+12.5 to +17.8) | making things up +3.4 points (-5.5 to +13.3)
+  asks over today: +0.5 points (-0.8 to +1.7) | making things up -3.4 points (-10.7 to +3.3)
+  asks over find: -14.6 points (-17.4 to -11.9) | making things up -6.9 points (-17.2 to +1.8)
+  asked to look on 1 of 820 answerable questions
