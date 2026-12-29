@@ -63,7 +63,7 @@ A passing result on these fixtures would be evidence about the stated synthetic 
 
 The [V2 protocol](v2/README.md) first qualifies a task-trained decision model against a fixed competence gate.
 
-The [V2 training audit](results/v2/README.md) found a zero-update adapter in the first attempt. A training-only replay traced it to nonfinite FP16 gradients and 478 skipped AdamW updates. A separate FP32 canary confirmed real updates. Full qualification requires its own optimizer and frozen-readout checks before scoring competence.
+The [V2 training audit](results/v2/README.md) found a zero-update adapter in the first attempt. A training-only replay traced it to nonfinite FP16 gradients and 478 skipped AdamW updates. A separate FP32 canary confirmed real updates. Full qualification included optimizer and frozen-readout checks before scoring competence.
 
 ## More of my work
 
