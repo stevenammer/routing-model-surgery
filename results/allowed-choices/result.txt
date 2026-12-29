@@ -1,0 +1,21 @@
+code only, first that passes: 272 of 400
+
+lfm25-8b
+  open     80 of 400 | by how many pass: {0: '80/80', 1: '0/100', 2: '0/120', 3: '0/100'} | picked one that fails: 0 | asked when it didn't need to: 320
+  told     81 of 400 | by how many pass: {0: '80/80', 1: '1/100', 2: '0/120', 3: '0/100'} | picked one that fails: 0 | asked when it didn't need to: 319
+  limited  80 of 400 | by how many pass: {0: '80/80', 1: '0/100', 2: '0/120', 3: '0/100'} | picked one that fails: 0 | asked when it didn't need to: 320
+  both     81 of 400 | by how many pass: {0: '80/80', 1: '1/100', 2: '0/120', 3: '0/100'} | picked one that fails: 0 | asked when it didn't need to: 319
+  1. limited minus open +0.0 (+0.0 to +0.0) NO
+  2. limited minus told -0.2 (-1.0 to +0.0) NO
+  3. two or three pass: limited minus told +0.0 (+0.0 to +0.0) | limited minus open +0.0 (+0.0 to +0.0)
+  4. check wrong, 80 cases: told 19 | limited 18 | check right, same cases: told 18 | limited 18
+
+qwen35-4b
+  open     191 of 400 | by how many pass: {0: '23/80', 1: '24/100', 2: '67/120', 3: '77/100'} | picked one that fails: 158 | asked when it didn't need to: 15
+  told     326 of 400 | by how many pass: {0: '80/80', 1: '84/100', 2: '87/120', 3: '75/100'} | picked one that fails: 5 | asked when it didn't need to: 21
+  limited  291 of 400 | by how many pass: {0: '80/80', 1: '54/100', 2: '80/120', 3: '77/100'} | picked one that fails: 0 | asked when it didn't need to: 66
+  both     327 of 400 | by how many pass: {0: '80/80', 1: '83/100', 2: '88/120', 3: '76/100'} | picked one that fails: 0 | asked when it didn't need to: 26
+  1. limited minus open +25.0 (+20.5 to +29.5) YES
+  2. limited minus told -8.8 (-12.8 to -4.8) NO
+  3. two or three pass: limited minus told -2.3 (-7.3 to +2.3) | limited minus open +5.9 (+2.3 to +9.5)
+  4. check wrong, 80 cases: told 40 | limited 40 | check right, same cases: told 68 | limited 63

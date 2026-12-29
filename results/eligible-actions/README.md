@@ -1,5 +1,7 @@
 # Check candidate eligibility before asking a local model to choose
 
+A [larger follow-up](../allowed-choices/README.md) found telling Qwen which choices passed beat blocking it from the rest.
+
 On eight invented scheduling and budget cases, Qwen3.5-4B picked four infeasible or unverified actions when it could select any option. Restricting it to options that passed a deterministic check eliminated those selections and produced the expected choice on every case.
 
 | Same inputs and model | Correct choice | Ineligible choices | Median |
