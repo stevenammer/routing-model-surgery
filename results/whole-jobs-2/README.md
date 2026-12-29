@@ -1,5 +1,7 @@
 # File access and thinking: a test of 102 jobs
 
+**Newer:** [the same jobs on two Google models](../whole-jobs-google/README.md). The smaller one guessed the wrong folder on 64 of 66 file jobs.
+
 Showing the real file path did as well as having code open the file when thinking was off. All 66 answers to jobs that named a file were word for word identical, because the final prompt ends up the same. Opening the file saved time, not answers. With thinking on, I can't tell whether opening the file improves answers.
 
 I asked whether a small AI worker does better when it sees the real file path, when code opens files for it, or when thinking is turned on. I tested LFM2.5 8B, a small language model, once per job per setup. A job handed up to a stronger reviewer counted as not right because the reviewer was switched off.

@@ -38,6 +38,8 @@ Can a targeted change inside a small language model improve the decision to answ
 
 **Whole jobs, second test:** on 102 new jobs, showing the real file path and letting the model think took it from 21 right to 82. Having code open the file as well got 86, too close to call. [Results](results/whole-jobs-2/README.md)
 
+**Same jobs, two Google models:** with the original instructions, the smaller one got 2 of 66 file jobs right, because it guessed the wrong folder. When code opened the file first, it got all 66. The bigger one went from 63 to 66, too close to call. [Results](results/whole-jobs-google/README.md)
+
 ## Results
 
 | Claim | Evidence |
