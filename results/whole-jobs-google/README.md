@@ -7,8 +7,8 @@
 | Gemini 3.5 Flash-Lite | 2 | 66 | 33 | 97 |
 | Gemini 3.8 Flash | 63 | 66 | 96 | 100 |
 
-- **Flash-Lite: yes, opening the file helped.** It won 64 jobs and lost none.
-- **Flash: can't tell.** It won 3 and lost none, which is too few to rule out luck.
+- **Flash-Lite: yes, opening the file helped.** It won 64 of the jobs that name a file and lost none.
+- **Flash: can't tell.** It won 3 of those and lost none, which is too few to rule out luck.
 
 **What went wrong:** each job gave its file's location starting with `~`, which is short for the home folder. That form works. But the instructions' example says `/full/path`. On 64 of the 66 file jobs, Flash-Lite swapped the `~` for a home folder it made up, mostly one named `user`. The file wasn't there, so the job was handed up to a reviewer. The reviewer was switched off, so those count as not right. Flash did this 3 times, and those are its 3 misses.
 
