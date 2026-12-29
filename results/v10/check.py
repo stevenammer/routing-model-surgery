@@ -48,7 +48,7 @@ assert 'should be about 0.5' in protocol
 require("it isn't exactly 0.5")
 require(f"{data['test'][0]} missing and {data['test'][1]} answerable test questions")
 # Names, citations, file names, and an approximate size are identifiers or context.
-for literal in ['V10', 'Qwen3.5 4B', '230 MB', 'recheck2.py', 'recheck.py', 'check.py', '2023', '2310.11877', '2509.22449', '2021', '2021.naacl-main.365', '../../v10/PROTOCOL.md', 'v10.json', 'recheck.py', 'recheck2.txt', 'check.py']:
+for literal in ['V10', 'Qwen3.5 4B', '230 MB', 'recheck2.py', 'recheck.py', 'check.py', '2023', '2310.11877', '2509.22449', '2021', '2021.naacl-main.365', '../../v10/PROTOCOL.md', '../../v10/kaggle_run.py', 'v10.json', 'recheck.py', 'recheck2.txt', 'check.py']:
     require(literal)
 extra = re.findall(r'(?<![A-Za-z])\d+(?:\.\d+)*', remaining)
 if extra:
