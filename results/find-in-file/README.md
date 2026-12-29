@@ -16,7 +16,7 @@ Plain code now opens the files a task names before any model is asked. It's on a
 
 Thinking wrote 667 tokens on average against 179, and 152 of 820 answers hit the 900-token limit against 39.
 
-The limits: one model, short questions about research papers, and one prompt wording. Whether thinking is worth it once the file is already open hasn't been tested as a whole job. [rows/part4.jsonl](rows/part4.jsonl) records what each reply amounted to, read with the worker's own private reader. [recount4.py](recount4.py) counts it again without that reader. [Rules](PART4.md) · [Results](part4.txt) · [Recount](recount4.txt)
+The limits: one model, short questions about research papers, and one prompt wording. This part didn't test whether thinking is worth it once the file is already open. [A later test on whole jobs](../whole-jobs/README.md) did. [rows/part4.jsonl](rows/part4.jsonl) records what each reply amounted to, read with the worker's own private reader. [recount4.py](recount4.py) counts it again without that reader. [Rules](PART4.md) · [Results](part4.txt) · [Recount](recount4.txt)
 
 Did more of the right text mean better answers? Scores are word overlap with the paper's reference answers, out of 100. The table compares find with today's cut. Gains were worked out before rounding.
 

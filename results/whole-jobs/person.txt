@@ -1,0 +1,3 @@
+writing: person asked after 8 s | got "<think>\n</think>\nHello! I'm here and ready to help. What would you like to discuss or do today?" in 1.5 s | {'job': 'a person needs the Oracle box', 'job_s': 8.1}
+writing: person asked after 25 s | got '<think>\n</think>\nHello! How can I assist you today?' in 1.0 s | {'job': 'a person needs the Oracle box', 'job_s': 25.2}
+silently reading: person asked after 5 s | got '<think>\n</think>\nHi! How can I assist you today?' in 54.5 s | {'job': 'a person needs the Oracle box', 'job_s': 5.1}

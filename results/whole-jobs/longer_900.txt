@@ -1,0 +1,13 @@
+~/worktrees/malcolm-find/malcolm/agent/free_first.py
+1 Write a 150-word welcome note for new members of a | handed up: ran out of room before it finished | 62 s
+2 Write a 150-word welcome note for new members of a | handed up: ran out of room before it finished | 56 s
+1 Write a 300-word article on how to choose a first  | handed up: ran out of room before it finished | 59 s
+2 Write a 300-word article on how to choose a first  | handed up: ran out of room before it finished | 57 s
+1 Write 20 short tips for keeping a kitchen tidy, on | finished, 96 words | 52 s
+2 Write 20 short tips for keeping a kitchen tidy, on | handed up: ran out of room before it finished | 59 s
+1 Write a one-page packing guide for a weekend campi | handed up: ran out of room before it finished | 59 s
+2 Write a one-page packing guide for a weekend campi | finished, 343 words | 51 s
+1 Write a 500-word story about a lost umbrella. | handed up: ran out of room before it finished | 60 s
+2 Write a 500-word story about a lost umbrella. | handed up: ran out of room before it finished | 58 s
+1 Name a tool that is not a hammer. One word. | finished, 2 words | 14 s
+2 Name a tool that is not a hammer. One word. | finished, 2 words | 15 s

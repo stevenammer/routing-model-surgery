@@ -34,6 +34,8 @@ Can a targeted change inside a small language model improve the decision to answ
 
 **Find in file:** matching words put more evidence in view, but a first-step test found the worker often didn't request the right file. [Results](results/find-in-file/README.md)
 
+**Whole jobs:** opening the file and letting the model think improved results in an overnight worker test. [Results](results/whole-jobs/README.md)
+
 ## Results
 
 | Claim | Evidence |

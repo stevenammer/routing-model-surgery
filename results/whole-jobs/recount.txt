@@ -1,0 +1,5 @@
+270 270 Counter({'done': 270}) errors 0
+Q1 (18, 55.6, 35.2, 75.9)
+Q2 (30, 31.1, 16.7, 46.7)
+writing (12, 36.1, 13.9, 61.1)
+opened, file jobs: {'today': Counter({0: 54}), 'opens': Counter({1: 54}), 'opens, thinks': Counter({1: 54})}

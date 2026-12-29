@@ -1,0 +1,23 @@
+short file jobs 9 jobs, 3 tries each
+  today          right 0 of 27 | handed up 6 | wrong 21 | middle job 5 s, slowest 16 s | cut off 0
+  opens          right 17 of 27 | handed up 0 | wrong 10 | middle job 7 s, slowest 10 s | cut off 0
+  opens, thinks  right 24 of 27 | handed up 0 | wrong 3 | middle job 27 s, slowest 41 s | cut off 0
+long file jobs 9 jobs, 3 tries each
+  today          right 0 of 27 | handed up 3 | wrong 24 | middle job 3 s, slowest 7 s | cut off 0
+  opens          right 13 of 27 | handed up 0 | wrong 14 | middle job 50 s, slowest 116 s | cut off 13
+  opens, thinks  right 21 of 27 | handed up 2 | wrong 4 | middle job 42 s, slowest 85 s | cut off 2
+all file jobs 18 jobs, 3 tries each
+  today          right 0 of 54 | handed up 9 | wrong 45 | middle job 5 s, slowest 16 s | cut off 0
+  opens          right 30 of 54 | handed up 0 | wrong 24 | middle job 8 s, slowest 116 s | cut off 13
+  opens, thinks  right 45 of 54 | handed up 2 | wrong 7 | middle job 32 s, slowest 85 s | cut off 2
+writing jobs 12 jobs, 3 tries each
+  today          right 22 of 36 | handed up 2 | wrong 12 | middle job 2 s, slowest 25 s | cut off 0
+  opens          right 22 of 36 | handed up 2 | wrong 12 | middle job 1 s, slowest 25 s | cut off 0
+  opens, thinks  right 35 of 36 | handed up 0 | wrong 1 | middle job 22 s, slowest 47 s | cut off 0
+everything 30 jobs, 3 tries each
+  today          right 22 of 90 | handed up 11 | wrong 57 | middle job 3 s, slowest 25 s | cut off 0
+  opens          right 52 of 90 | handed up 2 | wrong 36 | middle job 4 s, slowest 116 s | cut off 13
+  opens, thinks  right 80 of 90 | handed up 2 | wrong 8 | middle job 28 s, slowest 85 s | cut off 2
+
+1. Opening the file helps: +55.6 points (+35.2 to +74.1) YES
+2. Thinking helps on top: +31.1 points (+16.7 to +46.7) | writing jobs +36.1 points (+11.1 to +61.1) YES
