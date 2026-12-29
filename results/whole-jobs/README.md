@@ -16,13 +16,13 @@ Today's way got 0 of 54 file jobs right. It wasn't a broken test: the model neve
 
 With thinking on, 8 of 90 were wrong and 2 were handed up. The wrong answers included messages that left out Wren's name, the wrong roof company and one shelf sum. One of the 8 was marked wrong by our checker because of a special space character (\u202f) in "March 3". The score stays as locked.
 
-These were invented short jobs, one model and one server. The second model that normally checks answers was switched off. In real use, many wrong answers would've been caught and passed up at a cost. Nine file jobs appear in a short and a long version, so they aren't 18 unrelated jobs. Two jobs were used to try the script first. The change isn't live.
+These were invented short jobs, one model and one server. The second model that normally checks answers was switched off. In real use, many wrong answers would've been caught and passed up at a cost. Nine file jobs appear in a short and a long version, so they aren't 18 unrelated jobs. Two jobs were used to try the script first. I didn't test whether simply fixing the example path in the prompt would have given much of the same gain. A test with fresh jobs is being set up. The change isn't live.
 
 ## After the locked test
 
 These checks came later and weren't part of the rules.
 
-- **The finished version got 29 of 30 jobs right**, one try each, with none handed up. These are the same 30 jobs, so it shows the finished code works, not that it does as well on new jobs. [Results](confirm.txt)
+- **The finished version got 29 of 30 jobs right**, then 27 of 30 after a small fix to how the job hangs up. Each run tried the same 30 jobs once. In the first run, the wrong short draft left out Wren's name. In the second, both the short and long drafts left out Wren's name, and the long list job was handed up after running out of room. These aren't fresh jobs. [First run](confirm.txt) · [Second run](confirm_final.txt)
 - **Longer writing needed more room.** With the test's 900-token limit, 8 of 10 longer writing tries ran out while thinking. With 2,400, 4 of 10 did: both tries at a 300-word article and both at a 500-word story. A cut-off answer is thrown away and the job goes to a stronger model. [At 900](longer_900.txt) · [At 2,400](longer.txt)
 - **A person shouldn't have to wait for a thinking model.** The job now hangs up when someone needs the server. In three tries, they got an answer in 1.5 and 1.0 seconds while the model was writing, but in 54.5 seconds while it was silently reading a very long prompt. Hanging up doesn't stop the reading. [Results](person.txt)
 

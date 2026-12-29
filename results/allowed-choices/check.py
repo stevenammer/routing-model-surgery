@@ -1,5 +1,6 @@
 """Check published figures against the locked scorer and response files."""
 import ast
+from cases import make
 import json
 import re
 import subprocess
@@ -32,8 +33,6 @@ asks = [sum(x['a'] == 'Q' for x in lfm if x['way'] == way) for way in rows]
 page = (HERE / 'README.md').read_text()
 table = '| Options that pass | Open | Told | Blocked | Both |\n| --- | ---: | ---: | ---: | ---: |\n' + '\n'.join('| ' + str(k) + ' | ' + ' | '.join(rows[w][2][k] for w in rows) + ' |' for k in range(4))
 expected = [
-    f"Told got {rows['told'][0]} of {rows['told'][1]}, blocked got {rows['limited'][0]}, open got {rows['open'][0]}, and both got {rows['both'][0]}.",
-    f'Told beat blocked by {-limited_told[0]:.1f} points (range {-limited_told[2]:.1f} to {-limited_told[1]:.1f}).',
     f'blocking beat nothing by {limited_open[0]:.0f} points',
     f'{real[0]:+.1f} points ({real[1]:+.1f} to {real[2]:+.1f})',
     f"{rows['both'][3]} picks of a failing option, against {rows['told'][3]} for telling alone",
@@ -42,6 +41,21 @@ expected = [
     f"{min(asks)} to {max(asks)} of 400",
     table,
 ]
+cases = make()
+raw = [json.loads(line) for line in (HERE / 'choices-qwen35-4b.jsonl').read_text().splitlines()]
+answers = {(r['n'], r['way']): r['a'] for r in raw}
+assert len(answers) == len(raw)
+one = [c for c in cases if len(c['passes']) == 1]
+multi = [c for c in cases if len(c['passes']) >= 2]
+correct = lambda c, way: answers[c['n'], way] == c['right']
+missed = [c for c in one if not correct(c, 'limited')]
+assert len(one) == 100 and len(missed) == 46
+assert all(answers[c['n'], 'limited'] == 'Q' for c in missed)
+assert sum(correct(c, 'told') - correct(c, 'limited') for c in one) == 30
+assert rows['told'][0] - rows['limited'][0] == 35
+assert len(multi) == 220 and [sum(correct(c, w) for c in multi) for w in ('told', 'limited')] == [162, 157]
+assert [sum(1 if len(c['passes']) <= 1 else correct(c, w) for c in cases) for w in ('told', 'limited', 'both')] == [342, 337, 344]
+expected += ['30 of the 35', 'all 46', '162 to 157 of 220', '342 told, 337 blocked and 344 both, of 400']
 missing = [s for s in expected if s not in page]
 if missing:
     print('README disagrees with score.py or response files:', *missing, sep='\n', file=sys.stderr)

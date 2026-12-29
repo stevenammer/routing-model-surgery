@@ -30,7 +30,7 @@ Can a targeted change inside a small language model improve the decision to answ
 
 **V10:** reading inside Qwen didn't clearly beat its own refusal score against the preset target. [V10 results](results/v10/README.md)
 
-**Allowed choices:** telling Qwen3.5 4B which options passed beat blocking it from the rest, 326/400 to 291/400. [Follow-up results](results/allowed-choices/README.md)
+**Allowed choices:** telling Qwen3.5 4B which options passed beat silent blocking, 326/400 to 291/400, mostly on cases where code already knew the answer. [Follow-up results](results/allowed-choices/README.md)
 
 **Find in file:** matching words put more evidence in view, but a first-step test found the worker often didn't request the right file. [Results](results/find-in-file/README.md)
 

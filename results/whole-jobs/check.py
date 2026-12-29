@@ -64,6 +64,14 @@ def main():
     right = sum('| RIGHT |' in l for l in done)
     require(len(done) == 30 and not any('| handed up |' in l for l in done), 'Finished-version run changed')
     require(f'got {right} of {len(done)} jobs right' in later, 'Finished-version count')
+    final = [l for l in (HERE / 'confirm_final.txt').read_text().splitlines() if ' | ' in l]
+    require(len(final) == 30 and sum('| RIGHT |' in l for l in final) == 27, 'Final run count')
+    handed = [l for l in final if '| handed up |' in l]
+    require(len(handed) == 1 and handed[0].startswith('file-long-list |') and 'ran out of room' in handed[0], 'Final handoff')
+    for lines, ids in [(done, ['file-short-draft']), (final, ['file-short-draft', 'file-long-draft'])]:
+        wrong_later = [l for l in lines if '| wrong |' in l]
+        require([l.split(' | ')[0] for l in wrong_later] == ids and all('Wren' not in l for l in wrong_later), 'Later wrong drafts')
+    require('then 27 of 30' in later and '(confirm_final.txt)' in later, 'Final run missing from page')
     def ran_out(name):
         tries = [l for l in (HERE / name).read_text().splitlines() if ' | ' in l and 'Name a tool' not in l]
         return sum('ran out of room' in l for l in tries), len(tries), [l for l in tries if 'ran out of room' in l]
