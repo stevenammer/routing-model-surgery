@@ -21,6 +21,8 @@ The rule swap flipped 64 of 64 through block 14 and 0 from block 15 on. At each 
 
 A reviewer asked whether the model leans on an irrelevant flag. On 64 prompts where only the needed flag differs and 64 where only an irrelevant one differs, the model was right on all. The stored vector flipped 63 of 64 on each.
 
+“Fresh” means new names and new wording, not always a new puzzle. A later review found that, with names and wording removed, 34 of the 64 prompts share a layout with a training prompt. On the other 30, the decision edit still flipped 29 at block 14 and the letter edit flipped 23 at block 15. [Overlap count](overlap.txt)
+
 The limits: one 0.8B model with one trained adapter, invented prompts, 8 families, two choices, and one run on one graphics chip. Apart from the rule swap, the edits touch one token's running state. None of them touch the attention cache or recurrent state. The answer letter is the only readout, so there's no second, independent way to read the decision. Donors come from the same family as the recipient, except the stored vector. This says nothing about real routing being better. AI agents ran it and reviewed it.
 
 “Choose first, bind to a letter later” was already shown in ordinary transformers: [2407.15018](https://arxiv.org/abs/2407.15018), [2504.13151](https://arxiv.org/abs/2504.13151), and [2601.03914](https://arxiv.org/abs/2601.03914). What's added here is where it happens in one small model with mixed attention.

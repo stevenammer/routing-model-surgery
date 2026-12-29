@@ -55,6 +55,10 @@ for panel in ('main', 'irrelevant'):
     assert f'other prompts {panel} 64 right before 64 stored right way 63 wrong way 0' in recount
 require('On 64 prompts where only the needed flag differs and 64 where only an irrelevant one differs')
 require('flipped 63 of 64 on each')
+overlap = (here / 'overlap.txt').read_text()
+assert '34 if the order of the two required flags is ignored' in overlap and '64 test prompts' in overlap
+assert 'new layout, block 14: 30 prompts, decision edit 29, letter edit 0' in overlap and 'new layout, block 15: 30 prompts, decision edit 0, letter edit 23' in overlap
+require('34 of the 64 prompts share a layout with a training prompt. On the other 30, the decision edit still flipped 29 at block 14 and the letter edit flipped 23 at block 15')
 require('one 0.8B model with one trained adapter, invented prompts, 8 families')
 for identifier in ('2407.15018', '2504.13151', '2601.03914'):
     assert identifier in rules

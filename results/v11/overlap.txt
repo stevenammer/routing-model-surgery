@@ -1,0 +1,5 @@
+64 test prompts; 26 share a layout with a training prompt, 34 if the order of the two required flags is ignored
+shared layout, block 14: 34 prompts, decision edit 32, letter edit 0, stored vector 34
+shared layout, block 15: 34 prompts, decision edit 0, letter edit 30, stored vector 0
+new layout, block 14: 30 prompts, decision edit 29, letter edit 0, stored vector 29
+new layout, block 15: 30 prompts, decision edit 0, letter edit 23, stored vector 0
