@@ -1,10 +1,10 @@
 # Whole overnight jobs
 
-**Yes to both, by the rules we wrote first.** When LFM2.5 8B does an overnight job that names a file, plain code should open it, and the model should think first.
+**December 29, 2026:** Both preset checks passed on 30 invented jobs and one server. But the gain is over a prompt with a bad example path in it.
 
-We ran 30 invented jobs, 3 tries each, in 3 ways: today's way asks the model to request the file; opens has code open it first; opens, thinks adds thinking. That's 270 runs through the real worker loop on the small server it really uses.
+I ran LFM2.5 8B on each job 3 times in 3 ways: today asks for the file; opens uses code to open it; opens, thinks adds thinking. That's 270 worker runs.
 
-Opening the file improved file jobs by 55.6 points (35.2 to 74.1). Thinking on top improved all jobs by 31.1 points (16.7 to 46.7), and writing jobs by 36.1 points (11.1 to 61.1). Our guesses were 50 points or more and about 15 points, respectively. The ranges resample jobs.
+Opening improved file jobs by 55.6 points (35.2 to 74.1). Thinking on top improved all jobs by 31.1 points (16.7 to 46.7), and writing jobs by 36.1 points (11.1 to 61.1). My guesses were 50 or more, and about 15. Ranges resample jobs.
 
 | Way | File jobs right | Writing jobs right | Everything right | Middle job seconds, everything |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,20 +12,28 @@ Opening the file improved file jobs by 55.6 points (35.2 to 74.1). Thinking on t
 | Opens | 30 of 54 | 22 of 36 | 52 of 90 | 4 |
 | Opens, thinks | 45 of 54 | 35 of 36 | 80 of 90 | 28 |
 
-Today's way got 0 of 54 file jobs right. It wasn't a broken test: the model never sent a usable request for the file. In 43 of 54 first replies it copied the example path "/full/path" from the prompt.
+Of today's 54 first replies to file jobs, 9 asked for the placeholder path first and were refused, 34 gave a result first and put the request after it, and 11 never asked. None opened a file.
 
-With thinking on, 8 of 90 were wrong and 2 were handed up. The wrong answers included messages that left out Wren's name, the wrong roof company and one shelf sum. One of the 8 was marked wrong by our checker because of a special space character (\u202f) in "March 3". The score stays as locked.
+Instinct's outside audit kept each short and long version together when resampling. Its ranges widened to 29.6 to 81.5 points for opening and 15.5 to 48.7 for thinking. Neither verdict changed.
 
-These were invented short jobs, one model and one server. The second model that normally checks answers was switched off. In real use, many wrong answers would've been caught and passed up at a cost. Nine file jobs appear in a short and a long version, so they aren't 18 unrelated jobs. Two jobs were used to try the script first. I didn't test whether simply fixing the example path in the prompt would have given much of the same gain. A test with fresh jobs is being set up. The change isn't live.
+The marker had faults. It could pass a price answer that only listed both quotes: 2 answers in opens got credit that way. It refused one good draft over a special space in "March 3". It also marked drafts wrong for leaving out Wren's name, though the job didn't say to use it. Scores stay as locked. With thinking, 8 of 90 were marked wrong and 2 were handed up.
+
+The usual reviewer was off. I didn't measure how often it'd catch wrong answers. Nine file jobs have short and long versions. Two jobs were used to try the script first. The change isn't live.
+
+## The cheap fix I should've tried first
+
+In [practice](practice.jsonl), the prompt used the real path, dropping that line after reading. The model opened the file itself. Real path got 22 of 36 right; real path with thinking got 32 of 36. Showing a different made-up path as the example got 18 of 36. Answers that named the wrong roof company count as wrong here.
+
+This was practice on old jobs, with two tries each. Picked after seeing results, it isn't a finding. A locked test on fresh jobs is next.
 
 ## After the locked test
 
-These checks came later and weren't part of the rules.
+These checks came later.
 
-- **The finished version got 29 of 30 jobs right**, then 27 of 30 after a small fix to how the job hangs up. Each run tried the same 30 jobs once. In the first run, the wrong short draft left out Wren's name. In the second, both the short and long drafts left out Wren's name, and the long list job was handed up after running out of room. These aren't fresh jobs. [First run](confirm.txt) · [Second run](confirm_final.txt)
-- **Longer writing needed more room.** With the test's 900-token limit, 8 of 10 longer writing tries ran out while thinking. With 2,400, 4 of 10 did: both tries at a 300-word article and both at a 500-word story. A cut-off answer is thrown away and the job goes to a stronger model. [At 900](longer_900.txt) · [At 2,400](longer.txt)
-- **A person shouldn't have to wait for a thinking model.** The job now hangs up when someone needs the server. In three tries, they got an answer in 1.5 and 1.0 seconds while the model was writing, but in 54.5 seconds while it was silently reading a very long prompt. Hanging up doesn't stop the reading. [Results](person.txt)
+- The finished version got 29 of 30 jobs right, then 27 of 30 after a hang-up fix. Each used the old jobs once. The marker rejected nameless drafts; the second run handed up the long list. [First run](confirm.txt) · [Second run](confirm_final.txt)
+- With a 900-token limit, 8 of 10 longer writing tries ran out while thinking. With 2,400, 4 of 10 did: both tries at a 300-word article and a 500-word story. Cut-off answers go up. [At 900](longer_900.txt) · [At 2,400](longer.txt)
+- The job hangs up when someone needs the server. In three tries, answers arrived in 1.5 and 1.0 seconds while it wrote, but in 54.5 seconds while it read a very long prompt. Hanging up doesn't stop reading. [Results](person.txt)
 
-In rows.jsonl and the two longer-writing files, the start of our home folder path was replaced with "~". Nothing else changed.
+I replaced my home folder prefix with "~" in rows.jsonl and the longer-writing files. Nothing else changed.
 
 AI agents ran the test. [Rules](RULES.md) · [Jobs](jobs.py) · [Run](run.py) · [Score](score.py) · [Results](result.txt) · [Recount](recount.py) · [Recount results](recount.txt) · [Rows](rows.jsonl) · [Locked hashes](LOCKED.sha256) · [Check this page](check.py)

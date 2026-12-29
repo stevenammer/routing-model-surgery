@@ -40,24 +40,40 @@ def main():
         contains(f'| {label} | {fraction(files)} | {fraction(writing)} | {fraction(group)} | {median(r["s"] for r in group):.0f} |')
     today = [r for r in rows if r['way'] == 'today' and r['id'].startswith('file-')]
     require(all(r['opened'] == 0 for r in today), 'Today opened a file')
-    copied = sum('/full/path' in r['calls'][0].get('raw', '') for r in today)
-    contains(f'In {copied} of {len(today)} first replies')
+    first = [r['calls'][0]['raw'] for r in today]
+    refused_first = [r for r in today if r['calls'][0]['raw'].find('ACT:') >= 0 and
+                     (r['calls'][0]['raw'].find('RESULT:') < 0 or r['calls'][0]['raw'].find('ACT:') < r['calls'][0]['raw'].find('RESULT:'))]
+    result_first = [raw for raw in first if raw.find('RESULT:') >= 0 and raw.find('ACT:') > raw.find('RESULT:')]
+    never = [raw for raw in first if 'ACT:' not in raw]
+    require(all(r['refused'] and '/full/path' in r['calls'][0]['raw'] for r in refused_first), 'First requests were not refused placeholder paths')
+    contains(f"{len(refused_first)} asked for the placeholder path first and were refused, {len(result_first)} gave a result first and put the request after it, and {len(never)} never asked")
+    require(len(refused_first) + len(result_first) + len(never) == len(today), 'Unclassified first replies')
     thinking = [r for r in rows if r['way'] == 'opens, thinks']
     wrong = [r for r in thinking if not r['right'] and not r['up']]
     up = [r for r in thinking if r['up']]
-    contains(f'{len(wrong)} of {len(thinking)} were wrong and {len(up)} were handed up')
-    require(collections.Counter(r['id'].split('-')[-1] for r in wrong) == {'draft': 5, 'price': 2, 'math': 1}, 'Wrong answer categories changed')
+    contains(f'{len(wrong)} of {len(thinking)} were marked wrong and {len(up)} were handed up')
     special = [r for r in wrong if r['id'].endswith('draft') and 'Wren' in r['answer'] and 'March\u202f3' in r['answer']]
     require(len(special) == 1, 'Special-space case changed')
-    contains('One of the 8 was marked wrong')
+    quote_only = [r for r in rows if r['way'] == 'opens' and r['id'].endswith('price') and r['right'] and
+                  'Alder Co. asked 410 dollars. Birch Co. asked 365 dollars.' in r['answer'] and len(r['answer']) < 700]
+    contains(f'{len(quote_only)} answers in opens got credit that way')
+    require("has(\"Wren\", \"6\"" in (HERE / 'jobs.py').read_text(), 'Draft marker changed')
     contains('55.6 points (35.2 to 74.1)')
     contains('31.1 points (16.7 to 46.7)')
     contains('36.1 points (11.1 to 61.1)')
-    contains('It wasn\'t a broken test')
+    # These intervals are attributed to the external audit. Its resampling code
+    # isn't in this repository, so their numeric values cannot be reproduced here.
+    contains('29.6 to 81.5 points for opening and 15.5 to 48.7 for thinking')
+    practice = [json.loads(line) for line in (HERE / 'practice.jsonl').read_text().splitlines()]
+    counts = {}
+    for way in ('real path', 'real path, thinks', 'other example'):
+        group = [r for r in practice if r['way'] == way]
+        require(len(group) == 36 and len({(r['id'], r['rep']) for r in group}) == 36 and
+                {r['rep'] for r in group} == {1, 2}, 'Practice rows: ' + way)
+        counts[way] = sum(r['right'] and 'Alder Co. gave the lower' not in r['answer'] for r in group)
+    contains(f"Real path got {counts['real path']} of 36 right; real path with thinking got {counts['real path, thinks']} of 36")
+    contains(f"got {counts['other example']} of 36")
     main_part, later = page.split('## After the locked test')
-    numbers = collections.Counter(re.findall(r'\d+(?:\.\d+)?', main_part))
-    expected = collections.Counter({'2.5': 1, '8': 3, '30': 2, '3': 4, '270': 1, '55.6': 1, '35.2': 1, '74.1': 1, '31.1': 1, '16.7': 1, '46.7': 1, '36.1': 1, '11.1': 1, '61.1': 1, '50': 1, '15': 1, '0': 2, '54': 5, '22': 3, '36': 3, '90': 4, '52': 1, '4': 1, '45': 1, '35': 1, '80': 1, '28': 1, '43': 1, '2': 1, '202': 1, '18': 1})
-    require(numbers == expected, f'Page numbers changed: {numbers - expected}; missing: {expected - numbers}')
 
     # The later checks, counted from their own output.
     done = [l for l in (HERE / 'confirm.txt').read_text().splitlines() if ' | ' in l]
