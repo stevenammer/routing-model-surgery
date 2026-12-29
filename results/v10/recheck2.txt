@@ -1,0 +1,7 @@
+sklearn 1.10.0 | AUROC own 0.8929 inside 0.9112
+good refused  5.0%: own catches 58.8%, inside 58.2%, difference -0.7 points (-9.6 to +9.7)
+good refused 10.0%: own catches 73.2%, inside 73.2%, difference +0.0 points (-7.1 to +10.7)
+good refused 12.8%: own catches 76.5%, inside 82.4%, difference +5.9 points (-3.8 to +12.3)
+good refused 15.0%: own catches 81.7%, inside 84.3%, difference +2.6 points (-3.4 to +11.1)
+good refused 20.0%: own catches 84.3%, inside 88.9%, difference +4.6 points (-2.0 to +9.1)
+gain 0.0183, range 0.0017 to 0.0367, share of resamples at 0.03 or more: 0.10

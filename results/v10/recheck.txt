@@ -1,0 +1,2 @@
+own word AUROC 0.8929 | word match 0.6647
+with no cutoff at all (it just answers): missing refused 0.771, good refused 0.128

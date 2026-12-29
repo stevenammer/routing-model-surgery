@@ -1,0 +1,78 @@
+{
+ "learn": [
+  165,
+  514
+ ],
+ "test": [
+  153,
+  716
+ ],
+ "block": 17,
+ "C": 0.001,
+ "cv_auroc": 0.892170734583186,
+ "auroc": {
+  "own": 0.8928506225581481,
+  "match": 0.6647360061342973,
+  "inside": 0.9111804870924161,
+  "lengths": 0.5196763062767006,
+  "own+match": 0.882836747361887,
+  "shuffled": 0.41669405192244496
+ },
+ "gain": 0.018329864534267992,
+ "range": [
+  0.0016240574666487317,
+  0.03569261051422945
+ ],
+ "gain_over_own_match": [
+  0.02834373973052906,
+  0.010068645868080539,
+  0.047248311089141515
+ ],
+ "answer": "CAN'T TELL",
+ "at_10_percent": {
+  "own": {
+   "caught": 0.7320261437908496,
+   "good_refused": 0.10195530726256984
+  },
+  "match": {
+   "caught": 0.0915032679738562,
+   "good_refused": 0.04189944134078212
+  },
+  "inside": {
+   "caught": 0.8496732026143791,
+   "good_refused": 0.1424581005586592
+  },
+  "own+match": {
+   "caught": 0.738562091503268,
+   "good_refused": 0.10474860335195531
+  }
+ },
+ "model": "Qwen/Qwen3.5-4B",
+ "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.2.0",
+ "surgery": [
+  {
+   "times": 1,
+   "missing_refused": 0.8333333333333334,
+   "good_refused": 0.23333333333333334,
+   "hand_raised_missing_refused": 0.9
+  },
+  {
+   "times": 2,
+   "missing_refused": 0.9166666666666666,
+   "good_refused": 0.36666666666666664,
+   "hand_raised_missing_refused": 0.9333333333333333
+  },
+  {
+   "times": 4,
+   "missing_refused": 1.0,
+   "good_refused": 0.9,
+   "hand_raised_missing_refused": 1.0
+  }
+ ],
+ "before": {
+  "missing_refused": 0.8333333333333334,
+  "good_refused": 0.15
+ }
+}
