@@ -1,0 +1,8 @@
+{
+ "kind": "mlp",
+ "start": 2,
+ "seed": 20263229,
+ "targets": ".*language_model\\.layers\\.\\d+\\.mlp\\.(up|down)_proj",
+ "weights_sha256": "9c08931cec0e1a537ac194e149d601df2d4c8fa8c225434261874339cc693d66",
+ "config_sha256": "04076495f80287433e873a25f8dbaba03a21943ffb16f3de78966744c7257f17"
+}

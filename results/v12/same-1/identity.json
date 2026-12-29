@@ -1,0 +1,11 @@
+{
+ "kind": "same",
+ "start": 1,
+ "seed": 20262229,
+ "targets": [
+  "q_proj",
+  "v_proj"
+ ],
+ "weights_sha256": "0ff747651e1a9f69dd78815006ac868b58c6d0596351e913b41a22f20cdab663",
+ "config_sha256": "94c3b0b8cfd41a82b7fa6d5f2aba9ea3b81df5c2cdb8e7089f3d32ad94e3e4bf"
+}

@@ -1,0 +1,3 @@
+thinking blocked | answers 820 score 13.4 hit the limit 39 tokens 179 | first steps 300 {'answered without the file': 165, 'copied the example path': 56, 'right file': 79}
+thinking allowed | answers 820 score 25.1 hit the limit 152 tokens 667 | first steps 300 {'answered without the file': 104, 'asked for something else': 11, 'copied the example path': 29, 'nothing usable': 140, 'right file': 16}
+thinking minus blocked +11.7 (+9.7 to +13.8), 270 papers

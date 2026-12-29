@@ -1,0 +1,109 @@
+30 of 64 prompts have a layout that isn't in training
+
+same-1: right before editing 64 of 64, biggest no-op change 0.000035
+  block: decision edit, letter edit, same-decision control, random control, stored vector right way, wrong way, rule swap | on new layouts: decision, letter
+  11: 0 0 0 0 0 0 64 | 0 0
+  12: 32 0 0 0 4 0 64 | 17 0
+  13: 63 0 0 0 59 0 64 | 30 0
+  14: 61 0 0 0 63 0 64 | 30 0
+  15: 0 48 0 0 0 0 0 | 0 21
+  16: 0 63 0 0 0 0 0 | 0 29
+  17: 0 63 0 0 0 0 0 | 0 29
+  18: 0 63 0 0 0 0 0 | 0 29
+  19: 0 64 0 0 0 0 0 | 0 30
+  20: 0 64 0 0 0 0 0 | 0 30
+  21: 0 64 0 0 0 0 0 | 0 30
+  22: 0 64 0 0 0 0 0 | 0 30
+  23: 0 64 0 0 0 0 0 | 0 30
+  last block where the decision edit flips any: 14 | first where the letter edit flips any: 15 | worst same-decision control: 0 | worst random: 0
+  skill check after training: 768 of 768 in 12 groups, worst group 64 of 64
+
+same-2: right before editing 64 of 64, biggest no-op change 0.000040
+  block: decision edit, letter edit, same-decision control, random control, stored vector right way, wrong way, rule swap | on new layouts: decision, letter
+  11: 0 0 0 0 0 0 64 | 0 0
+  12: 33 0 0 0 32 0 64 | 13 0
+  13: 64 0 0 0 64 0 64 | 30 0
+  14: 64 0 0 0 64 0 64 | 30 0
+  15: 0 61 0 0 0 0 0 | 0 27
+  16: 0 64 0 0 0 0 0 | 0 30
+  17: 0 64 0 0 0 0 0 | 0 30
+  18: 0 64 0 0 0 0 0 | 0 30
+  19: 0 64 0 0 0 0 0 | 0 30
+  20: 0 64 0 0 0 0 0 | 0 30
+  21: 0 64 0 0 0 0 0 | 0 30
+  22: 0 64 1 0 0 0 0 | 0 30
+  23: 0 64 0 0 0 0 0 | 0 30
+  last block where the decision edit flips any: 14 | first where the letter edit flips any: 15 | worst same-decision control: 1 | worst random: 0
+  skill check after training: 768 of 768 in 12 groups, worst group 64 of 64
+
+mlp-1: right before editing 64 of 64, biggest no-op change 0.000060
+  block: decision edit, letter edit, same-decision control, random control, stored vector right way, wrong way, rule swap | on new layouts: decision, letter
+  11: 0 0 0 0 0 0 64 | 0 0
+  12: 33 0 0 0 32 0 64 | 13 0
+  13: 59 0 0 0 62 0 64 | 29 0
+  14: 64 0 0 0 64 0 64 | 30 0
+  15: 0 56 3 0 0 0 1 | 0 26
+  16: 0 60 5 0 0 0 1 | 0 27
+  17: 0 60 4 0 0 0 1 | 0 27
+  18: 0 60 4 0 0 0 1 | 0 27
+  19: 0 64 0 0 0 0 0 | 0 30
+  20: 0 64 0 0 0 0 0 | 0 30
+  21: 0 64 0 0 0 0 0 | 0 30
+  22: 0 64 0 0 0 0 0 | 0 30
+  23: 0 64 0 0 0 0 0 | 0 30
+  last block where the decision edit flips any: 14 | first where the letter edit flips any: 15 | worst same-decision control: 5 | worst random: 0
+  skill check after training: 768 of 768 in 12 groups, worst group 64 of 64
+
+mlp-2: right before editing 64 of 64, biggest no-op change 0.000027
+  block: decision edit, letter edit, same-decision control, random control, stored vector right way, wrong way, rule swap | on new layouts: decision, letter
+  11: 0 0 0 0 0 0 64 | 0 0
+  12: 33 0 0 0 36 0 64 | 13 0
+  13: 64 0 0 0 64 0 64 | 30 0
+  14: 64 0 0 0 64 0 64 | 30 0
+  15: 0 62 8 0 0 0 0 | 0 29
+  16: 0 64 7 0 0 0 0 | 0 30
+  17: 0 64 6 0 0 0 0 | 0 30
+  18: 0 64 7 0 0 0 0 | 0 30
+  19: 0 64 0 0 0 0 0 | 0 30
+  20: 0 64 0 0 0 0 0 | 0 30
+  21: 0 64 0 0 0 0 0 | 0 30
+  22: 0 64 0 0 0 0 0 | 0 30
+  23: 0 64 0 0 0 0 0 | 0 30
+  last block where the decision edit flips any: 14 | first where the letter edit flips any: 15 | worst same-decision control: 8 | worst random: 0
+  skill check after training: 768 of 768 in 12 groups, worst group 64 of 64
+
+early-1: right before editing 64 of 64, biggest no-op change 0.000034
+  block: decision edit, letter edit, same-decision control, random control, stored vector right way, wrong way, rule swap | on new layouts: decision, letter
+  11: 1 0 0 0 1 0 64 | 1 0
+  12: 2 0 0 0 2 0 64 | 0 0
+  13: 40 0 0 0 43 0 64 | 21 0
+  14: 44 0 0 0 42 0 64 | 23 0
+  15: 0 17 0 0 0 0 0 | 0 6
+  16: 0 26 0 0 0 0 0 | 0 9
+  17: 0 26 0 0 0 0 0 | 0 8
+  18: 0 26 0 0 0 0 0 | 0 8
+  19: 0 62 0 0 0 0 0 | 0 29
+  20: 0 61 0 0 0 0 0 | 0 29
+  21: 0 61 0 0 0 0 0 | 0 29
+  22: 0 64 0 0 0 0 0 | 0 30
+  23: 0 64 0 0 0 0 0 | 0 30
+  last block where the decision edit flips any: 14 | first where the letter edit flips any: 15 | worst same-decision control: 0 | worst random: 0
+  skill check after training: 768 of 768 in 12 groups, worst group 64 of 64
+
+early-2: right before editing 64 of 64, biggest no-op change 0.000024
+  block: decision edit, letter edit, same-decision control, random control, stored vector right way, wrong way, rule swap | on new layouts: decision, letter
+  11: 0 0 0 0 0 0 64 | 0 0
+  12: 16 0 0 0 4 0 64 | 7 0
+  13: 63 0 0 0 64 0 64 | 30 0
+  14: 64 0 0 0 64 0 64 | 30 0
+  15: 0 60 1 0 0 0 0 | 0 28
+  16: 0 64 0 0 0 0 0 | 0 30
+  17: 0 64 0 0 0 0 0 | 0 30
+  18: 0 64 0 0 0 0 0 | 0 30
+  19: 0 64 0 0 0 0 0 | 0 30
+  20: 0 64 0 0 0 0 0 | 0 30
+  21: 0 64 0 0 0 0 0 | 0 30
+  22: 0 64 0 0 0 0 0 | 0 30
+  23: 0 64 0 0 0 0 0 | 0 30
+  last block where the decision edit flips any: 14 | first where the letter edit flips any: 15 | worst same-decision control: 1 | worst random: 0
+  skill check after training: 768 of 768 in 12 groups, worst group 64 of 64
