@@ -37,7 +37,7 @@ expected = [
     f'blocking beat nothing by {limited_open[0]:.0f} points',
     f'{real[0]:+.1f} points ({real[1]:+.1f} to {real[2]:+.1f})',
     f"{rows['both'][3]} picks of a failing option, against {rows['told'][3]} for telling alone",
-    f'{bad[1]} cases, {bad[2]} right each way, down from {bad[4]} told and {bad[5]} blocked',
+    f'{bad[1]} cases, each way got {bad[2]} right, down from {bad[4]} told and {bad[5]} blocked',
     f'gets {code[1]} of {code[2]}',
     f"{min(asks)} to {max(asks)} of 400",
     table,
