@@ -28,6 +28,8 @@ Can a targeted change inside a small language model improve the decision to answ
 
 **V12:** V11 repeated on new starts, but the locked rules couldn't settle whether the handover stays at the same block when training moves. [V12 results](results/v12/README.md)
 
+**V13:** in ten of twelve new copies the answer letter first becomes editable at block 15. Two started later, and the locked rules call that can't tell. [V13 results](results/v13/README.md)
+
 **V10:** reading inside Qwen didn't clearly beat its own refusal score against the preset target. [V10 results](results/v10/README.md)
 
 **Allowed choices:** telling Qwen3.5 4B which options passed beat silent blocking, 326/400 to 291/400, mostly on cases where code already knew the answer. [Follow-up results](results/allowed-choices/README.md)
