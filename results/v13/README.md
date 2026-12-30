@@ -11,7 +11,7 @@ A yes needed no usable copy to start anywhere else. A no needed two that did, ea
 
 **Where it takes over is later.** The table's onset is the first block with at least 12 flips of 64. My rules also said to report the first with at least 48, and the first version of this page left that out. By that bar only 6 of 12 copies are at block 15. Two are at 16, two at 19 and two at 22. (Instinct, the AI that recounts these, caught it.)
 
-**In plain words:** the first effect is usually at block 15, not always, and full control is there only half the time. In some copies the letter builds up slowly instead of arriving at once, and "the first block where it works" then depends on the prompts and on where you set the bar.
+**In plain words:** the first effect is usually at block 15, not always. It takes over there (48 of 64) only half the time. In some copies the letter builds up slowly instead of arriving at once, and "the first block where it works" then depends on the prompts and on where you set the bar.
 
 | Copy | Set | Letter flips at 14 / 15 / 16 / 17 / 18 / 19 / 22 | Decision flips at 12 / 13 / 14 / 15 | Letter onset |
 | --- | --- | --- | --- | ---: |
