@@ -16,3 +16,7 @@ block by block, middle gap between the letters (below 0 is right):
   21 {'untouched': -10.2, 'remove': -3.6, 'add': 8.9}
   22 {'untouched': -16.3, 'remove': -10.9, 'add': 4.8}
   23 {'untouched': -14.2, 'remove': -8.1, 'add': 4.1}
+firmness left, local: 0.33
+firmness left, escalate: 0.72
+add, flipped by size: {0.5: 0, 0.75: 44, 1.0: 59, 1.25: 62, 3.0: 47}
+change on 40 unrelated prompts at size 1: {'add': 0.477, 'remove': 0.018, 'random': 0.002}

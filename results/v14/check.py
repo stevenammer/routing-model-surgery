@@ -15,3 +15,8 @@ assert C["untouched"]["right"] >= 58 and C["add, wrong way"]["flipped"] >= 48 an
 print("verdict:", "needed" if x["effect"] <= .25 else "not needed" if x["effect"] >= .875 and x["firmness"] >= .5 else "weakened, still right" if x["effect"] >= .875 else "can't tell")
 print("block by block, middle gap between the letters (below 0 is right):")
 for b in range(15, 24): print(" ", b, {n: round(median(r["lens"][str(b)] for r in arm(e, a)), 1) for n, e, a in (("untouched", "noop", 0.0), ("remove", "remove", 1.0), ("add", "add", 1.0))})
+for name, cs in (("local", (0, 2)), ("escalate", (1, 3))):
+    f = lambda X: median(abs(r["margin"]) for r in X if r["cond"] in cs)
+    print(f"firmness left, {name}:", round(f(arm("remove")) / f(arm("noop", 0.0)), 2))
+print("add, flipped by size:", {a: sum(r["margin"] > 0.4 for r in arm("add", a)) for a in (0.5, 0.75, 1.0, 1.25, 3.0)})
+print("change on 40 unrelated prompts at size 1:", {e: round(o["side"][e]["1.0"], 3) for e in ("add", "remove", "random")})

@@ -31,9 +31,9 @@ Of 14 versions, four came out yes, five no, two can't tell, and three split. Eac
 | [V11](results/v11/README.md) | Is the last word position where the decision turns into a letter? | Block 14: decision edit 61 of 64, letter edit 0. Block 15: decision 0, letter 53. Controls 0 | yes |
 | [V12](results/v12/README.md) | Does V11 repeat, and does the spot move if training moves? | It repeated on new starts. Too few usable copies to settle the rest | repeat yes, the rest can't tell |
 | [V13](results/v13/README.md) | Does the letter always start at block 15? | 10 of 12 new copies. Controls flipped nothing | can't tell |
-| [V14](results/v14/README.md) | Does the model need the direction that flips it? | Taken out: 63 of 64 still right, with 57% of the firmness. Added: 59 of 64 flipped. Random change: 64 right | no |
+| [V14](results/v14/README.md) | Does the model need the direction that flips it? | Taken out: 63 of 64 still right, with 57% of the firmness (33% on "local" answers). Added: 59 of 64 flipped. Random change: 64 right | no |
 
-**What V9 to V13 don't show.** They show where the answer can be changed by an edit. They don't show that the model needs that direction, and V14 found it doesn't. Recent work found edits that pass this kind of test for the wrong reason ([parasite features](https://arxiv.org/abs/2611.26711)), and that the best direction for reading a fact often isn't the best one for changing it ([reading and pushing](https://arxiv.org/abs/2611.19499)). V14 took the direction out instead of adding to it.
+**What V9 to V13 don't show.** They show where the answer can be changed by an edit. They don't show that the model needs that direction. V14 found the block 14 one isn't needed for the right answer. It didn't test the ones at block 15. Recent work found edits that pass this kind of test for the wrong reason ([parasite features](https://arxiv.org/abs/2611.26711)), and that the best direction for reading a fact often isn't the best one for changing it ([reading and pushing](https://arxiv.org/abs/2611.19499)). V14 took the direction out instead of adding to it.
 
 ## Other tests here
 
