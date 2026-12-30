@@ -12,25 +12,29 @@ Can a targeted change inside a small language model improve the decision to answ
 - **One edit doesn't move it.** Swapping the single internal vector the rules picked in advance flipped 0 of 512 decisions, and 0 of 16 test families beat the controls.
 - **V3 tested other positions in the same block.** The final-token transplant flipped 96/96 decisions and met the locked gate. The crossed-donor result was letter-leaning. [V3 results and Lean certificate](results/v3/README.md)
 
-**V4 on Kaggle:** changing one vector before the answer mapping flipped 0/128 routes at each tested block. The final-token letter control flipped 125/128. [V4 results, Lean certificate and Colab notebook](results/v4/README.md)
+## Every version, one row each
 
-**V5:** an aligned intent change transferred without the donor’s appointment in 347/360 synthetic scheduling tests. Qwen's early fact edits moved the route, and the primary post-fact test missed its gate. [V5 results and Lean checks](results/v5/README.md)
+Of 13 versions, four came out yes, four no, two can't tell, and three split. Each number sits beside its control, meaning the same kind of edit where nothing should happen.
 
-**V6:** translating a decision between two different sentence encoders didn't beat the recipient's own intent edit. [V6 results](results/v6/README.md)
+| | Question | Main number, and its control | Verdict |
+|---|---|---|---|
+| [V1](results/v1/README.md) | Does copying one internal vector flip the choice? | 0 of 128 flipped | no |
+| [V2](results/v2/README.md) | Can training teach the choice, and does one vector then flip it? | Trained: 768 of 768 right. Copied vector: 0 of 512 flipped | training yes, vector no |
+| [V3](results/v3/README.md) | At block 17, which word position flips it? | The last one: 96 of 96. It was the answer letter, not the decision: decision-only edits flipped 0 of 96 | yes |
+| [V4](results/v4/README.md) | Does one swap work before the model sees which letter means what? | 0 of 128 at each block. Answer-letter control: 125 of 128 | no |
+| [V5](results/v5/README.md) | Can a decision move between two situations? | Scheduling: 347 of 360. In Qwen: 0 of 64, and changing the real input flipped 64 of 64 | scheduling yes, Qwen no |
+| [V6](results/v6/README.md) | Can a decision be translated between two sentence models? | 35 and 12 of 117. The model's own edit: 117 of 117 both ways | no |
+| [V7](results/v7/README.md) | Can the caller's intent be reused when only the calendar changes? | 30 against 32 of 48, and 34 against 33. Half the model calls | no, missed the quality limit |
+| [V8](results/v8/README.md) | Does checking for changes stop the wrong prepared audio? | 72 of 72 right. Always playing it: 16 of 72 | yes |
+| [V9](results/v9/README.md) | Where does the decision travel? | A wide edit after the flags at block 14: 64 of 64. Random edit: 0 | yes for the wide spot |
+| [V10](results/v10/README.md) | Does reading inside beat the model's own refusal score? | 0.911 against 0.893. It needed a gain of 0.03 | can't tell |
+| [V11](results/v11/README.md) | Is the last word position where the decision turns into a letter? | Block 14: decision edit 61 of 64, letter edit 0. Block 15: decision 0, letter 53. Controls 0 | yes |
+| [V12](results/v12/README.md) | Does V11 repeat, and does the spot move if training moves? | It repeated on new starts. Too few usable copies to settle the rest | repeat yes, the rest can't tell |
+| [V13](results/v13/README.md) | Does the letter always start at block 15? | 10 of 12 new copies. Controls flipped nothing | can't tell |
 
-**V7:** on the N100, reusing the caller's intent cut repeat model work when only the calendar changed, but neither small local model cleared the quality gate. [V7 results](results/v7/README.md)
+**What V9 to V13 don't show.** They show where the answer can be changed by an edit. They don't show that the model itself uses that direction. Recent work found edits that pass this kind of test for the wrong reason ([parasite features](https://arxiv.org/abs/2611.26711)), and that the best direction for reading a fact often isn't the best one for changing it ([reading and pushing](https://arxiv.org/abs/2611.19499)). The next test removes the direction instead of adding to it.
 
-**V8:** checking for calendar and conversation changes before playing prepared audio got 72/72 expected publications or suppressions in a synthetic replay. Playing the old clip unconditionally got 16/72. [V8 results](results/v8/README.md)
-
-**V9:** the map suggests the route moves from flag words to the final token before becoming an answer letter. A wider span passed the confirmation gate on new families. [V9 results](results/v9/README.md)
-
-**V11:** the final token held the decision at block 14 and the answer letter at block 15 on fresh families. [V11 results](results/v11/README.md)
-
-**V12:** V11 repeated on new starts, but the locked rules couldn't settle whether the handover stays at the same block when training moves. [V12 results](results/v12/README.md)
-
-**V13:** in ten of twelve new copies the answer letter first becomes editable at block 15. Two started later, and the locked rules call that can't tell. [V13 results](results/v13/README.md)
-
-**V10:** reading inside Qwen didn't clearly beat its own refusal score against the preset target. [V10 results](results/v10/README.md)
+## Other tests here
 
 **Allowed choices:** telling Qwen3.5 4B which options passed beat silent blocking, 326/400 to 291/400, mostly on cases where code already knew the answer. [Follow-up results](results/allowed-choices/README.md)
 
