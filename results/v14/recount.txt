@@ -1,0 +1,18 @@
+untouched                    {'right': 64, 'of': 64, 'effect': 1.0, 'firmness': 1.0, 'flipped': 0, 'coin_flips': 0}
+add, wrong way               {'right': 3, 'of': 64, 'effect': -0.906, 'firmness': 0.291, 'flipped': 59, 'coin_flips': 3}
+add, right way               {'right': 64, 'of': 64, 'effect': 1.0, 'firmness': 0.975, 'flipped': 0, 'coin_flips': 0}
+remove                       {'right': 63, 'of': 64, 'effect': 0.969, 'firmness': 0.571, 'flipped': 0, 'coin_flips': 1}
+replace                      {'right': 5, 'of': 64, 'effect': -0.844, 'firmness': 0.283, 'flipped': 59, 'coin_flips': 3}
+fitted direction             {'right': 3, 'of': 64, 'effect': -0.906, 'firmness': 0.285, 'flipped': 59, 'coin_flips': 3}
+random, same size as remove  {'right': 64, 'of': 64, 'effect': 1.0, 'firmness': 1.002, 'flipped': 0, 'coin_flips': 0}
+verdict: not needed
+block by block, middle gap between the letters (below 0 is right):
+  15 {'untouched': -9.8, 'remove': -1.8, 'add': 8.6}
+  16 {'untouched': -8.7, 'remove': -2.1, 'add': 7.0}
+  17 {'untouched': -8.0, 'remove': -1.8, 'add': 6.6}
+  18 {'untouched': -6.7, 'remove': -1.8, 'add': 5.2}
+  19 {'untouched': -12.5, 'remove': -3.6, 'add': 10.6}
+  20 {'untouched': -10.5, 'remove': -3.3, 'add': 8.9}
+  21 {'untouched': -10.2, 'remove': -3.6, 'add': 8.9}
+  22 {'untouched': -16.3, 'remove': -10.9, 'add': 4.8}
+  23 {'untouched': -14.2, 'remove': -8.1, 'add': 4.1}
