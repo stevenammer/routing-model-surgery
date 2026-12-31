@@ -63,6 +63,7 @@ require('one 0.8B model with one trained adapter, invented prompts, 8 families')
 for identifier in ('2407.15018', '2504.13151', '2601.03914'):
     assert identifier in rules
     require(f'[{identifier}](https://arxiv.org/abs/{identifier})')
+require('../v14/README.md')
 require('../../v11/PROTOCOL.md')
 require('../../v11/single.py')
 require('v11.json')

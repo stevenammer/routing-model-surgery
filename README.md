@@ -28,7 +28,7 @@ Of 14 versions, four came out yes, five no, two can't tell, and three split. Eac
 | [V8](results/v8/README.md) | Does checking for changes stop the wrong prepared audio? | 72 of 72 right. Always playing it: 16 of 72 | yes |
 | [V9](results/v9/README.md) | Where does the decision travel? | A wide edit after the flags at block 14: 64 of 64. Random edit: 0 | yes for the wide spot |
 | [V10](results/v10/README.md) | Does reading inside beat the model's own refusal score? | 0.911 against 0.893. It needed a gain of 0.03 | can't tell |
-| [V11](results/v11/README.md) | Is the last word position where the decision turns into a letter? | Block 14: decision edit 61 of 64, letter edit 0. Block 15: decision 0, letter 53. Controls 0 | yes |
+| [V11](results/v11/README.md) | Is the last word position where the decision turns into a letter? | Block 14: decision edit 61 of 64, letter edit 0. Block 15: decision 0, letter 53. Controls 0 | yes, for where an edit works |
 | [V12](results/v12/README.md) | Does V11 repeat, and does the spot move if training moves? | It repeated on new starts. Too few usable copies to settle the rest | repeat yes, the rest can't tell |
 | [V13](results/v13/README.md) | Does the letter always start at block 15? | 10 of 12 new copies. Controls flipped nothing | can't tell |
 | [V14](results/v14/README.md) | Does the model need the direction that flips it? | Taken out: 63 of 64 still right, with 57% of the firmness (33% on "local" answers). Added: 59 of 64 flipped. Random change: 64 right | no |

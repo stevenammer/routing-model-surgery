@@ -1,5 +1,7 @@
 # V11. One token holds the decision, then the letter
 
+**Added after a later test:** read "holds" as "is where an edit can change it." [The next test but two](../v14/README.md) took that direction out, and the model still got nearly every answer right. So the edit works there, but the model doesn't need that direction to answer correctly.
+
 In this small trained model, the last token of the prompt holds the decision to do it here or send it up at block 14. One block later, the same token holds the answer letter instead. All three questions written first came out yes, as guessed.
 
 Each cell is flips out of 64 prompts. The decision edit uses a difference between prompts with opposite decisions and pushes the letter the wrong way, so it can only flip the answer where the token holds the decision. The letter edit uses the same decision with the other answer rule. The controls use a same-decision difference, a random direction, and no change. The rule swap replaces the running states at the answer-rule tokens with those from the other rule for the same decision.
