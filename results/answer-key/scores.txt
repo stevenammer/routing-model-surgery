@@ -1,0 +1,59 @@
+=== program one key sublayers: {'decision': 5, 'ruletok': 0, 'letter': 7}
+A right [32, 32] usable False
+  swap at last token, flips by sublayer: [64, 64, 64, 64, 64, 64, 64, 64] first 0 onset 0
+  decision         [64, 64, 64, 64, 64, 64, 64, 0] onset 0
+  letter           [64, 64, 64, 64, 64, 64, 64, 64] onset 0
+  old_control      [0, 0, 0, 0, 0, 0, 0, 0] onset None
+  matched_control  [0, 0, 0, 0, 0, 0, 0, 0] onset None
+  random_control   [12, 24, 28, 28, 27, 20, 16, 2] onset 0
+  no_op            [0, 0, 0, 0, 0, 0, 0, 0] onset None
+  matched_swap     [0, 0, 0, 0, 0, 0, 0, 0] onset None
+  by direction, swap (0->1 | 1->0): [(32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32)]
+  by direction, decision edit: [(32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (0, 0)]
+  most flips from swapping another position: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0, '5': 0, '6': 0}
+B right [32, 32] usable False
+  swap at last token, flips by sublayer: [64, 64, 64, 64, 64, 64, 64, 64] first 0 onset 0
+  decision         [64, 64, 64, 64, 64, 64, 64, 0] onset 0
+  letter           [64, 64, 64, 64, 64, 64, 64, 64] onset 0
+  old_control      [0, 0, 0, 0, 0, 0, 0, 0] onset None
+  matched_control  [0, 0, 0, 0, 0, 0, 0, 0] onset None
+  random_control   [12, 24, 28, 28, 27, 20, 16, 2] onset 0
+  no_op            [0, 0, 0, 0, 0, 0, 0, 0] onset None
+  matched_swap     [0, 0, 0, 0, 0, 0, 0, 0] onset None
+  by direction, swap (0->1 | 1->0): [(32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32)]
+  by direction, decision edit: [(32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (0, 0)]
+  most flips from swapping another position: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0, '5': 0, '6': 0}
+=== program two key sublayers: {'decision1': 5, 'decision2': 7, 'either': 9, 'ruletok': 0, 'letter': 11}
+A right [32, 32] usable False
+  swap at last token, flips by sublayer: [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64] first 0 onset 0
+  decision         [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 0] onset 0
+  letter           [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64] onset 0
+  old_control      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] onset None
+  matched_control  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] onset None
+  random_control   [26, 31, 31, 31, 29, 30, 25, 21, 30, 29, 31, 4] onset 0
+  no_op            [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] onset None
+  matched_swap     [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] onset None
+  by direction, swap (0->1 | 1->0): [(32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32)]
+  by direction, decision edit: [(32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (0, 0)]
+  most flips from swapping another position: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0, '5': 0, '6': 0}
+B right [32, 32] usable False
+  swap at last token, flips by sublayer: [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64] first 0 onset 0
+  decision         [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 0] onset 0
+  letter           [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64] onset 0
+  old_control      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] onset None
+  matched_control  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] onset None
+  random_control   [26, 31, 31, 31, 29, 30, 25, 21, 30, 29, 31, 4] onset 0
+  no_op            [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] onset None
+  matched_swap     [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] onset None
+  by direction, swap (0->1 | 1->0): [(32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32)]
+  by direction, decision edit: [(32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (32, 32), (0, 0)]
+  most flips from swapping another position: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0, '5': 0, '6': 0}
+=== noise (program one, panel A)
+0.001 right [64, 32, 48, 16, 32] usable [False, False, False, False, False] swap first [0, 0, 0, None, 0] decision first [0, 0, 0, None, 0] letter onset [0, None, 0, None, None]
+0.003 right [43, 32, 32, 32, 32] usable [False, False, False, False, False] swap first [0, 0, None, None, 0] decision first [0, 0, None, None, 0] letter onset [0, None, None, None, None]
+0.01 right [35, 32, 41, 32, 32] usable [False, False, False, False, False] swap first [None, None, 0, None, None] decision first [None, None, 0, None, None] letter onset [None, None, 0, None, None]
+0.02 right [33, 32, 32, 32, 32] usable [False, False, False, False, False] swap first [None, None, 0, None, None] decision first [None, None, 0, None, None] letter onset [None, None, None, None, None]
+0.03 right [32, 33, 32, 32, 32] usable [False, False, False, False, False] swap first [None, None, 0, None, None] decision first [None, None, 0, None, None] letter onset [None, None, None, None, None]
+0.05 right [32, 32, 34, 32, 32] usable [False, False, False, False, False] swap first [None, None, 0, None, None] decision first [None, None, 0, None, None] letter onset [None, None, None, None, None]
+0.1 right [26, 32, 19, 32, 32] usable [False, False, False, False, False] swap first [None, None, None, 0, None] decision first [2, None, 5, 0, None] letter onset [0, None, None, None, None]
+0.2 right [31, 30, 27, 32, 31] usable [False, False, False, False, False] swap first [None, None, None, None, None] decision first [None, None, None, None, None] letter onset [None, None, None, None, 4]

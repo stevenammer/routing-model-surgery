@@ -35,6 +35,8 @@ Of 14 versions, four came out yes, five no, two can't tell, and three split. Eac
 
 **What V9 to V13 don't show.** They show where the answer can be changed by an edit. They don't show that the model needs that direction. V14 found the block 14 one isn't needed for the right answer. It didn't test the ones at block 15. Recent work found edits that pass this kind of test for the wrong reason ([parasite features](https://arxiv.org/abs/2611.26711)), and that the best direction for reading a fact often isn't the best one for changing it ([reading and pushing](https://arxiv.org/abs/2611.19499)). V14 took the direction out instead of adding to it.
 
+**Tried on a model where the answer is known, our cut named the wrong layer.** It found where the ingredients first show up, not where the decision is made. So "first works at block 15" means an edit works from there on. [Answer-key test](results/answer-key/README.md)
+
 ## Other tests here
 
 **Allowed choices:** telling Qwen3.5 4B which options passed beat silent blocking, 326/400 to 291/400, mostly on cases where code already knew the answer. [Follow-up results](results/allowed-choices/README.md)

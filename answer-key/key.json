@@ -1,0 +1,120 @@
+{
+ "one": {
+  "sublayers": 8,
+  "correct": 192,
+  "of": 192,
+  "where": {
+   "decision": {
+    "sublayer": 5,
+    "positions": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "dims": 2
+   },
+   "ruletok": {
+    "sublayer": 0,
+    "positions": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "dims": 7
+   },
+   "letter": {
+    "sublayer": 7,
+    "positions": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "dims": 2
+   }
+  }
+ },
+ "two": {
+  "sublayers": 12,
+  "correct": 192,
+  "of": 192,
+  "where": {
+   "decision1": {
+    "sublayer": 5,
+    "positions": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "dims": 2
+   },
+   "decision2": {
+    "sublayer": 7,
+    "positions": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "dims": 2
+   },
+   "either": {
+    "sublayer": 9,
+    "positions": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "dims": 2
+   },
+   "ruletok": {
+    "sublayer": 0,
+    "positions": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "dims": 7
+   },
+   "letter": {
+    "sublayer": 11,
+    "positions": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "dims": 2
+   }
+  }
+ }
+}

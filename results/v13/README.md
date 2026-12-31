@@ -1,5 +1,7 @@
 # V13. Does the answer letter first show up at block 15?
 
+**Added after a later test:** the first block where an edit works isn't always where the model works something out. On [a model with a known answer](../answer-key/README.md), the same kind of cut pointed too early.
+
 **CAN'T TELL** by the locked rules. The guess was yes, at about 65%.
 
 Twelve new copies, and all twelve passed every quality check. In ten of them, editing the last token for the answer letter first works at block 15. In the other two it doesn't:

@@ -1,0 +1,1 @@
+{"layers": 6, "heads": 5, "key": 10, "causal": false, "layer_norm": false, "act": "relu", "letters": {"A": 0, "B": 1}, "ids": {"p": 2, "q": 3, "u": 4, "v": 5, "w": 6, "x": 7, "y": 8, "BOS": 0}}

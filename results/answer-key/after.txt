@@ -1,0 +1,15 @@
+== program one first sublayer where the last token differs between the two decisions:
+   {'count_y': 1, 'has_y': 3, 'decision': 5, 'letter': 7}
+   swap only decision (0->1 | 1->0) by sublayer: [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (32, 32), (32, 32), (0, 0)]
+== program two first sublayer where the last token differs between the two decisions:
+   {'count_y2': 1, 'count_y': 1, 'has_y': 3, 'y2a': 3, 'decision1': 5, 'y2b': 5, 'decision2': 7, 'either': 9, 'letter': 11}
+   swap only decision1 (0->1 | 1->0) by sublayer: [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (32, 0), (32, 0), (32, 0), (32, 0), (0, 0), (0, 0), (0, 0)]
+   swap only decision2 (0->1 | 1->0) by sublayer: [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (32, 0), (32, 0), (0, 0), (0, 0), (0, 0)]
+   swap only either (0->1 | 1->0) by sublayer: [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (32, 32), (32, 32), (0, 0)]
+== smaller noise steps, program one, panel A
+1e-07 right [64, 64, 64, 64, 64] usable [False, False, False, False, False] swap first [0, 0, 0, 0, 0] random worst [28, 28, 28, 28, 28]
+1e-06 right [64, 64, 64, 64, 64] usable [False, False, False, False, False] swap first [0, 0, 0, 0, 0] random worst [28, 28, 28, 28, 28]
+1e-05 right [64, 64, 64, 64, 64] usable [False, False, False, False, False] swap first [0, 0, 0, 0, 0] random worst [28, 28, 28, 29, 29]
+3e-05 right [64, 64, 64, 64, 64] usable [False, False, False, False, False] swap first [0, 0, 0, 0, 0] random worst [28, 28, 28, 30, 31]
+0.0001 right [64, 64, 64, 48, 32] usable [False, False, False, False, False] swap first [0, 0, 0, 0, 0] random worst [28, 30, 29, 17, 8]
+0.0003 right [64, 48, 64, 48, 32] usable [False, False, False, False, False] swap first [0, 0, 0, 0, 0] random worst [29, 18, 31, 18, 5]
